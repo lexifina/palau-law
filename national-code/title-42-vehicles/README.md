@@ -1,0 +1,71 @@
+# Palau National Code, Title 42: Vehicles
+
+42 PNC Â· source: Palau Code Commission, <https://palaulaw.gov.pw/>
+
+| Provision | File | Heading | Versions | Last changed |
+| --- | --- | --- | ---: | --- |
+| 42 PNC § 101 | [s-0101.md](s-0101.md) | § 101. Definitions. | 1 | 1994-09-30 |
+| 42 PNC § 102 | [s-0102.md](s-0102.md) | § 102. Penalties for violation of title. | 1 | 1994-09-30 |
+| 42 PNC § 201 | [s-0201.md](s-0201.md) | § 201. Application. | 1 | 1994-09-30 |
+| 42 PNC § 202 | [s-0202.md](s-0202.md) | § 202. Records. | 1 | 1994-09-30 |
+| 42 PNC § 203 | [s-0203.md](s-0203.md) | § 203. Transfer. | 1 | 1994-09-30 |
+| 42 PNC § 204 | [s-0204.md](s-0204.md) | § 204. Fees. | 1 | 1994-09-30 |
+| 42 PNC § 205 | [s-0205.md](s-0205.md) | § 205. Cards. | 1 | 1994-09-30 |
+| 42 PNC § 206 | [s-0206.md](s-0206.md) | § 206. Display of plates. | 1 | 1994-09-30 |
+| 42 PNC § 207 | [s-0207.md](s-0207.md) | § 207. Expiration and renewal. | 1 | 1994-09-30 |
+| 42 PNC § 301 | [s-0301.md](s-0301.md) | § 301. Failure to display plate or possess card; lending plate or card; fraud in application. | 1 | 1994-09-30 |
+| 42 PNC § 401 | [s-0401.md](s-0401.md) | § 401. Required; fees; breadth or privilege granted by license. | 1 | 1994-09-30 |
+| 42 PNC § 402 | [s-0402.md](s-0402.md) | § 402. Exemptions; period before new arrivals required to have license. | 1 | 1994-09-30 |
+| 42 PNC § 403 | [s-0403.md](s-0403.md) | § 403. Ineligible persons. | 1 | 1994-09-30 |
+| 42 PNC § 404 | [s-0404.md](s-0404.md) | § 404. Classes; age requirements. | 1 | 1994-09-30 |
+| 42 PNC § 405 | [s-0405.md](s-0405.md) | § 405. Learner's permits and fees. | 1 | 1994-09-30 |
+| 42 PNC § 406 | [s-0406.md](s-0406.md) | § 406. Contents of application. | 1 | 1994-09-30 |
+| 42 PNC § 407 | [s-0407.md](s-0407.md) | § 407. Examination of applicants. | 1 | 1994-09-30 |
+| 42 PNC § 408 | [s-0408.md](s-0408.md) | § 408. Register of operator; notation of class to be included on license. | 1 | 1994-09-30 |
+| 42 PNC § 409 | [s-0409.md](s-0409.md) | § 409. Possession of license. | 1 | 1994-09-30 |
+| 42 PNC § 410 | [s-0410.md](s-0410.md) | § 410. Term. | 1 | 1994-09-30 |
+| 42 PNC § 411 | [s-0411.md](s-0411.md) | § 411. Suspension or revocation. | 1 | 1994-09-30 |
+| 42 PNC § 412 | [s-0412.md](s-0412.md) | § 412. Driving while license suspended or revoked. | 1 | 1994-09-30 |
+| 42 PNC § 501 | [s-0501.md](s-0501.md) | § 501. Applicability of chapter. | 1 | 1994-09-30 |
+| 42 PNC § 502 | [s-0502.md](s-0502.md) | § 502. Obedience to police officers. | 1 | 1994-09-30 |
+| 42 PNC § 503 | [s-0503.md](s-0503.md) | § 503. Erection and maintenance of signs and markers. | 1 | 1994-09-30 |
+| 42 PNC § 504 | [s-0504.md](s-0504.md) | § 504. Obedience to traffic signs. | 1 | 1994-09-30 |
+| 42 PNC § 505 | [s-0505.md](s-0505.md) | § 505. Interference with official traffic signs. | 1 | 1994-09-30 |
+| 42 PNC § 506 | [s-0506.md](s-0506.md) | § 506. Driving on right side of roadway; overtaking and passing. | 1 | 1994-09-30 |
+| 42 PNC § 507 | [s-0507.md](s-0507.md) | § 507. Following too closely. | 1 | 1994-09-30 |
+| 42 PNC § 508 | [s-0508.md](s-0508.md) | § 508. Right-of-way; approaching or entering intersection; turns at intersections; entering highway. | 1 | 1994-09-30 |
+| 42 PNC § 509 | [s-0509.md](s-0509.md) | § 509. Same; pedestrians' right-of-way. | 1 | 1994-09-30 |
+| 42 PNC § 510 | [s-0510.md](s-0510.md) | § 510. Signals on stopping or turning. | 1 | 1994-09-30 |
+| 42 PNC § 511 | [s-0511.md](s-0511.md) | § 511. Speed limits. | 1 | 1994-09-30 |
+| 42 PNC § 512 | [s-0512.md](s-0512.md) | § 512. Negligent driving. | 1 | 1994-09-30 |
+| 42 PNC § 513 | [s-0513.md](s-0513.md) | § 513. Reckless driving. | 1 | 1994-09-30 |
+| 42 PNC § 514 | [s-0514.md](s-0514.md) | § 514. Persons under the influence of drugs or intoxicating liquor. | 1 | 1994-09-30 |
+| 42 PNC § 515 | [s-0515.md](s-0515.md) | § 515. Stopping, standing and parking. | 1 | 1994-09-30 |
+| 42 PNC § 516 | [s-0516.md](s-0516.md) | § 516. Conditions for leaving vehicle unattended on highway. | 1 | 1994-09-30 |
+| 42 PNC § 517 | [s-0517.md](s-0517.md) | § 517. Obstruction of driver's view or driving mechanism. | 1 | 1994-09-30 |
+| 42 PNC § 518 | [s-0518.md](s-0518.md) | § 518. Driving vehicle without owner's consent or proper authorization. | 1 | 1994-09-30 |
+| 42 PNC § 519 | [s-0519.md](s-0519.md) | § 519. Injuring, tampering with, etc., vehicle. | 1 | 1994-09-30 |
+| 42 PNC § 520 | [s-0520.md](s-0520.md) | § 520. Transporting passengers in truck bed; restrictions. | 1 | 1994-09-30 |
+| 42 PNC § 521 | [s-0521.md](s-0521.md) | § 521. Failure to stop for school bus. | 1 | 1994-09-30 |
+| 42 PNC § 601 | [s-0601.md](s-0601.md) | § 601. Legislative purpose. | 1 | 1994-09-30 |
+| 42 PNC § 602 | [s-0602.md](s-0602.md) | § 602. Implied consent of driver of motor vehicle to submit to testing to determine alcoholic content of blood. | 1 | 1994-09-30 |
+| 42 PNC § 603 | [s-0603.md](s-0603.md) | § 603. Persons qualified to take blood specimen. | 1 | 1994-09-30 |
+| 42 PNC § 604 | [s-0604.md](s-0604.md) | § 604. Additional tests. | 1 | 1994-09-30 |
+| 42 PNC § 605 | [s-0605.md](s-0605.md) | § 605. Consent of person incapable of refusal not withdrawn. | 1 | 1994-09-30 |
+| 42 PNC § 606 | [s-0606.md](s-0606.md) | § 606. Revocation of privilege to drive motor vehicle upon refusal to submit to testing. | 1 | 1994-09-30 |
+| 42 PNC § 607 | [s-0607.md](s-0607.md) | § 607. Hearing before a judge or justice. | 1 | 1994-09-30 |
+| 42 PNC § 608 | [s-0608.md](s-0608.md) | § 608. Interpretation of the tests. | 1 | 1994-09-30 |
+| 42 PNC § 701 | [s-0701.md](s-0701.md) | § 701. Duties of driver in accidents involving injury, death or damage. | 1 | 1994-09-30 |
+| 42 PNC § 702 | [s-0702.md](s-0702.md) | § 702. Written report. | 1 | 1994-09-30 |
+| 42 PNC § 703 | [s-0703.md](s-0703.md) | § 703. Reports by garages. | 1 | 1994-09-30 |
+| 42 PNC § 704 | [s-0704.md](s-0704.md) | § 704. Report forms. | 1 | 1994-09-30 |
+| 42 PNC § 801 | [s-0801.md](s-0801.md) | § 801. Lamps and lighting equipment; when required. | 1 | 1994-09-30 |
+| 42 PNC § 802 | [s-0802.md](s-0802.md) | § 802. Same; head lamps on motor vehicles. | 1 | 1994-09-30 |
+| 42 PNC § 803 | [s-0803.md](s-0803.md) | § 803. Same; tail lamps. | 1 | 1994-09-30 |
+| 42 PNC § 804 | [s-0804.md](s-0804.md) | § 804. Same; lamps on other vehicles and equipment. | 1 | 1994-09-30 |
+| 42 PNC § 805 | [s-0805.md](s-0805.md) | § 805. Brakes; equipment required. | 1 | 1994-09-30 |
+| 42 PNC § 806 | [s-0806.md](s-0806.md) | § 806. Metal tires. | 1 | 1994-09-30 |
+| 42 PNC § 807 | [s-0807.md](s-0807.md) | § 807. President to require periodic inspection. | 1 | 1994-09-30 |
+| 42 PNC § 808 | [s-0808.md](s-0808.md) | § 808. Safety helmets, passenger, and mufflers on motorcycles. | 1 | 1994-09-30 |
+| 42 PNC § 809 | [s-0809.md](s-0809.md) | § 809. Mufflers required. | 1 | 1994-09-30 |
+| 42 PNC § 810 | [s-0810.md](s-0810.md) | § 810. School bus requirements. | 1 | 1994-09-30 |
