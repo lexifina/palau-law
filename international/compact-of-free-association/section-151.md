@@ -1,0 +1,3 @@
+# Section 151
+
+The Government of the United States and the Government of Palau may establish and maintain representative offices in the capitals of the other.

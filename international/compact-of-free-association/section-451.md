@@ -1,0 +1,3 @@
+# Section 451
+
+Should termination occur pursuant to Section 441, economic assistance by the Government of the United States shall continue on mutually agreed terms.

@@ -1,0 +1,3 @@
+# Section 256
+
+This Article shall apply to income earned, and transactions occurring, after September 30, 1985, in taxable years ending after such date.

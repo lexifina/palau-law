@@ -1,0 +1,3 @@
+# Section 126
+
+The Government of the United States shall accept responsibility for those actions taken by the Government of Palau in area of foreign affairs, only as may from time to time be expressly and mutually agreed.

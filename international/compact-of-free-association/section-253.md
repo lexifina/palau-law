@@ -1,0 +1,3 @@
+# Section 253
+
+A citizen of Palau, domiciled therein and who is a nonresident and not a citizen of the United States, shall be exempt from estate, gife, and generation-skipping transfer taxes imposed by the Government of the United States.
