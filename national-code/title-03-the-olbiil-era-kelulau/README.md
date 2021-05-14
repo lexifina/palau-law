@@ -11,8 +11,8 @@
 | 3 PNC § 105 | [s-0105.md](s-0105.md) | § 105. Quorum. | 1 | 1994-09-30 |
 | 3 PNC § 106 | [s-0106.md](s-0106.md) | § 106. Adjournment and recess. | 1 | 1994-09-30 |
 | 3 PNC § 107 | [s-0107.md](s-0107.md) | § 107. Numbering of Olbiil Era Kelulau. | 1 | 1994-09-30 |
-| 3 PNC § 108 | [s-0108.md](s-0108.md) | § 108. Regular sessions. | 1 | 1994-09-30 |
-| 3 PNC § 109 | [s-0109.md](s-0109.md) | § 109. Numbering of regular sessions. | 1 | 1994-09-30 |
+| 3 PNC § 108 | [s-0108.md](s-0108.md) | § 108. Regular sessions. | 2 | 2021-05-14 |
+| 3 PNC § 109 | [s-0109.md](s-0109.md) | § 109. Numbering of regular sessions. | 2 | 2021-05-14 |
 | 3 PNC § 110 | [s-0110.md](s-0110.md) | § 110. Joint sessions. | 1 | 1994-09-30 |
 | 3 PNC § 111 | [s-0111.md](s-0111.md) | § 111. Numbering of joint sessions. | 1 | 1994-09-30 |
 | 3 PNC § 112 | [s-0112.md](s-0112.md) | § 112. Presiding officer for joint session. | 1 | 1994-09-30 |
@@ -20,19 +20,19 @@
 | 3 PNC § 114 | [s-0114.md](s-0114.md) | § 114. Journal. | 1 | 1994-09-30 |
 | 3 PNC § 115 | [s-0115.md](s-0115.md) | § 115. Immunities of members. | 1 | 1994-09-30 |
 | 3 PNC § 116 | [s-0116.md](s-0116.md) | § 116. Holding of multiple public offices. | 1 | 1994-09-30 |
-| 3 PNC § 117 | [s-0117.md](s-0117.md) | § 117. Staff offices of the Olbiil Era Kelulau. | 1 | 1994-09-30 |
+| 3 PNC § 117 | [s-0117.md](s-0117.md) | § 117. Staff offices of the Olbiil Era Kelulau. | 2 | 2021-05-14 |
 | 3 PNC § 118 | [s-0118.md](s-0118.md) | § 118. English translation of "Olbiil Era Kelulau". | 1 | 1994-09-30 |
 | 3 PNC § 119 | [s-0119.md](s-0119.md) | § 119. Restrictions on use of "Olbiil Era Kelulau." | 1 | 1994-09-30 |
 | 3 PNC § 120 | [s-0120.md](s-0120.md) | § 120. Designation of Olbiil Era Kelulau Building. | 1 | 1994-09-30 |
-| 3 PNC § 121 | [s-0121.md](s-0121.md) | § 121. Regulation. | 1 | 1994-09-30 |
-| 3 PNC § 201 | [s-0201.md](s-0201.md) | § 201. Annual salary established. | 1 | 1994-09-30 |
-| 3 PNC § 202 | [s-0202.md](s-0202.md) | § 202. Official expenses. | 1 | 1994-09-30 |
+| 3 PNC § 121 | [s-0121.md](s-0121.md) | § 121. Regulation. | 2 | 2021-05-14 |
+| 3 PNC § 201 | [s-0201.md](s-0201.md) | § 201. Annual salary established. | 2 | 2021-05-14 |
+| 3 PNC § 202 | [s-0202.md](s-0202.md) | § 202. Official expenses. | 2 | 2021-05-14 |
 | 3 PNC § 301 | [s-0301.md](s-0301.md) | § 301. Purpose. | 1 | 1994-09-30 |
 | 3 PNC § 302 | [s-0302.md](s-0302.md) | § 302. Definitions. | 1 | 1994-09-30 |
 | 3 PNC § 303 | [s-0303.md](s-0303.md) | § 303. Establishment of investigating committees. | 1 | 1994-09-30 |
 | 3 PNC § 304 | [s-0304.md](s-0304.md) | § 304. Adoption of rules. | 1 | 1994-09-30 |
 | 3 PNC § 305 | [s-0305.md](s-0305.md) | § 305. Finances and staff. | 1 | 1994-09-30 |
-| 3 PNC § 306 | [s-0306.md](s-0306.md) | § 306. Membership. | 1 | 1994-09-30 |
+| 3 PNC § 306 | [s-0306.md](s-0306.md) | § 306. Membership. | 2 | 2021-05-14 |
 | 3 PNC § 307 | [s-0307.md](s-0307.md) | § 307. Quorum. | 1 | 1994-09-30 |
 | 3 PNC § 308 | [s-0308.md](s-0308.md) | § 308. Voting. | 1 | 1994-09-30 |
 | 3 PNC § 309 | [s-0309.md](s-0309.md) | § 309. Government officers and employees to cooperate. | 1 | 1994-09-30 |
@@ -49,7 +49,7 @@
 | 3 PNC § 341 | [s-0341.md](s-0341.md) | § 341. Contempt. | 1 | 1994-09-30 |
 | 3 PNC § 342 | [s-0342.md](s-0342.md) | § 342. Report and prosecution of contempt. | 1 | 1994-09-30 |
 | 3 PNC § 343 | [s-0343.md](s-0343.md) | § 343. Defense against contempt. | 1 | 1994-09-30 |
-| 3 PNC § 351 | [s-0351.md](s-0351.md) | § 351. Penalties. | 1 | 1994-09-30 |
+| 3 PNC § 351 | [s-0351.md](s-0351.md) | § 351. Penalties. | 2 | 2021-05-14 |
 | 3 PNC § 352 | [s-0352.md](s-0352.md) | § 352. Witness privileges; penalties. | 1 | 1994-09-30 |
 | 3 PNC § 401 | [s-0401.md](s-0401.md) | § 401. Short title. | 1 | 1994-09-30 |
 | 3 PNC § 402 | [s-0402.md](s-0402.md) | § 402. Purpose. | 1 | 1994-09-30 |
@@ -57,6 +57,7 @@
 | 3 PNC § 404 | [s-0404.md](s-0404.md) | § 404. Veto of bills after adjournment sine die. | 1 | 1994-09-30 |
 | 3 PNC § 405 | [s-0405.md](s-0405.md) | § 405. Referral of bills after adjournment. | 1 | 1994-09-30 |
 | 3 PNC § 406 | [s-0406.md](s-0406.md) | § 406. Construction. | 1 | 1994-09-30 |
+| 3 PNC § 407 | [s-0407.md](s-0407.md) | § 407. Re-passage of referral bills. | 1 | 2021-05-14 |
 | 3 PNC § 501 | [s-0501.md](s-0501.md) | § 501. Library created. | 1 | 1994-09-30 |
 | 3 PNC § 502 | [s-0502.md](s-0502.md) | § 502. Purpose of Library. | 1 | 1994-09-30 |
 | 3 PNC § 503 | [s-0503.md](s-0503.md) | § 503. Librarian. | 1 | 1994-09-30 |
