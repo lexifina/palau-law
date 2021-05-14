@@ -8,14 +8,13 @@
 | 14 PNC § 102 | [s-0102.md](s-0102.md) | § 102. Issuance of process; designation of private persons. | 1 | 1994-09-30 |
 | 14 PNC § 103 | [s-0103.md](s-0103.md) | § 103. Service and execution of process. | 1 | 1994-09-30 |
 | 14 PNC § 104 | [s-0104.md](s-0104.md) | § 104. Return of service or execution. | 1 | 1994-09-30 |
-| 14 PNC § 131 | [s-0131.md](s-0131.md) | § 131. Fees. | 1 | 1994-09-30 |
 | 14 PNC § 132 | [s-0132.md](s-0132.md) | § 132. Prepayment for service. | 1 | 1994-09-30 |
 | 14 PNC § 133 | [s-0133.md](s-0133.md) | § 133. Disposition of proceeds. | 1 | 1994-09-30 |
 | 14 PNC § 141 | [s-0141.md](s-0141.md) | § 141. Short title. | 1 | 1994-09-30 |
 | 14 PNC § 142 | [s-0142.md](s-0142.md) | § 142. Jurisdiction over acts of nonresidents. | 1 | 1994-09-30 |
 | 14 PNC § 143 | [s-0143.md](s-0143.md) | § 143. Service outside Palau. | 1 | 1994-09-30 |
 | 14 PNC § 144 | [s-0144.md](s-0144.md) | § 144. Manner of service. | 1 | 1994-09-30 |
-| 14 PNC § 145 | [s-0145.md](s-0145.md) | § 145. Default judgment. | 1 | 1994-09-30 |
+| 14 PNC § 145 | [s-0145.md](s-0145.md) | § 145. Default judgment. | 2 | 2021-05-14 |
 | 14 PNC § 146 | [s-0146.md](s-0146.md) | § 146. Effect of jurisdiction limited. | 1 | 1994-09-30 |
 | 14 PNC § 147 | [s-0147.md](s-0147.md) | § 147. Effect of subchapter on other method of service. | 1 | 1994-09-30 |
 | 14 PNC § 201 | [s-0201.md](s-0201.md) | § 201. Order to appear or plead. | 1 | 1994-09-30 |
@@ -26,11 +25,11 @@
 | 14 PNC § 302 | [s-0302.md](s-0302.md) | § 302. Admiralty and maritime. | 1 | 1994-09-30 |
 | 14 PNC § 303 | [s-0303.md](s-0303.md) | § 303. Actions brought in high court. | 1 | 1994-09-30 |
 | 14 PNC § 304 | [s-0304.md](s-0304.md) | § 304. Change of venue. | 1 | 1994-09-30 |
-| 14 PNC § 401 | [s-0401.md](s-0401.md) | § 401. Presumption of satisfaction of judgment. | 1 | 1994-09-30 |
-| 14 PNC § 402 | [s-0402.md](s-0402.md) | § 402. Limitation of twenty years. | 1 | 1994-09-30 |
+| 14 PNC § 401 | [s-0401.md](s-0401.md) | § 401. Presumption of satisfaction of judgment. | 2 | 2021-05-14 |
+| 14 PNC § 402 | [s-0402.md](s-0402.md) | § 402. Limitation of twenty years. | 2 | 2021-05-14 |
 | 14 PNC § 403 | [s-0403.md](s-0403.md) | § 403. Limitation of two years. | 1 | 1994-09-30 |
-| 14 PNC § 404 | [s-0404.md](s-0404.md) | § 404. Actions by or against the estate of a deceased person. | 1 | 1994-09-30 |
-| 14 PNC § 405 | [s-0405.md](s-0405.md) | § 405. Limitation of six years. | 1 | 1994-09-30 |
+| 14 PNC § 404 | [s-0404.md](s-0404.md) | § 404. Actions by or against the estate of a deceased person. | 2 | 2021-05-14 |
+| 14 PNC § 405 | [s-0405.md](s-0405.md) | § 405. Limitation of six years. | 2 | 2021-05-14 |
 | 14 PNC § 406 | [s-0406.md](s-0406.md) | § 406. Disabilities. | 1 | 1994-09-30 |
 | 14 PNC § 407 | [s-0407.md](s-0407.md) | § 407. Mutual account. | 1 | 1994-09-30 |
 | 14 PNC § 408 | [s-0408.md](s-0408.md) | § 408. Extension of time by absence from the Republic. | 1 | 1994-09-30 |
@@ -40,11 +39,11 @@
 | 14 PNC § 412 | [s-0412.md](s-0412.md) | § 412. Reckoning of period. | 1 | 1994-09-30 |
 | 14 PNC § 413 | [s-0413.md](s-0413.md) | § 413. Contrary agreements. | 1 | 1994-09-30 |
 | 14 PNC § 414 | [s-0414.md](s-0414.md) | § 414. Existing rights of action. | 1 | 1994-09-30 |
-| 14 PNC § 501 | [s-0501.md](s-0501.md) | § 501. Claims permitted in trial division; set-offs, counterclaims, etc.; injury; funds for payments of judgments. | 1 | 1994-09-30 |
+| 14 PNC § 501 | [s-0501.md](s-0501.md) | § 501. Claims permitted in trial division; set-offs, counterclaims, etc.; injury; funds for payments of judgments. | 2 | 2021-05-14 |
 | 14 PNC § 502 | [s-0502.md](s-0502.md) | § 502. Exceptions. | 1 | 1994-09-30 |
 | 14 PNC § 503 | [s-0503.md](s-0503.md) | § 503. Actions in tort. | 1 | 1994-09-30 |
 | 14 PNC § 601 | [s-0601.md](s-0601.md) | § 601. Effect of irregularities. | 1 | 1994-09-30 |
-| 14 PNC § 602 | [s-0602.md](s-0602.md) | § 602. When appeals may be taken. | 1 | 1994-09-30 |
+| 14 PNC § 602 | [s-0602.md](s-0602.md) | § 602. When appeals may be taken. | 2 | 2021-05-14 |
 | 14 PNC § 603 | [s-0603.md](s-0603.md) | § 603. Right of Republic government to appeal. | 1 | 1994-09-30 |
 | 14 PNC § 604 | [s-0604.md](s-0604.md) | § 604. Powers of courts on appeal or review. | 1 | 1994-09-30 |
 | 14 PNC § 605 | [s-0605.md](s-0605.md) | § 605. Stay of execution. | 1 | 1994-09-30 |
@@ -69,12 +68,13 @@
 | 14 PNC § 2107 | [s-2107.md](s-2107.md) | § 2107. Same; modification of orders. | 1 | 1994-09-30 |
 | 14 PNC § 2108 | [s-2108.md](s-2108.md) | § 2108. Same; punishment of violations. | 1 | 1994-09-30 |
 | 14 PNC § 2109 | [s-2109.md](s-2109.md) | § 2109. Same; stay of execution. | 1 | 1994-09-30 |
-| 14 PNC § 2110 | [s-2110.md](s-2110.md) | § 2110. Exemptions. | 1 | 1994-09-30 |
+| 14 PNC § 2110 | [s-2110.md](s-2110.md) | § 2110. Exemptions. | 2 | 2021-05-14 |
+| 14 PNC § 2111 | [s-2111.md](s-2111.md) | § 2111. Limitation on lawyer fees in collection cases. | 1 | 2021-05-14 |
 | 14 PNC § 2201 | [s-2201.md](s-2201.md) | § 2201. Short title. | 1 | 1994-09-30 |
 | 14 PNC § 2202 | [s-2202.md](s-2202.md) | § 2202. Legislative findings and purposes. | 1 | 1994-09-30 |
-| 14 PNC § 2203 | [s-2203.md](s-2203.md) | § 2203. Power of courts to punish for criminal contempt. | 1 | 1994-09-30 |
-| 14 PNC § 2204 | [s-2204.md](s-2204.md) | § 2204. Power of courts to punish for civil contempt. | 1 | 1994-09-30 |
-| 14 PNC § 2205 | [s-2205.md](s-2205.md) | § 2205. Procedures; penalties; limitations. | 1 | 1994-09-30 |
+| 14 PNC § 2203 | [s-2203.md](s-2203.md) | § 2203. Power of courts to punish for criminal contempt. [Repealed] | 2 | 2021-05-14 |
+| 14 PNC § 2204 | [s-2204.md](s-2204.md) | § 2204. Power of courts to punish for civil contempt. | 2 | 2021-05-14 |
+| 14 PNC § 2205 | [s-2205.md](s-2205.md) | § 2205. Procedures; penalties; limitations. | 2 | 2021-05-14 |
 | 14 PNC § 2206 | [s-2206.md](s-2206.md) | § 2206. Appeal. | 1 | 1994-09-30 |
 | 14 PNC § 2207 | [s-2207.md](s-2207.md) | § 2207. Conflict of laws. | 1 | 1994-09-30 |
 | 14 PNC § 3001 | [s-3001.md](s-3001.md) | § 3001. Survival of claims after death of tort-feasor or other person liable. | 1 | 1994-09-30 |
@@ -89,9 +89,34 @@
 | 14 PNC § 3203 | [s-3203.md](s-3203.md) | § 3203. Pro rata shares. | 1 | 1994-09-30 |
 | 14 PNC § 3204 | [s-3204.md](s-3204.md) | § 3204. Enforcement. | 1 | 1994-09-30 |
 | 14 PNC § 3205 | [s-3205.md](s-3205.md) | § 3205. Release or covenant not to sue. | 1 | 1994-09-30 |
-| 14 PNC § 3206 | [s-3206.md](s-3206.md) | § 3206. Retroactivity. | 1 | 1994-09-30 |
+| 14 PNC § 3206 | [s-3206.md](s-3206.md) | § 3206. Retroactivity. | 2 | 2021-05-14 |
 | 14 PNC § 3301 | [s-3301.md](s-3301.md) | § 3301. Single publication to give rise to one cause of action only. | 1 | 1994-09-30 |
 | 14 PNC § 3302 | [s-3302.md](s-3302.md) | § 3302. Judgment as bar to other actions. | 1 | 1994-09-30 |
+| 14 PNC § 3401 | [s-3401.md](s-3401.md) | § 3401. Definitions. | 1 | 2021-05-14 |
+| 14 PNC § 3402 | [s-3402.md](s-3402.md) | § 3402. Direct action. | 1 | 2021-05-14 |
+| 14 PNC § 3403 | [s-3403.md](s-3403.md) | § 3403. Evidence. | 1 | 2021-05-14 |
+| 14 PNC § 3404 | [s-3404.md](s-3404.md) | § 3404. Limitations period. | 1 | 2021-05-14 |
+| 14 PNC § 3405 | [s-3405.md](s-3405.md) | § 3405. Retroactivity. | 1 | 2021-05-14 |
+| 14 PNC § 3406 | [s-3406.md](s-3406.md) | § 3406. Punitive damages, attorney fees and costs. | 1 | 2021-05-14 |
+| 14 PNC § 3501 | [s-3501.md](s-3501.md) | § 3501. Abolition of contributory negligence; assumption of risk; and last clear chance. | 1 | 2021-05-14 |
+| 14 PNC § 3502 | [s-3502.md](s-3502.md) | § 3502. Contributory negligence no bar; comparative negligence; findings of fact. | 1 | 2021-05-14 |
+| 14 PNC § 3503 | [s-3503.md](s-3503.md) | § 3503. Joint tort-feasors defined. | 1 | 2021-05-14 |
 | 14 PNC § 4001 | [s-4001.md](s-4001.md) | § 4001. Spouses. | 1 | 1994-09-30 |
 | 14 PNC § 4002 | [s-4002.md](s-4002.md) | § 4002. Certain conversations with anthropologists privileged. | 1 | 1994-09-30 |
 | 14 PNC § 4101 | [s-4101.md](s-4101.md) | § 4101. Official records. | 1 | 1994-09-30 |
+| 14 PNC § 4201 | [s-4201.md](s-4201.md) | § 4201. Defamation actions. | 1 | 2021-05-14 |
+| 14 PNC § 4301 | [s-4301.md](s-4301.md) | § 4301. Definitions. | 1 | 2021-05-14 |
+| 14 PNC § 4302 | [s-4302.md](s-4302.md) | § 4302. Application. | 1 | 2021-05-14 |
+| 14 PNC § 4303 | [s-4303.md](s-4303.md) | § 4303. Admissibility requirements for testimony. | 1 | 2021-05-14 |
+| 14 PNC § 4304 | [s-4304.md](s-4304.md) | § 4304. Form of testimony. | 1 | 2021-05-14 |
+| 14 PNC § 4305 | [s-4305.md](s-4305.md) | § 4305. Introduction of foreign material as evidence. | 1 | 2021-05-14 |
+| 14 PNC § 4306 | [s-4306.md](s-4306.md) | § 4306. Proof of service of documents abroad. | 1 | 2021-05-14 |
+| 14 PNC § 4307 | [s-4307.md](s-4307.md) | § 4307. Certificates relating to foreign material. | 1 | 2021-05-14 |
+| 14 PNC § 4308 | [s-4308.md](s-4308.md) | § 4308. Operation of other laws. | 1 | 2021-05-14 |
+| 14 PNC § 4401 | [s-4401.md](s-4401.md) | § 4401. Definitions. | 1 | 2021-05-14 |
+| 14 PNC § 4402 | [s-4402.md](s-4402.md) | § 4402. Apostille authority. | 1 | 2021-05-14 |
+| 14 PNC § 4403 | [s-4403.md](s-4403.md) | § 4403. Formalities required. | 1 | 2021-05-14 |
+| 14 PNC § 4404 | [s-4404.md](s-4404.md) | § 4404. Apostille certificate. | 1 | 2021-05-14 |
+| 14 PNC § 4405 | [s-4405.md](s-4405.md) | § 4405. Register of certificates. | 1 | 2021-05-14 |
+| 14 PNC § 4406 | [s-4406.md](s-4406.md) | § 4406. Treaties. | 1 | 2021-05-14 |
+| 14 PNC § 4407 | [s-4407.md](s-4407.md) | § 4407. Rules and fees. | 1 | 2021-05-14 |
