@@ -5,10 +5,10 @@
 | Provision | File | Heading | Versions | Last changed |
 | --- | --- | --- | ---: | --- |
 | 20 PNC § 101 | [s-0101.md](s-0101.md) | § 101. Short title. | 1 | 2021-05-14 |
-| 20 PNC § 102 | [s-0102.md](s-0102.md) | § 102. Definitions. | 1 | 2021-05-14 |
+| 20 PNC § 102 | [s-0102.md](s-0102.md) | § 102. Definitions. | 2 | 2021-05-26 |
 | 20 PNC § 106 | [s-0106.md](s-0106.md) | § 106. Biosecurity points of entry and departure. | 1 | 2021-05-14 |
 | 20 PNC § 107 | [s-0107.md](s-0107.md) | § 107. Designation of biosecurity holding areas. | 1 | 2021-05-14 |
-| 20 PNC § 108 | [s-0108.md](s-0108.md) | § 108. Management of biosecurity holding areas. | 1 | 2021-05-14 |
+| 20 PNC § 108 | [s-0108.md](s-0108.md) | § 108. Management of biosecurity holding areas. | 2 | 2021-05-26 |
 | 20 PNC § 109 | [s-0109.md](s-0109.md) | § 109. Biosecurity clearance agents. | 1 | 2021-05-14 |
 | 20 PNC § 111 | [s-0111.md](s-0111.md) | § 111. Biosecurity arrival declaration. | 1 | 2021-05-14 |
 | 20 PNC § 112 | [s-0112.md](s-0112.md) | § 112. Biosecurity landing clearance. | 1 | 2021-05-14 |
@@ -69,7 +69,7 @@
 | 20 PNC § 173 | [s-0173.md](s-0173.md) | § 173. Declaration of a biosecurity emergency area. | 1 | 2021-05-14 |
 | 20 PNC § 174 | [s-0174.md](s-0174.md) | § 174. Response to a biosecurity emergency. | 1 | 2021-05-14 |
 | 20 PNC § 175 | [s-0175.md](s-0175.md) | § 175. Action in a biosecurity emergency area. | 1 | 2021-05-14 |
-| 20 PNC § 177 | [s-0177.md](s-0177.md) | § 177. Organization of the Division of Biosecurity. | 1 | 2021-05-14 |
+| 20 PNC § 177 | [s-0177.md](s-0177.md) | § 177. Organization of the Division of Biosecurity. | 2 | 2021-05-26 |
 | 20 PNC § 178 | [s-0178.md](s-0178.md) | § 178. Biosecurity registers and records. | 1 | 2021-05-14 |
 | 20 PNC § 179 | [s-0179.md](s-0179.md) | § 179. Status of biosecurity registers and records. | 1 | 2021-05-14 |
 | 20 PNC § 181 | [s-0181.md](s-0181.md) | § 181. Fees, charges and fines. | 1 | 2021-05-14 |
@@ -91,7 +91,7 @@
 | 20 PNC § 1002 | [s-1002.md](s-1002.md) | § 1002. Definitions. | 1 | 2021-05-14 |
 | 20 PNC § 1003 | [s-1003.md](s-1003.md) | § 1003. Nonconforming labels prohibited. | 1 | 2021-05-14 |
 | 20 PNC § 1004 | [s-1004.md](s-1004.md) | § 1004. Contents of label. | 1 | 2021-05-14 |
-| 20 PNC § 1005 | [s-1005.md](s-1005.md) | § 1005. Local relabeling. | 1 | 2021-05-14 |
-| 20 PNC § 1006 | [s-1006.md](s-1006.md) | § 1006. Rules and regulations. | 1 | 2021-05-14 |
+| 20 PNC § 1005 | [s-1005.md](s-1005.md) | § 1005. Local relabeling. | 2 | 2021-05-26 |
+| 20 PNC § 1006 | [s-1006.md](s-1006.md) | § 1006. Rules and regulations. | 2 | 2021-05-26 |
 | 20 PNC § 1007 | [s-1007.md](s-1007.md) | § 1007. Enforcement. | 1 | 2021-05-14 |
 | 20 PNC § 1008 | [s-1008.md](s-1008.md) | § 1008. Penalties. | 1 | 2021-05-14 |
