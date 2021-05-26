@@ -7,7 +7,7 @@
 | 21 PNC § 101 | [s-0101.md](s-0101.md) | § 101. Proceedings for annulment, divorce, or adoption; petitions. | 1 | 1994-09-30 |
 | 21 PNC § 102 | [s-0102.md](s-0102.md) | § 102. Same; appeal and review. | 1 | 1994-09-30 |
 | 21 PNC § 103 | [s-0103.md](s-0103.md) | § 103. Same; local custom recognized. | 1 | 1994-09-30 |
-| 21 PNC § 104 | [s-0104.md](s-0104.md) | § 104. Same; confirmation in accordance with recognized custom. | 2 | 2021-05-14 |
+| 21 PNC § 104 | [s-0104.md](s-0104.md) | § 104. Same; confirmation in accordance with recognized custom. | 3 | 2021-05-26 |
 | 21 PNC § 105 | [s-0105.md](s-0105.md) | § 105. Age of majority. | 2 | 2021-05-14 |
 | 21 PNC § 201 | [s-0201.md](s-0201.md) | § 201. Marriage between two noncitizens or noncitizen and citizen; requisites of marriage contract. | 2 | 2021-05-14 |
 | 21 PNC § 202 | [s-0202.md](s-0202.md) | § 202. Same; license. | 2 | 2021-05-14 |
@@ -78,7 +78,7 @@
 | 21 PNC § 609 | [s-0609.md](s-0609.md) | § 609. Confidential nature of identities of child victims and witnesses. | 1 | 2021-05-14 |
 | 21 PNC § 701 | [s-0701.md](s-0701.md) | § 701. Short title. | 1 | 2021-05-14 |
 | 21 PNC § 702 | [s-0702.md](s-0702.md) | § 702. Purpose. | 1 | 2021-05-14 |
-| 21 PNC § 704 | [s-0704.md](s-0704.md) | § 704. Establishment of a Palau National Framework on Early Childhood Council. | 1 | 2021-05-14 |
+| 21 PNC § 704 | [s-0704.md](s-0704.md) | § 704. Establishment of a Palau National Framework on Early Childhood Council. | 2 | 2021-05-26 |
 | 21 PNC § 705 | [s-0705.md](s-0705.md) | § 705. Powers, duties and functions of the Palau National Framework on Early Childhood Council. | 1 | 2021-05-14 |
 | 21 PNC § 706 | [s-0706.md](s-0706.md) | § 706. Monitoring, reporting and evaluation by Ministry of Health and Human Services. | 1 | 2021-05-14 |
 | 21 PNC § 801 | [s-0801.md](s-0801.md) | § 801. Short title. | 1 | 2021-05-14 |
@@ -119,7 +119,7 @@
 | 21 PNC § 925 | [s-0925.md](s-0925.md) | § 925. Advertisements and license number. | 1 | 2021-05-14 |
 | 21 PNC § 926 | [s-0926.md](s-0926.md) | § 926. Inspection. | 1 | 2021-05-14 |
 | 21 PNC § 927 | [s-0927.md](s-0927.md) | § 927. Renewal of license; nontransferability. | 1 | 2021-05-14 |
-| 21 PNC § 1001 | [s-1001.md](s-1001.md) | § 1001. Designation of Office to Oversee National Aging Care. | 1 | 2021-05-14 |
+| 21 PNC § 1001 | [s-1001.md](s-1001.md) | § 1001. Designation of Office to Oversee National Aging Care. | 2 | 2021-05-26 |
 | 21 PNC § 1002 | [s-1002.md](s-1002.md) | § 1002. National Policy on Care for the Aging. | 1 | 2021-05-14 |
 | 21 PNC § 1003 | [s-1003.md](s-1003.md) | § 1003. Reporting; coordination; review of National Policy on Care for the Aging. | 1 | 2021-05-14 |
 | 21 PNC § 1004 | [s-1004.md](s-1004.md) | § 1004. Creation and recommendation of plan for a Social Service and Care Center for the Aging. | 1 | 2021-05-14 |
