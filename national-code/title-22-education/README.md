@@ -19,7 +19,7 @@
 | 22 PNC § 121 | [s-0121.md](s-0121.md) | § 121. Mandatory Palauan courses. | 1 | 2021-05-14 |
 | 22 PNC § 122 | [s-0122.md](s-0122.md) | § 122. Applicability. | 1 | 2021-05-14 |
 | 22 PNC § 131 | [s-0131.md](s-0131.md) | § 131. Board of education; established; members; compensation. | 2 | 2021-05-14 |
-| 22 PNC § 132 | [s-0132.md](s-0132.md) | § 132. Same; officers; quorum; meetings. | 2 | 2021-05-14 |
+| 22 PNC § 132 | [s-0132.md](s-0132.md) | § 132. Same; officers; quorum; meetings. | 3 | 2021-05-26 |
 | 22 PNC § 133 | [s-0133.md](s-0133.md) | § 133. Same; compensation and expenses. | 1 | 1994-09-30 |
 | 22 PNC § 134 | [s-0134.md](s-0134.md) | § 134. Same; duties and functions. | 2 | 2021-05-14 |
 | 22 PNC § 141 | [s-0141.md](s-0141.md) | § 141. State or community boards of education. | 1 | 1994-09-30 |
