@@ -8,9 +8,9 @@
 | 34 PNC § 102 | [s-0102.md](s-0102.md) | § 102. Promulgation of health regulations. | 1 | 1994-09-30 |
 | 34 PNC § 103 | [s-0103.md](s-0103.md) | § 103. Certificates, permits and licenses. | 1 | 1994-09-30 |
 | 34 PNC § 104 | [s-0104.md](s-0104.md) | § 104. Penalty for violation of regulations. | 2 | 2021-05-14 |
-| 34 PNC § 105 | [s-0105.md](s-0105.md) | § 105. Health and social impact. | 1 | 2021-05-14 |
-| 34 PNC § 201 | [s-0201.md](s-0201.md) | § 201. Definitions. | 1 | 2021-05-14 |
-| 34 PNC § 202 | [s-0202.md](s-0202.md) | § 202. Establishment of Board of Health Professions; regulations. | 1 | 2021-05-14 |
+| 34 PNC § 105 | [s-0105.md](s-0105.md) | § 105. Health and social impact. | 2 | 2021-05-26 |
+| 34 PNC § 201 | [s-0201.md](s-0201.md) | § 201. Definitions. | 2 | 2021-05-26 |
+| 34 PNC § 202 | [s-0202.md](s-0202.md) | § 202. Establishment of Board of Health Professions; regulations. | 2 | 2021-05-26 |
 | 34 PNC § 203 | [s-0203.md](s-0203.md) | § 203. Functions and duties. | 1 | 2021-05-14 |
 | 34 PNC § 204 | [s-0204.md](s-0204.md) | § 204. Composition of Board. | 1 | 2021-05-14 |
 | 34 PNC § 205 | [s-0205.md](s-0205.md) | § 205. Terms of office; qualifications. | 1 | 2021-05-14 |
@@ -32,20 +32,20 @@
 | 34 PNC § 221 | [s-0221.md](s-0221.md) | § 221. Violations. | 1 | 2021-05-14 |
 | 34 PNC § 222 | [s-0222.md](s-0222.md) | § 222. Exceptions. | 1 | 2021-05-14 |
 | 34 PNC § 223 | [s-0223.md](s-0223.md) | § 223. Penalties. | 1 | 2021-05-14 |
-| 34 PNC § 224 | [s-0224.md](s-0224.md) | § 224. Authority. | 1 | 2021-05-14 |
+| 34 PNC § 224 | [s-0224.md](s-0224.md) | § 224. Authority. | 2 | 2021-05-26 |
 | 34 PNC § 225 | [s-0225.md](s-0225.md) | § 225. Establish fees. | 1 | 2021-05-14 |
 | 34 PNC § 226 | [s-0226.md](s-0226.md) | § 226. Transition. | 1 | 2021-05-14 |
 | 34 PNC § 227 | [s-0227.md](s-0227.md) | § 227. Good samaritans; emergency medical care rendered at scene of emergency. | 1 | 2021-05-14 |
-| 34 PNC § 301 | [s-0301.md](s-0301.md) | § 301. Equipment required for ambulances. | 2 | 2021-05-14 |
-| 34 PNC § 302 | [s-0302.md](s-0302.md) | § 302. Staffing required for ambulances. | 2 | 2021-05-14 |
+| 34 PNC § 301 | [s-0301.md](s-0301.md) | § 301. Equipment required for ambulances. | 3 | 2021-05-26 |
+| 34 PNC § 302 | [s-0302.md](s-0302.md) | § 302. Staffing required for ambulances. | 3 | 2021-05-26 |
 | 34 PNC § 303 | [s-0303.md](s-0303.md) | § 303. Certification of emergency ambulance service personnel. | 2 | 2021-05-14 |
 | 34 PNC § 304 | [s-0304.md](s-0304.md) | § 304. Renewal of certification. | 2 | 2021-05-14 |
-| 34 PNC § 305 | [s-0305.md](s-0305.md) | § 305. Supervision. | 2 | 2021-05-14 |
-| 34 PNC § 331 | [s-0331.md](s-0331.md) | § 331. Fees for services. | 2 | 2021-05-14 |
-| 34 PNC § 332 | [s-0332.md](s-0332.md) | § 332. Hospital Trust Fund. | 1 | 2021-05-14 |
-| 34 PNC § 333 | [s-0333.md](s-0333.md) | § 333. Medical Referrals Committee. | 1 | 2021-05-14 |
+| 34 PNC § 305 | [s-0305.md](s-0305.md) | § 305. Supervision. | 3 | 2021-05-26 |
+| 34 PNC § 331 | [s-0331.md](s-0331.md) | § 331. Fees for services. | 3 | 2021-05-26 |
+| 34 PNC § 332 | [s-0332.md](s-0332.md) | § 332. Hospital Trust Fund. | 2 | 2021-05-26 |
+| 34 PNC § 333 | [s-0333.md](s-0333.md) | § 333. Medical Referrals Committee. | 2 | 2021-05-26 |
 | 34 PNC § 401 | [s-0401.md](s-0401.md) | § 401. Definitions. | 2 | 2021-05-14 |
-| 34 PNC § 402 | [s-0402.md](s-0402.md) | § 402. Institutional Review Board membership. | 2 | 2021-05-14 |
+| 34 PNC § 402 | [s-0402.md](s-0402.md) | § 402. Institutional Review Board membership. | 3 | 2021-05-26 |
 | 34 PNC § 403 | [s-0403.md](s-0403.md) | § 403. Powers and Duties of the Institutional Review Board. | 2 | 2021-05-14 |
 | 34 PNC § 404 | [s-0404.md](s-0404.md) | § 404. Research application and review procedures. | 2 | 2021-05-14 |
 | 34 PNC § 405 | [s-0405.md](s-0405.md) | § 405. Duties of researchers. | 2 | 2021-05-14 |
@@ -93,7 +93,7 @@
 | 34 PNC § 802 | [s-0802.md](s-0802.md) | § 802. Prohibition. | 1 | 1994-09-30 |
 | 34 PNC § 803 | [s-0803.md](s-0803.md) | § 803. Posting of notice. | 1 | 1994-09-30 |
 | 34 PNC § 804 | [s-0804.md](s-0804.md) | § 804. Betel-nut chewing regulation | 1 | 1994-09-30 |
-| 34 PNC § 901 | [s-0901.md](s-0901.md) | § 901. Definitions. | 1 | 2021-05-14 |
+| 34 PNC § 901 | [s-0901.md](s-0901.md) | § 901. Definitions. | 2 | 2021-05-26 |
 | 34 PNC § 902 | [s-0902.md](s-0902.md) | § 902. Cancer registry. | 1 | 2021-05-14 |
 | 34 PNC § 903 | [s-0903.md](s-0903.md) | § 903. Participation in program. | 1 | 2021-05-14 |
 | 34 PNC § 904 | [s-0904.md](s-0904.md) | § 904. Confidentiality. | 1 | 2021-05-14 |
@@ -118,7 +118,7 @@
 | 34 PNC § 1111 | [s-1111.md](s-1111.md) | § 1111. Penalties. | 2 | 2021-05-14 |
 | 34 PNC § 1112 | [s-1112.md](s-1112.md) | § 1112. Conflict of chapter with other laws or regulations. | 1 | 1994-09-30 |
 | 34 PNC § 1201 | [s-1201.md](s-1201.md) | § 1201. Short title. | 1 | 1994-09-30 |
-| 34 PNC § 1202 | [s-1202.md](s-1202.md) | § 1202. Definitions. | 2 | 2021-05-14 |
+| 34 PNC § 1202 | [s-1202.md](s-1202.md) | § 1202. Definitions. | 3 | 2021-05-26 |
 | 34 PNC § 1203 | [s-1203.md](s-1203.md) | § 1203. Requirements for permit. | 1 | 1994-09-30 |
 | 34 PNC § 1204 | [s-1204.md](s-1204.md) | § 1204. Applicability. | 1 | 1994-09-30 |
 | 34 PNC § 1205 | [s-1205.md](s-1205.md) | § 1205. Public sewer connection requirement. | 2 | 2021-05-14 |
@@ -134,7 +134,7 @@
 | 34 PNC § 1215 | [s-1215.md](s-1215.md) | § 1215. Changeover from septic tank to public sewer. | 1 | 1994-09-30 |
 | 34 PNC § 1216 | [s-1216.md](s-1216.md) | § 1216. Discharge into public sewer. | 1 | 1994-09-30 |
 | 34 PNC § 1217 | [s-1217.md](s-1217.md) | § 1217. Discharge of waste or water into public sewer. | 1 | 1994-09-30 |
-| 34 PNC § 1218 | [s-1218.md](s-1218.md) | § 1218. Discharge prohibitions. | 2 | 2021-05-14 |
+| 34 PNC § 1218 | [s-1218.md](s-1218.md) | § 1218. Discharge prohibitions. | 3 | 2021-05-26 |
 | 34 PNC § 1219 | [s-1219.md](s-1219.md) | § 1219. Disposal of waste to public sanitary sewers. | 1 | 1994-09-30 |
 | 34 PNC § 1220 | [s-1220.md](s-1220.md) | § 1220. Grease, oil, and sand interceptors. | 1 | 1994-09-30 |
 | 34 PNC § 1221 | [s-1221.md](s-1221.md) | § 1221. Preliminary treatment. | 1 | 1994-09-30 |
@@ -294,7 +294,7 @@
 | 34 PNC § 5313 | [s-5313.md](s-5313.md) | § 5313. Mutual aid. | 1 | 1994-09-30 |
 | 34 PNC § 5314 | [s-5314.md](s-5314.md) | § 5314. Weather modification. | 1 | 1994-09-30 |
 | 34 PNC § 5401 | [s-5401.md](s-5401.md) | § 5401. Definitions. | 2 | 2021-05-14 |
-| 34 PNC § 5402 | [s-5402.md](s-5402.md) | § 5402. Police First Aid Training and Certification Council; established; powers and duties. | 2 | 2021-05-14 |
+| 34 PNC § 5402 | [s-5402.md](s-5402.md) | § 5402. Police First Aid Training and Certification Council; established; powers and duties. | 3 | 2021-05-26 |
 | 34 PNC § 5403 | [s-5403.md](s-5403.md) | § 5403. Police first aid training programs. | 1 | 1994-09-30 |
 | 34 PNC § 5404 | [s-5404.md](s-5404.md) | § 5404. Police to apply first aid in emergency situation. | 2 | 2021-05-14 |
 | 34 PNC § 5405 | [s-5405.md](s-5405.md) | § 5405. Selection and training requirements. | 1 | 1994-09-30 |
@@ -323,10 +323,10 @@
 | 34 PNC § 7009 | [s-7009.md](s-7009.md) | § 7009. Annual report and recommendations. | 2 | 2021-05-14 |
 | 34 PNC § 7010 | [s-7010.md](s-7010.md) | § 7010. Republic of Palau Emergency Housing Revolving Loan Fund. | 2 | 2021-05-14 |
 | 34 PNC § 7011 | [s-7011.md](s-7011.md) | § 7011. Affordable housing loans; inflation. | 2 | 2021-05-14 |
-| 34 PNC § 7012 | [s-7012.md](s-7012.md) | § 7012. Mortgage restructuring for loans financed with Mega Bank Loan No. 025-105003. | 2 | 2021-05-14 |
+| 34 PNC § 7012 | [s-7012.md](s-7012.md) | § 7012. Mortgage restructuring for loans financed with Mega Bank Loan No. 025-105003. | 3 | 2021-05-26 |
 | 34 PNC § 7013 | [s-7013.md](s-7013.md) | § 7013. Housing Development Loan Project; PHA participation. | 2 | 2021-05-14 |
 | 34 PNC § 7101 | [s-7101.md](s-7101.md) | § 7101. Definitions. | 1 | 2021-05-14 |
-| 34 PNC § 7102 | [s-7102.md](s-7102.md) | § 7102. Establishment of the National Housing Commission. | 1 | 2021-05-14 |
+| 34 PNC § 7102 | [s-7102.md](s-7102.md) | § 7102. Establishment of the National Housing Commission. | 2 | 2021-05-26 |
 | 34 PNC § 7103 | [s-7103.md](s-7103.md) | § 7103. National Housing Commission: policy authority and statement of purpose. | 1 | 2021-05-14 |
 | 34 PNC § 7104 | [s-7104.md](s-7104.md) | § 7104. Urban planning. | 1 | 2021-05-14 |
 | 34 PNC § 7105 | [s-7105.md](s-7105.md) | § 7105. Subdivisions. | 1 | 2021-05-14 |
@@ -352,7 +352,7 @@
 | 34 PNC § 8503 | [s-8503.md](s-8503.md) | § 8503. Monthly stipend. | 1 | 2021-05-14 |
 | 34 PNC § 8504 | [s-8504.md](s-8504.md) | § 8504. Funding. | 1 | 2021-05-14 |
 | 34 PNC § 8505 | [s-8505.md](s-8505.md) | § 8505. Ineligible individuals. | 1 | 2021-05-14 |
-| 34 PNC § 8601 | [s-8601.md](s-8601.md) | § 8601. Definitions. | 1 | 2021-05-14 |
+| 34 PNC § 8601 | [s-8601.md](s-8601.md) | § 8601. Definitions. | 2 | 2021-05-26 |
 | 34 PNC § 8602 | [s-8602.md](s-8602.md) | § 8602. Sale of a designated product. | 1 | 2021-05-14 |
 | 34 PNC § 8603 | [s-8603.md](s-8603.md) | § 8603. Promotion. | 1 | 2021-05-14 |
 | 34 PNC § 8604 | [s-8604.md](s-8604.md) | § 8604. Prohibitions related to labels of designated products. | 1 | 2021-05-14 |
@@ -366,11 +366,11 @@
 | 34 PNC § 8612 | [s-8612.md](s-8612.md) | § 8612. Informational and educational materials about infant formula, follow-up formula, or feeding bottles. | 1 | 2021-05-14 |
 | 34 PNC § 8613 | [s-8613.md](s-8613.md) | § 8613. Product information for health professionals. | 1 | 2021-05-14 |
 | 34 PNC § 8614 | [s-8614.md](s-8614.md) | § 8614. Submission of material to Advisory Board. | 1 | 2021-05-14 |
-| 34 PNC § 8615 | [s-8615.md](s-8615.md) | § 8615. Implementation. | 1 | 2021-05-14 |
-| 34 PNC § 8616 | [s-8616.md](s-8616.md) | § 8616. National Advisory Board for the promotion and protection of breastfeeding. | 1 | 2021-05-14 |
+| 34 PNC § 8615 | [s-8615.md](s-8615.md) | § 8615. Implementation. | 2 | 2021-05-26 |
+| 34 PNC § 8616 | [s-8616.md](s-8616.md) | § 8616. National Advisory Board for the promotion and protection of breastfeeding. | 2 | 2021-05-26 |
 | 34 PNC § 8617 | [s-8617.md](s-8617.md) | § 8617. Administration of the Advisory Board. | 1 | 2021-05-14 |
 | 34 PNC § 8618 | [s-8618.md](s-8618.md) | § 8618. Powers and functions of the Advisory Board. | 1 | 2021-05-14 |
-| 34 PNC § 8619 | [s-8619.md](s-8619.md) | § 8619. Registration of designated products. | 1 | 2021-05-14 |
+| 34 PNC § 8619 | [s-8619.md](s-8619.md) | § 8619. Registration of designated products. | 2 | 2021-05-26 |
 | 34 PNC § 8620 | [s-8620.md](s-8620.md) | § 8620. Inspectors. | 1 | 2021-05-14 |
 | 34 PNC § 8621 | [s-8621.md](s-8621.md) | § 8621. Powers of inspectors. | 1 | 2021-05-14 |
 | 34 PNC § 8622 | [s-8622.md](s-8622.md) | § 8622. Procedure for inspectors. | 1 | 2021-05-14 |
@@ -382,4 +382,4 @@
 | 34 PNC § 8628 | [s-8628.md](s-8628.md) | § 8628. Strict liability for officers, directors, etc. | 1 | 2021-05-14 |
 | 34 PNC § 8629 | [s-8629.md](s-8629.md) | § 8629. Institution of prosecution. | 1 | 2021-05-14 |
 | 34 PNC § 8630 | [s-8630.md](s-8630.md) | § 8630. Public enforcement. | 1 | 2021-05-14 |
-| 34 PNC § 8631 | [s-8631.md](s-8631.md) | § 8631. Power to make rules and regulations. | 1 | 2021-05-14 |
+| 34 PNC § 8631 | [s-8631.md](s-8631.md) | § 8631. Power to make rules and regulations. | 2 | 2021-05-26 |
