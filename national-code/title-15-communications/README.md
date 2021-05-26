@@ -5,14 +5,14 @@
 | Provision | File | Heading | Versions | Last changed |
 | --- | --- | --- | ---: | --- |
 | 15 PNC § 101 | [s-0101.md](s-0101.md) | § 101. Short title. | 2 | 2021-05-14 |
-| 15 PNC § 102 | [s-0102.md](s-0102.md) | § 102. Exclusions. | 2 | 2021-05-14 |
-| 15 PNC § 103 | [s-0103.md](s-0103.md) | § 103. Definitions. | 2 | 2021-05-14 |
+| 15 PNC § 102 | [s-0102.md](s-0102.md) | § 102. Exclusions. | 3 | 2021-05-26 |
+| 15 PNC § 103 | [s-0103.md](s-0103.md) | § 103. Definitions. | 3 | 2021-05-26 |
 | 15 PNC § 201 | [s-0201.md](s-0201.md) | § 201. Creation of corporation; general provisions. | 2 | 2021-05-14 |
 | 15 PNC § 202 | [s-0202.md](s-0202.md) | § 202. Board of Directors, terms, vacancies, quorums, and compensation. | 2 | 2021-05-14 |
 | 15 PNC § 203 | [s-0203.md](s-0203.md) | § 203. Public meetings and official documents. | 2 | 2021-05-14 |
 | 15 PNC § 204 | [s-0204.md](s-0204.md) | § 204. Appointment of general manager. | 2 | 2021-05-14 |
 | 15 PNC § 205 | [s-0205.md](s-0205.md) | § 205. Powers and responsibilities of PNCC. | 1 | 2021-05-14 |
-| 15 PNC § 206 | [s-0206.md](s-0206.md) | § 206. Status of PNCC. | 1 | 2021-05-14 |
+| 15 PNC § 206 | [s-0206.md](s-0206.md) | § 206. Status of PNCC. | 2 | 2021-05-26 |
 | 15 PNC § 207 | [s-0207.md](s-0207.md) | § 207. Fiscal authority of corporation; audits. | 1 | 2021-05-14 |
 | 15 PNC § 208 | [s-0208.md](s-0208.md) | § 208. PNCC Fund. | 1 | 2021-05-14 |
 | 15 PNC § 209 | [s-0209.md](s-0209.md) | § 209. Construction of chapter. | 1 | 2021-05-14 |
@@ -61,20 +61,20 @@
 | 15 PNC § 432 | [s-0432.md](s-0432.md) | § 432. Universal access obligation. | 1 | 2021-05-14 |
 | 15 PNC § 433 | [s-0433.md](s-0433.md) | § 433. Eligibility for universal access funding. | 1 | 2021-05-14 |
 | 15 PNC § 434 | [s-0434.md](s-0434.md) | § 434. Administration of universal access obligations. | 1 | 2021-05-14 |
-| 15 PNC § 435 | [s-0435.md](s-0435.md) | § 435. Universal Access Revolving Fund. | 1 | 2021-05-14 |
-| 15 PNC § 436 | [s-0436.md](s-0436.md) | § 436. Universal access levy. | 1 | 2021-05-14 |
-| 15 PNC § 437 | [s-0437.md](s-0437.md) | § 437. Universal access levy cash waterfall. | 1 | 2021-05-14 |
+| 15 PNC § 435 | [s-0435.md](s-0435.md) | § 435. Universal Access Revolving Fund. | 2 | 2021-05-26 |
+| 15 PNC § 436 | [s-0436.md](s-0436.md) | § 436. Universal access levy; deduction. | 2 | 2021-05-26 |
+| 15 PNC § 437 | [s-0437.md](s-0437.md) | § 437. Universal access levy cash waterfall. | 2 | 2021-05-26 |
 | 15 PNC § 438 | [s-0438.md](s-0438.md) | § 438. Universal access rules. | 1 | 2021-05-14 |
 | 15 PNC § 439 | [s-0439.md](s-0439.md) | § 439. Universal Access Plan. | 1 | 2021-05-14 |
 | 15 PNC § 440 | [s-0440.md](s-0440.md) | § 440. Universal access projects. | 1 | 2021-05-14 |
 | 15 PNC § 441 | [s-0441.md](s-0441.md) | § 441. Provision of universal access services. | 1 | 2021-05-14 |
-| 15 PNC § 442 | [s-0442.md](s-0442.md) | § 442. Existing telecommunications facilities. | 1 | 2021-05-14 |
-| 15 PNC § 443 | [s-0443.md](s-0443.md) | § 443. New telecommunications facilities. | 1 | 2021-05-14 |
+| 15 PNC § 442 | [s-0442.md](s-0442.md) | § 442. Existing telecommunications facilities. | 2 | 2021-05-26 |
+| 15 PNC § 443 | [s-0443.md](s-0443.md) | § 443. New telecommunications facilities. | 2 | 2021-05-26 |
 | 15 PNC § 444 | [s-0444.md](s-0444.md) | § 444. Land access charges. | 1 | 2021-05-14 |
 | 15 PNC § 445 | [s-0445.md](s-0445.md) | § 445. Restoration after use. | 1 | 2021-05-14 |
-| 15 PNC § 446 | [s-0446.md](s-0446.md) | § 446. Appointment and powers of Inspectors. | 1 | 2021-05-14 |
+| 15 PNC § 446 | [s-0446.md](s-0446.md) | § 446. Appointment and powers of Inspectors. | 2 | 2021-05-26 |
 | 15 PNC § 447 | [s-0447.md](s-0447.md) | § 447. Search warrant. | 1 | 2021-05-14 |
-| 15 PNC § 448 | [s-0448.md](s-0448.md) | § 448. Requirement to supply information or documents or give evidence. | 1 | 2021-05-14 |
+| 15 PNC § 448 | [s-0448.md](s-0448.md) | § 448. Requirement to supply information or documents or give evidence. | 2 | 2021-05-26 |
 | 15 PNC § 449 | [s-0449.md](s-0449.md) | § 449. Interception, disclosure, and use of communications. | 1 | 2021-05-14 |
 | 15 PNC § 450 | [s-0450.md](s-0450.md) | § 450. Offenses. | 1 | 2021-05-14 |
 | 15 PNC § 451 | [s-0451.md](s-0451.md) | § 451. Penalties. | 1 | 2021-05-14 |
@@ -105,7 +105,7 @@
 | 15 PNC § 704 | [s-0704.md](s-0704.md) | § 704. Belau Submarine Cable Corporation exemptions. | 1 | 2021-05-14 |
 | 15 PNC § 705 | [s-0705.md](s-0705.md) | § 705. Conversion of statutory authorizations to licenses. | 1 | 2021-05-14 |
 | 15 PNC § 706 | [s-0706.md](s-0706.md) | § 706. Other license conversions; pending Division proceedings. | 1 | 2021-05-14 |
-| 15 PNC § 707 | [s-0707.md](s-0707.md) | § 707. Moratorium on the issuance of telecommunications licenses. | 1 | 2021-05-14 |
+| 15 PNC § 707 | [s-0707.md](s-0707.md) | § 707. Moratorium on the issuance of telecommunications licenses. | 2 | 2021-05-26 |
 | 15 PNC § 708 | [s-0708.md](s-0708.md) | § 708. Cybersecurity Framework. | 1 | 2021-05-14 |
 | 15 PNC § 801 | [s-0801.md](s-0801.md) | § 801. Establishment of Belau Submarine Cable Corporation. | 1 | 2021-05-14 |
 | 15 PNC § 802 | [s-0802.md](s-0802.md) | § 802. Duration. | 1 | 2021-05-14 |
