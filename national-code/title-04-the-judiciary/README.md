@@ -13,13 +13,13 @@
 | 4 PNC § 107 | [s-0107.md](s-0107.md) | § 107. Costs and fees. | 1 | 1994-09-30 |
 | 4 PNC § 108 | [s-0108.md](s-0108.md) | § 108. Disposition of fines and fees. | 1 | 1994-09-30 |
 | 4 PNC § 109 | [s-0109.md](s-0109.md) | § 109. Authority to administer oaths and take acknowledgments. | 1 | 1994-09-30 |
-| 4 PNC § 201 | [s-0201.md](s-0201.md) | § 201. Supreme Court; composition. | 1 | 1994-09-30 |
+| 4 PNC § 201 | [s-0201.md](s-0201.md) | § 201. Supreme Court; composition. | 2 | 2021-05-26 |
 | 4 PNC § 202 | [s-0202.md](s-0202.md) | § 202. National Court; composition. | 1 | 1994-09-30 |
 | 4 PNC § 203 | [s-0203.md](s-0203.md) | § 203. Court of Common Pleas and Land Court; composition. | 2 | 2021-05-14 |
 | 4 PNC § 204 | [s-0204.md](s-0204.md) | § 204. Same; judges' qualifications; appointment of Land Court Judges. | 2 | 2021-05-14 |
-| 4 PNC § 205 | [s-0205.md](s-0205.md) | § 205. Same; tenure of judges and hearing officers. | 2 | 2021-05-14 |
-| 4 PNC § 206 | [s-0206.md](s-0206.md) | § 206. Same; civil jurisdiction. | 2 | 2021-05-14 |
-| 4 PNC § 207 | [s-0207.md](s-0207.md) | § 207. Court of Common Pleas; criminal jurisdiction. | 2 | 2021-05-14 |
+| 4 PNC § 205 | [s-0205.md](s-0205.md) | § 205. Same; tenure of judges and hearing officers. | 3 | 2021-05-26 |
+| 4 PNC § 206 | [s-0206.md](s-0206.md) | § 206. Same; civil jurisdiction. | 3 | 2021-05-26 |
+| 4 PNC § 207 | [s-0207.md](s-0207.md) | § 207. Court of Common Pleas; criminal jurisdiction. | 3 | 2021-05-26 |
 | 4 PNC § 208 | [s-0208.md](s-0208.md) | § 208. Land Court Jurisdiction. | 1 | 2021-05-14 |
 | 4 PNC § 209 | [s-0209.md](s-0209.md) | § 209. Training program. | 1 | 2021-05-14 |
 | 4 PNC § 301 | [s-0301.md](s-0301.md) | § 301. Appointment of justices and judges. | 2 | 2021-05-14 |
