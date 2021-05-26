@@ -32,7 +32,7 @@
 | 37 PNC § 417 | [s-0417.md](s-0417.md) | § 417. Transition of authority of water and waste water operations to PPUC. | 1 | 2021-05-14 |
 | 37 PNC § 418 | [s-0418.md](s-0418.md) | § 418. Severability. | 1 | 2021-05-14 |
 | 37 PNC § 419 | [s-0419.md](s-0419.md) | § 419. Palau Energy Administration as energy regulator. | 1 | 2021-05-14 |
-| 37 PNC § 501 | [s-0501.md](s-0501.md) | § 501. Definitions. | 1 | 2021-05-14 |
+| 37 PNC § 501 | [s-0501.md](s-0501.md) | § 501. Definitions. | 2 | 2021-05-26 |
 | 37 PNC § 502 | [s-0502.md](s-0502.md) | § 502. Excavation and demolition permits. | 1 | 2021-05-14 |
 | 37 PNC § 503 | [s-0503.md](s-0503.md) | § 503. Prohibition. | 1 | 2021-05-14 |
 | 37 PNC § 504 | [s-0504.md](s-0504.md) | § 504. Notice of intent to excavate or demolish. | 1 | 2021-05-14 |
@@ -51,8 +51,8 @@
 | 37 PNC § 606 | [s-0606.md](s-0606.md) | § 606. Regulations. | 1 | 2021-05-14 |
 | 37 PNC § 701 | [s-0701.md](s-0701.md) | § 701. Short title. | 1 | 2021-05-14 |
 | 37 PNC § 702 | [s-0702.md](s-0702.md) | § 702. Intent and purpose. | 1 | 2021-05-14 |
-| 37 PNC § 703 | [s-0703.md](s-0703.md) | § 703. Definitions. | 1 | 2021-05-14 |
-| 37 PNC § 704 | [s-0704.md](s-0704.md) | § 704. Energy Administration; establishment, duties and powers. | 1 | 2021-05-14 |
+| 37 PNC § 703 | [s-0703.md](s-0703.md) | § 703. Definitions. | 2 | 2021-05-26 |
+| 37 PNC § 704 | [s-0704.md](s-0704.md) | § 704. Energy Administration; establishment, duties and powers. | 2 | 2021-05-26 |
 | 37 PNC § 705 | [s-0705.md](s-0705.md) | § 705. National Energy Policy. | 1 | 2021-05-14 |
 | 37 PNC § 706 | [s-0706.md](s-0706.md) | § 706. Palau Annual Energy Report. | 1 | 2021-05-14 |
 | 37 PNC § 707 | [s-0707.md](s-0707.md) | § 707. Independent Power Producers. | 1 | 2021-05-14 |
