@@ -82,7 +82,7 @@
 | 35 PNC § 812 | [s-0812.md](s-0812.md) | § 812. Cessation of rights in homestead permit on issuance of certificate of compliance. | 1 | 1994-09-30 |
 | 35 PNC § 813 | [s-0813.md](s-0813.md) | § 813. Board of Trustees of the Palau Public Land Authority's discretion to waive requirements. | 2 | 2021-05-14 |
 | 35 PNC § 1001 | [s-1001.md](s-1001.md) | § 1001. "Alien property" defined. | 1 | 1994-09-30 |
-| 35 PNC § 1002 | [s-1002.md](s-1002.md) | § 1002. Alien property custodian; powers and duties. | 2 | 2021-05-14 |
+| 35 PNC § 1002 | [s-1002.md](s-1002.md) | § 1002. Alien property custodian; powers and duties. | 3 | 2021-05-26 |
 | 35 PNC § 1003 | [s-1003.md](s-1003.md) | § 1003. Prohibited acts. | 1 | 1994-09-30 |
 | 35 PNC § 1004 | [s-1004.md](s-1004.md) | § 1004. Power of custodian to void transactions. | 1 | 1994-09-30 |
 | 35 PNC § 1101 | [s-1101.md](s-1101.md) | § 1101. [Repealed] | 2 | 2021-05-14 |
