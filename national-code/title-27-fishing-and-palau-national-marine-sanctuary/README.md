@@ -5,11 +5,11 @@
 | Provision | File | Heading | Versions | Last changed |
 | --- | --- | --- | ---: | --- |
 | 27 PNC § 101 | [s-0101.md](s-0101.md) | § 101. Purposes. | 1 | 1994-09-30 |
-| 27 PNC § 102 | [s-0102.md](s-0102.md) | § 102. Definitions. | 2 | 2021-05-14 |
+| 27 PNC § 102 | [s-0102.md](s-0102.md) | § 102. Definitions. | 3 | 2021-05-26 |
 | 27 PNC § 103 | [s-0103.md](s-0103.md) | § 103. Bureau of Oceanic Fishery Management. [Repealed] | 1 | 2021-05-14 |
 | 27 PNC § 121 | [s-0121.md](s-0121.md) | § 121. [Repealed] | 2 | 2021-05-14 |
-| 27 PNC § 122 | [s-0122.md](s-0122.md) | § 122. Regulations. | 2 | 2021-05-14 |
-| 27 PNC § 123 | [s-0123.md](s-0123.md) | § 123. Ministry of Natural Resources, Environment, and Tourism; functions and duties with respect to the Palau National Marine Sanctuary, Domestic Fishing Zone and foreign fishing agreements. | 2 | 2021-05-14 |
+| 27 PNC § 122 | [s-0122.md](s-0122.md) | § 122. Regulations. | 3 | 2021-05-26 |
+| 27 PNC § 123 | [s-0123.md](s-0123.md) | § 123. Ministry of Agriculture, Fisheries, and the Environment; functions and duties with respect to the Palau National Marine Sanctuary, Domestic Fishing Zone and foreign fishing agreements. | 3 | 2021-05-26 |
 | 27 PNC § 124 | [s-0124.md](s-0124.md) | § 124. Minister's report. | 2 | 2021-05-14 |
 | 27 PNC § 141 | [s-0141.md](s-0141.md) | § 141. Baselines. | 1 | 1994-09-30 |
 | 27 PNC § 142 | [s-0142.md](s-0142.md) | § 142. Territorial sea; internal waters. | 2 | 2021-05-14 |
@@ -18,9 +18,9 @@
 | 27 PNC § 145 | [s-0145.md](s-0145.md) | § 145. Merged zone. | 1 | 1994-09-30 |
 | 27 PNC § 146 | [s-0146.md](s-0146.md) | § 146. Submerged reefs. | 2 | 2021-05-14 |
 | 27 PNC § 147 | [s-0147.md](s-0147.md) | § 147. Palau National Marine Sanctuary established. | 2 | 2021-05-14 |
-| 27 PNC § 148 | [s-0148.md](s-0148.md) | § 148. Domestic Fishing Zone. | 1 | 2021-05-14 |
+| 27 PNC § 148 | [s-0148.md](s-0148.md) | § 148. Domestic Fishing Zone. | 2 | 2021-05-26 |
 | 27 PNC § 149 | [s-0149.md](s-0149.md) | § 149. Palau National Marine Sanctuary; fishing prohibited. | 1 | 2021-05-14 |
-| 27 PNC § 161 | [s-0161.md](s-0161.md) | § 161. Transition. | 2 | 2021-05-14 |
+| 27 PNC § 161 | [s-0161.md](s-0161.md) | § 161. Transition. | 3 | 2021-05-26 |
 | 27 PNC § 162 | [s-0162.md](s-0162.md) | § 162. Longline Fishing Agreements. | 2 | 2021-05-14 |
 | 27 PNC § 163 | [s-0163.md](s-0163.md) | § 163. Purse-Seining. | 2 | 2021-05-14 |
 | 27 PNC § 164 | [s-0164.md](s-0164.md) | § 164. Domestic Fishing. | 2 | 2021-05-14 |
@@ -42,7 +42,7 @@
 | 27 PNC § 182 | [s-0182.md](s-0182.md) | § 182. Criminal penalties. | 2 | 2021-05-14 |
 | 27 PNC § 183 | [s-0183.md](s-0183.md) | § 183. Civil penalties. | 2 | 2021-05-14 |
 | 27 PNC § 184 | [s-0184.md](s-0184.md) | § 184. Forfeitures; procedure. | 2 | 2021-05-14 |
-| 27 PNC § 185 | [s-0185.md](s-0185.md) | § 185. Revenues. | 2 | 2021-05-14 |
+| 27 PNC § 185 | [s-0185.md](s-0185.md) | § 185. Revenues. | 3 | 2021-05-26 |
 | 27 PNC § 186 | [s-0186.md](s-0186.md) | § 186. Jurisdiction of court. | 1 | 1994-09-30 |
 | 27 PNC § 187 | [s-0187.md](s-0187.md) | § 187. Enforcement; primary responsibility. | 2 | 2021-05-14 |
 | 27 PNC § 188 | [s-0188.md](s-0188.md) | § 188. Same; powers of officer. | 1 | 1994-09-30 |
@@ -64,12 +64,12 @@
 | 27 PNC § 305 | [s-0305.md](s-0305.md) | § 305. Criminal penalty. | 1 | 2021-05-14 |
 | 27 PNC § 1201 | [s-1201.md](s-1201.md) | § 1201. Short title. | 1 | 1994-09-30 |
 | 27 PNC § 1202 | [s-1202.md](s-1202.md) | § 1202. Purpose. | 1 | 1994-09-30 |
-| 27 PNC § 1203 | [s-1203.md](s-1203.md) | § 1203. Definitions. | 2 | 2021-05-14 |
+| 27 PNC § 1203 | [s-1203.md](s-1203.md) | § 1203. Definitions. | 3 | 2021-05-26 |
 | 27 PNC § 1204 | [s-1204.md](s-1204.md) | § 1204. Prohibited acts. | 2 | 2021-05-14 |
 | 27 PNC § 1205 | [s-1205.md](s-1205.md) | § 1205. Permits. | 2 | 2021-05-14 |
 | 27 PNC § 1206 | [s-1206.md](s-1206.md) | § 1206. Regulations. | 2 | 2021-05-14 |
-| 27 PNC § 1207 | [s-1207.md](s-1207.md) | § 1207. Labeling and cultured species regulations. | 2 | 2021-05-14 |
+| 27 PNC § 1207 | [s-1207.md](s-1207.md) | § 1207. Labeling and cultured species regulations. | 3 | 2021-05-26 |
 | 27 PNC § 1208 | [s-1208.md](s-1208.md) | § 1208. Enforcement. | 2 | 2021-05-14 |
 | 27 PNC § 1209 | [s-1209.md](s-1209.md) | § 1209. Criminal Penalties. | 2 | 2021-05-14 |
 | 27 PNC § 1210 | [s-1210.md](s-1210.md) | § 1210. Civil penalties. | 2 | 2021-05-14 |
-| 27 PNC § 1211 | [s-1211.md](s-1211.md) | § 1211. Giant Clam Seed Sustainability Project Fund. | 1 | 2021-05-14 |
+| 27 PNC § 1211 | [s-1211.md](s-1211.md) | § 1211. Giant Clam Seed Sustainability Project Fund. | 2 | 2021-05-26 |
