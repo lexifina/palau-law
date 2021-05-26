@@ -177,7 +177,7 @@
 | 40 PNC § 814 | [s-0814.md](s-0814.md) | § 814. Fees and Charges. | 1 | 2021-05-14 |
 | 40 PNC § 821 | [s-0821.md](s-0821.md) | § 821. Special Rights of the States. | 1 | 2021-05-14 |
 | 40 PNC § 822 | [s-0822.md](s-0822.md) | § 822. State Saving Fund. | 1 | 2021-05-14 |
-| 40 PNC § 831 | [s-0831.md](s-0831.md) | § 831. Determination of the Annual Planned Withdrawals. | 1 | 2021-05-14 |
+| 40 PNC § 831 | [s-0831.md](s-0831.md) | § 831. Determination of the Annual Planned Withdrawals. | 2 | 2021-05-26 |
 | 40 PNC § 832 | [s-0832.md](s-0832.md) | § 832. Transfers of the National Planned Withdrawals and State Planned Withdrawals to the Treasuries. | 1 | 2021-05-14 |
 | 40 PNC § 841 | [s-0841.md](s-0841.md) | § 841. Determination of the Saving Ratio. | 1 | 2021-05-14 |
 | 40 PNC § 851 | [s-0851.md](s-0851.md) | § 851. Establishment of the Stabilization Fund. | 1 | 2021-05-14 |
@@ -222,8 +222,8 @@
 | 40 PNC § 1304 | [s-1304.md](s-1304.md) | § 1304. Entry documents. | 1 | 1994-09-30 |
 | 40 PNC § 1305 | [s-1305.md](s-1305.md) | § 1305. Import tax; general application; interpretation. | 1 | 2021-05-14 |
 | 40 PNC § 1306 | [s-1306.md](s-1306.md) | § 1306. Exemptions. | 1 | 2021-05-14 |
-| 40 PNC § 1307 | [s-1307.md](s-1307.md) | § 1307. Allocation of alcoholic beverage tax revenues for healthcare-related costs. | 1 | 2021-05-14 |
-| 40 PNC § 1308 | [s-1308.md](s-1308.md) | § 1308. Non-Communicable Diseases Fund. | 1 | 2021-05-14 |
+| 40 PNC § 1307 | [s-1307.md](s-1307.md) | § 1307. Allocation of alcoholic beverage tax revenues for healthcare-related costs. | 2 | 2021-05-26 |
+| 40 PNC § 1308 | [s-1308.md](s-1308.md) | § 1308. Non-Communicable Diseases Fund. | 2 | 2021-05-26 |
 | 40 PNC § 1401 | [s-1401.md](s-1401.md) | § 1401. Hotel room and vessel cabin occupancy tax. | 2 | 2021-05-14 |
 | 40 PNC § 1402 | [s-1402.md](s-1402.md) | § 1402. Amusement device tax. | 2 | 2021-05-14 |
 | 40 PNC § 1403 | [s-1403.md](s-1403.md) | § 1403. Departure tax. | 2 | 2021-05-14 |
@@ -301,7 +301,7 @@
 | 40 PNC § 2604 | [s-2604.md](s-2604.md) | § 2604. Excise tax refund for exported products. | 1 | 2021-05-14 |
 | 40 PNC § 2605 | [s-2605.md](s-2605.md) | § 2605. Restriction on duty-free tobacco. | 1 | 2021-05-14 |
 | 40 PNC § 2606 | [s-2606.md](s-2606.md) | § 2606. Regulations. | 1 | 2021-05-14 |
-| 40 PNC § 2607 | [s-2607.md](s-2607.md) | § 2607. Allocation of tax revenues. | 1 | 2021-05-14 |
+| 40 PNC § 2607 | [s-2607.md](s-2607.md) | § 2607. Allocation of tax revenues. | 2 | 2021-05-26 |
 | 40 PNC § 2701 | [s-2701.md](s-2701.md) | § 2701. Purpose. | 1 | 2021-05-14 |
 | 40 PNC § 2702 | [s-2702.md](s-2702.md) | § 2702. Definitions. | 1 | 2021-05-14 |
 | 40 PNC § 2703 | [s-2703.md](s-2703.md) | § 2703. Imposition of Pristine Paradise Environmental Fee. | 1 | 2021-05-14 |
