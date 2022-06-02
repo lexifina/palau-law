@@ -25,13 +25,13 @@
 | 33 PNC § 410 | [s-0410.md](s-0410.md) | § 410. Same; differentials and transfer allowances. | 2 | 2021-05-14 |
 | 33 PNC § 411 | [s-0411.md](s-0411.md) | § 411. Same; same; standby. | 2 | 2021-05-14 |
 | 33 PNC § 412 | [s-0412.md](s-0412.md) | § 412. Same; same; night work. | 2 | 2021-05-14 |
-| 33 PNC § 413 | [s-0413.md](s-0413.md) | § 413. Same; same; temporary hazardous work. | 2 | 2021-05-14 |
-| 33 PNC § 414 | [s-0414.md](s-0414.md) | § 414. Same; same; police hazardous duty differential. | 2 | 2021-05-14 |
+| 33 PNC § 413 | [s-0413.md](s-0413.md) | § 413. Same; same; temporary hazardous work. | 3 | 2022-06-02 |
+| 33 PNC § 414 | [s-0414.md](s-0414.md) | § 414. Same; same; police hazardous duty differential. | 3 | 2022-06-02 |
 | 33 PNC § 415 | [s-0415.md](s-0415.md) | § 415. Same; same; advanced professional degree. | 2 | 2021-05-14 |
 | 33 PNC § 416 | [s-0416.md](s-0416.md) | § 416. Same; same; foreign service premium. | 2 | 2021-05-14 |
 | 33 PNC § 417 | [s-0417.md](s-0417.md) | § 417. Same; special medical differential. | 2 | 2021-05-14 |
 | 33 PNC § 418 | [s-0418.md](s-0418.md) | § 418. Same; transfer allowance. | 2 | 2021-05-26 |
-| 33 PNC § 419 | [s-0419.md](s-0419.md) | § 419. Same; within-grade and merit increases. | 3 | 2021-05-26 |
+| 33 PNC § 419 | [s-0419.md](s-0419.md) | § 419. Same; within-grade and merit increases. | 4 | 2022-06-02 |
 | 33 PNC § 420 | [s-0420.md](s-0420.md) | § 420. Same; overtime compensation. | 2 | 2021-05-14 |
 | 33 PNC § 421 | [s-0421.md](s-0421.md) | § 421. Same; holiday pay. | 1 | 1994-09-30 |
 | 33 PNC § 422 | [s-0422.md](s-0422.md) | § 422. Performance ratings. | 1 | 1994-09-30 |
@@ -44,7 +44,7 @@
 | 33 PNC § 429 | [s-0429.md](s-0429.md) | § 429. Employee representation. | 1 | 1994-09-30 |
 | 33 PNC § 430 | [s-0430.md](s-0430.md) | § 430. Application to contract personnel. | 1 | 1994-09-30 |
 | 33 PNC § 431 | [s-0431.md](s-0431.md) | § 431. Employee annual and sick leave benefits. | 1 | 1994-09-30 |
-| 33 PNC § 432 | [s-0432.md](s-0432.md) | § 432. Amendment. | 1 | 2021-05-14 |
+| 33 PNC § 432 | [s-0432.md](s-0432.md) | § 432. Amendment. | 2 | 2022-06-02 |
 | 33 PNC § 601 | [s-0601.md](s-0601.md) | § 601. Definitions. | 2 | 2021-05-14 |
 | 33 PNC § 602 | [s-0602.md](s-0602.md) | § 602. Use of nonpublic information. | 2 | 2021-05-14 |
 | 33 PNC § 603 | [s-0603.md](s-0603.md) | § 603. Use of government property. | 1 | 2021-05-14 |
@@ -91,7 +91,7 @@
 | 33 PNC § 2024 | [s-2024.md](s-2024.md) | § 2024. Cost of Fund administration. | 1 | 1994-09-30 |
 | 33 PNC § 2025 | [s-2025.md](s-2025.md) | § 2025. Accounting of the Fund. | 2 | 2021-05-14 |
 | 33 PNC § 2026 | [s-2026.md](s-2026.md) | § 2026. Authorization. | 2 | 2021-05-14 |
-| 33 PNC § 2027 | [s-2027.md](s-2027.md) | § 2027. Authorization and appropriation. | 2 | 2021-05-14 |
+| 33 PNC § 2027 | [s-2027.md](s-2027.md) | § 2027. Authorization and appropriation. | 3 | 2022-06-02 |
 | 33 PNC § 2028 | [s-2028.md](s-2028.md) | § 2028. Actuarial studies. | 2 | 2021-05-26 |
 | 33 PNC § 2030 | [s-2030.md](s-2030.md) | § 2030. Contributions. | 3 | 2021-05-26 |
 | 33 PNC § 2031 | [s-2031.md](s-2031.md) | § 2031. Retired chiefs and state legislators. | 1 | 2021-05-14 |
