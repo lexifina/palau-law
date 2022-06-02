@@ -45,7 +45,7 @@
 | 42 PNC § 517 | [s-0517.md](s-0517.md) | § 517. Obstruction of driver's view or driving mechanism. | 2 | 2021-05-14 |
 | 42 PNC § 518 | [s-0518.md](s-0518.md) | § 518. Driving vehicle without owner's consent or proper authorization. [Repealed] | 2 | 2021-05-14 |
 | 42 PNC § 519 | [s-0519.md](s-0519.md) | § 519. Injuring, tampering with, etc., vehicle. [Repealed] | 2 | 2021-05-14 |
-| 42 PNC § 520 | [s-0520.md](s-0520.md) | § 520. Transporting passengers in truck bed; restrictions. | 2 | 2021-05-14 |
+| 42 PNC § 520 | [s-0520.md](s-0520.md) | § 520. Transporting passengers in truck bed; restrictions. [Repealed] | 3 | 2022-06-02 |
 | 42 PNC § 521 | [s-0521.md](s-0521.md) | § 521. Failure to stop for school bus. | 2 | 2021-05-14 |
 | 42 PNC § 522 | [s-0522.md](s-0522.md) | § 522. School zone. | 1 | 2021-05-14 |
 | 42 PNC § 523 | [s-0523.md](s-0523.md) | § 523. Open container law. | 1 | 2021-05-14 |
@@ -58,7 +58,7 @@
 | 42 PNC § 607 | [s-0607.md](s-0607.md) | § 607. Hearing before a judge or justice. | 2 | 2021-05-14 |
 | 42 PNC § 608 | [s-0608.md](s-0608.md) | § 608. Interpretation of the tests. | 2 | 2021-05-14 |
 | 42 PNC § 701 | [s-0701.md](s-0701.md) | § 701. Duties of driver in accidents involving injury, death or damage. | 1 | 1994-09-30 |
-| 42 PNC § 702 | [s-0702.md](s-0702.md) | § 702. Written report. | 2 | 2021-05-14 |
+| 42 PNC § 702 | [s-0702.md](s-0702.md) | § 702. Written report. | 3 | 2022-06-02 |
 | 42 PNC § 703 | [s-0703.md](s-0703.md) | § 703. Reports by garages. | 2 | 2021-05-14 |
 | 42 PNC § 704 | [s-0704.md](s-0704.md) | § 704. Report forms. | 1 | 1994-09-30 |
 | 42 PNC § 801 | [s-0801.md](s-0801.md) | § 801. Lamps and lighting equipment; when required. | 2 | 2021-05-14 |
@@ -70,8 +70,14 @@
 | 42 PNC § 807 | [s-0807.md](s-0807.md) | § 807. President to require periodic inspection. | 1 | 1994-09-30 |
 | 42 PNC § 808 | [s-0808.md](s-0808.md) | § 808. Safety helmets, passenger, and mufflers on motorcycles. | 2 | 2021-05-14 |
 | 42 PNC § 809 | [s-0809.md](s-0809.md) | § 809. Mufflers required. | 2 | 2021-05-14 |
-| 42 PNC § 810 | [s-0810.md](s-0810.md) | § 810. School bus requirements. | 1 | 1994-09-30 |
+| 42 PNC § 810 | [s-0810.md](s-0810.md) | § 810. School bus requirements. | 2 | 2022-06-02 |
 | 42 PNC § 901 | [s-0901.md](s-0901.md) | § 901. Legislative findings and purposes. | 1 | 2021-05-14 |
 | 42 PNC § 902 | [s-0902.md](s-0902.md) | § 902. Definitions. | 1 | 2021-05-14 |
 | 42 PNC § 903 | [s-0903.md](s-0903.md) | § 903. Prohibition and restrictions on the use of tinted vehicle windows. | 1 | 2021-05-14 |
 | 42 PNC § 904 | [s-0904.md](s-0904.md) | § 904. Penalties. | 1 | 2021-05-14 |
+| 42 PNC § 1001 | [s-1001.md](s-1001.md) | § 1001. Short title. | 1 | 2022-06-02 |
+| 42 PNC § 1002 | [s-1002.md](s-1002.md) | § 1002. Definitions. | 1 | 2022-06-02 |
+| 42 PNC § 1003 | [s-1003.md](s-1003.md) | § 1003. Seat belts required for operators and passengers of motor vehicles; persons to remain within limits of the body of the vehicle. | 1 | 2022-06-02 |
+| 42 PNC § 1004 | [s-1004.md](s-1004.md) | § 1004. Restraint required for children under certain age. | 1 | 2022-06-02 |
+| 42 PNC § 1005 | [s-1005.md](s-1005.md) | § 1005. Certification of insufficient seatbelts. | 1 | 2022-06-02 |
+| 42 PNC § 1006 | [s-1006.md](s-1006.md) | § 1006. Public awareness measures. | 1 | 2022-06-02 |
