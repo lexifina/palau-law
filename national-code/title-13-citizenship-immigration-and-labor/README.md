@@ -42,6 +42,27 @@
 | 13 PNC § 1011 | [s-1011.md](s-1011.md) | § 1011. Penalties for violation of chapter. | 2 | 2021-05-14 |
 | 13 PNC § 1012 | [s-1012.md](s-1012.md) | § 1012. Entry by vessels and aircraft; environmental message. | 2 | 2021-05-14 |
 | 13 PNC § 1013 | [s-1013.md](s-1013.md) | § 1013. Elite resident visa program. | 2 | 2021-05-26 |
+| 13 PNC § 1021 | [s-1021.md](s-1021.md) | § 1021. Definitions. | 2 | 2022-06-02 |
+| 13 PNC § 1022 | [s-1022.md](s-1022.md) | § 1022. Relation to immigration, foreign labor, and foreign investment laws. | 2 | 2022-06-02 |
+| 13 PNC § 1023 | [s-1023.md](s-1023.md) | § 1023. Establishment of Digital Residency Office. | 2 | 2022-06-02 |
+| 13 PNC § 1024 | [s-1024.md](s-1024.md) | § 1024. Powers and responsibilities of the Digital Residency Office. | 2 | 2022-06-02 |
+| 13 PNC § 1025 | [s-1025.md](s-1025.md) | § 1025. Immunity from liability and suit; exception. | 2 | 2022-06-02 |
+| 13 PNC § 1031 | [s-1031.md](s-1031.md) | § 1031. Digital Residency Application. | 2 | 2022-06-02 |
+| 13 PNC § 1032 | [s-1032.md](s-1032.md) | § 1032. Digital Residency Identification Card. | 2 | 2022-06-02 |
+| 13 PNC § 1033 | [s-1033.md](s-1033.md) | § 1033. Secure Storage. | 2 | 2022-06-02 |
+| 13 PNC § 1034 | [s-1034.md](s-1034.md) | § 1034. Grounds for denial of Digital Residency Application or revocation of Digital Residency Identification Card. | 2 | 2022-06-02 |
+| 13 PNC § 1035 | [s-1035.md](s-1035.md) | § 1035. Blacklist. | 2 | 2022-06-02 |
+| 13 PNC § 1036 | [s-1036.md](s-1036.md) | § 1036. Appeal from Decisions of the Digital Residency Office. | 2 | 2022-06-02 |
+| 13 PNC § 1037 | [s-1037.md](s-1037.md) | § 1037. Fee Related Authority of the Digital Residency Office. | 1 | 2022-06-02 |
+| 13 PNC § 1041 | [s-1041.md](s-1041.md) | § 1041. Service Provision through Operating Agreement. | 2 | 2022-06-02 |
+| 13 PNC § 1042 | [s-1042.md](s-1042.md) | § 1042. Authorization and Appropriation. | 2 | 2022-06-02 |
+| 13 PNC § 1051 | [s-1051.md](s-1051.md) | § 1051. Ancillary Services, generally. | 2 | 2022-06-02 |
+| 13 PNC § 1052 | [s-1052.md](s-1052.md) | § 1052. Certificate of legal name change. | 2 | 2022-06-02 |
+| 13 PNC § 1053 | [s-1053.md](s-1053.md) | § 1053. Digital banking services. | 2 | 2022-06-02 |
+| 13 PNC § 1054 | [s-1054.md](s-1054.md) | § 1054. Verification. | 2 | 2022-06-02 |
+| 13 PNC § 1055 | [s-1055.md](s-1055.md) | § 1055. Mailing address. | 1 | 2022-06-02 |
+| 13 PNC § 1056 | [s-1056.md](s-1056.md) | § 1056. Digital voice and text. | 1 | 2022-06-02 |
+| 13 PNC § 1057 | [s-1057.md](s-1057.md) | § 1057. Adopt a Meter Program. | 1 | 2022-06-02 |
 | 13 PNC § 1101 | [s-1101.md](s-1101.md) | § 1101. Entry of vessels at ports required. | 1 | 1994-09-30 |
 | 13 PNC § 1102 | [s-1102.md](s-1102.md) | § 1102. Official ports of entry. | 2 | 2021-05-14 |
 | 13 PNC § 1103 | [s-1103.md](s-1103.md) | § 1103. Foreign fishing vessel entry. | 1 | 1994-09-30 |
@@ -68,6 +89,7 @@
 | 13 PNC § 1214 | [s-1214.md](s-1214.md) | § 1214. Authority to grant, issue, and renew diplomatic passports. | 1 | 2021-05-14 |
 | 13 PNC § 1215 | [s-1215.md](s-1215.md) | § 1215. Persons authorized to hold diplomatic passports. | 1 | 2021-05-14 |
 | 13 PNC § 1216 | [s-1216.md](s-1216.md) | § 1216. Use and surrender of diplomatic passports. | 1 | 2021-05-14 |
+| 13 PNC § 1217 | [s-1217.md](s-1217.md) | § 1217. Passport fund. | 1 | 2022-06-02 |
 | 13 PNC § 1301 | [s-1301.md](s-1301.md) | § 1301. Statement of policy. | 1 | 2021-05-26 |
 | 13 PNC § 1302 | [s-1302.md](s-1302.md) | § 1302. Preference to resident workers. | 1 | 2021-05-26 |
 | 13 PNC § 1303 | [s-1303.md](s-1303.md) | § 1303. Compliance with chapter; exception for temporary employees. | 1 | 2021-05-26 |
