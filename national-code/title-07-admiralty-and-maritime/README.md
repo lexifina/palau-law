@@ -4,21 +4,21 @@
 
 | Provision | File | Heading | Versions | Last changed |
 | --- | --- | --- | ---: | --- |
-| 7 PNC § 101 | [s-0101.md](s-0101.md) | § 101. Registration required. | 1 | 1994-09-30 |
-| 7 PNC § 102 | [s-0102.md](s-0102.md) | § 102. Local vessels permitted. | 1 | 1994-09-30 |
+| 7 PNC § 101 | [s-0101.md](s-0101.md) | § 101. Registration required. | 2 | 2022-06-02 |
+| 7 PNC § 102 | [s-0102.md](s-0102.md) | § 102. Local vessels permitted. | 2 | 2022-06-02 |
 | 7 PNC § 103 | [s-0103.md](s-0103.md) | § 103. Eligibility for registration or reregistration under this chapter; international trade prohibited. | 1 | 1994-09-30 |
 | 7 PNC § 104 | [s-0104.md](s-0104.md) | § 104. Applications. | 1 | 1994-09-30 |
 | 7 PNC § 105 | [s-0105.md](s-0105.md) | § 105. Registration number. | 1 | 1994-09-30 |
 | 7 PNC § 106 | [s-0106.md](s-0106.md) | § 106. Reregistration. | 2 | 2021-05-14 |
 | 7 PNC § 107 | [s-0107.md](s-0107.md) | § 107. Fees. | 2 | 2021-05-14 |
 | 7 PNC § 108 | [s-0108.md](s-0108.md) | § 108. Flag to be flown by registered vessels. | 1 | 1994-09-30 |
-| 7 PNC § 121 | [s-0121.md](s-0121.md) | § 121. Ministry of Public Infrastructure, Industries and Commerce; supervision of vessels. | 2 | 2021-05-14 |
+| 7 PNC § 121 | [s-0121.md](s-0121.md) | § 121. Ministry of Public Infrastructure and Industries; supervision of vessels. | 3 | 2022-06-02 |
 | 7 PNC § 122 | [s-0122.md](s-0122.md) | § 122. Same; inspection of vessels. | 2 | 2021-05-14 |
 | 7 PNC § 123 | [s-0123.md](s-0123.md) | § 123. Same; licensing of vessels; types of vessels subject to examination and licensing. | 2 | 2021-05-14 |
-| 7 PNC § 124 | [s-0124.md](s-0124.md) | § 124. Licensing of master and engineer. | 2 | 2021-05-14 |
+| 7 PNC § 124 | [s-0124.md](s-0124.md) | § 124. Licensing of master and engineer. | 3 | 2022-06-02 |
 | 7 PNC § 125 | [s-0125.md](s-0125.md) | § 125. Complement of officers and crew. | 2 | 2021-05-14 |
 | 7 PNC § 126 | [s-0126.md](s-0126.md) | § 126. Delegation of authority. | 2 | 2021-05-14 |
-| 7 PNC § 127 | [s-0127.md](s-0127.md) | § 127. Tour boat operators. | 1 | 2021-05-14 |
+| 7 PNC § 127 | [s-0127.md](s-0127.md) | § 127. Tour boat operators. | 2 | 2022-06-02 |
 | 7 PNC § 128 | [s-0128.md](s-0128.md) | § 128. Vessels; international conventions, treaties, and agreements. | 1 | 2021-05-14 |
 | 7 PNC § 201 | [s-0201.md](s-0201.md) | § 201. Definitions. | 2 | 2021-05-14 |
 | 7 PNC § 203 | [s-0203.md](s-0203.md) | § 203. Activities in the exclusive economic zone. | 2 | 2021-05-14 |
@@ -26,7 +26,7 @@
 | 7 PNC § 205 | [s-0205.md](s-0205.md) | § 205. Examination of hovering vessels. | 2 | 2021-05-14 |
 | 7 PNC § 206 | [s-0206.md](s-0206.md) | § 206. Other unlawful acts; presumptions. | 2 | 2021-05-14 |
 | 7 PNC § 207 | [s-0207.md](s-0207.md) | § 207. Penalties for violations; seizure and forfeiture of vessel. | 2 | 2021-05-14 |
-| 7 PNC § 208 | [s-0208.md](s-0208.md) | § 208. Civil fines; regulations. | 1 | 2021-05-14 |
+| 7 PNC § 208 | [s-0208.md](s-0208.md) | § 208. Civil fines; regulations. | 2 | 2022-06-02 |
 | 7 PNC § 301 | [s-0301.md](s-0301.md) | § 301. Seizure authorized. | 1 | 1994-09-30 |
 | 7 PNC § 302 | [s-0302.md](s-0302.md) | § 302. Report of seizure. | 1 | 1994-09-30 |
 | 7 PNC § 303 | [s-0303.md](s-0303.md) | § 303. Investigation and prosecution by Attorney General. | 1 | 1994-09-30 |
@@ -41,28 +41,28 @@
 | 7 PNC § 502 | [s-0502.md](s-0502.md) | § 502. Definitions. | 1 | 1994-09-30 |
 | 7 PNC § 503 | [s-0503.md](s-0503.md) | § 503. Freedom of association. | 1 | 1994-09-30 |
 | 7 PNC § 504 | [s-0504.md](s-0504.md) | § 504. Chief to make rules and regulations. | 1 | 1994-09-30 |
-| 7 PNC § 505 | [s-0505.md](s-0505.md) | § 505. Minimum age for employment. | 1 | 1994-09-30 |
-| 7 PNC § 506 | [s-0506.md](s-0506.md) | § 506. Working hours; overtime; penalty. | 1 | 1994-09-30 |
-| 7 PNC § 521 | [s-0521.md](s-0521.md) | § 521. Wages; generally; penalty. | 1 | 1994-09-30 |
+| 7 PNC § 505 | [s-0505.md](s-0505.md) | § 505. Minimum age for employment. | 2 | 2022-06-02 |
+| 7 PNC § 506 | [s-0506.md](s-0506.md) | § 506. Working hours; overtime; penalty. | 2 | 2022-06-02 |
+| 7 PNC § 521 | [s-0521.md](s-0521.md) | § 521. Wages; generally; penalty. | 2 | 2022-06-02 |
 | 7 PNC § 522 | [s-0522.md](s-0522.md) | § 522. Same; unjustifiable discharge. | 1 | 1994-09-30 |
 | 7 PNC § 523 | [s-0523.md](s-0523.md) | § 523. Same; stowaways. | 1 | 1994-09-30 |
-| 7 PNC § 524 | [s-0524.md](s-0524.md) | § 524. Same; advance prohibited; allotment permitted. | 1 | 1994-09-30 |
+| 7 PNC § 524 | [s-0524.md](s-0524.md) | § 524. Same; advance prohibited; allotment permitted. | 2 | 2022-06-02 |
 | 7 PNC § 525 | [s-0525.md](s-0525.md) | § 525. Same; not dependent on freight earned. | 1 | 1994-09-30 |
 | 7 PNC § 526 | [s-0526.md](s-0526.md) | § 526. Wages and clothing exempt from attachment; assignment of wages. | 1 | 1994-09-30 |
 | 7 PNC § 527 | [s-0527.md](s-0527.md) | § 527. Agreements as to loss of lien or right to wages. | 1 | 1994-09-30 |
-| 7 PNC § 528 | [s-0528.md](s-0528.md) | § 528. Vacation allowances and holidays. | 1 | 1994-09-30 |
-| 7 PNC § 529 | [s-0529.md](s-0529.md) | § 529. Wages, maintenance, and benefits for sick and injured seamen. | 1 | 1994-09-30 |
+| 7 PNC § 528 | [s-0528.md](s-0528.md) | § 528. Vacation allowances and holidays. | 2 | 2022-06-02 |
+| 7 PNC § 529 | [s-0529.md](s-0529.md) | § 529. Wages, maintenance, and benefits for sick and injured seamen. | 2 | 2022-06-02 |
 | 7 PNC § 541 | [s-0541.md](s-0541.md) | § 541. Discharge; certificate of service; penalty. | 1 | 1994-09-30 |
 | 7 PNC § 542 | [s-0542.md](s-0542.md) | § 542. Same; grounds. | 1 | 1994-09-30 |
 | 7 PNC § 543 | [s-0543.md](s-0543.md) | § 543. Repatriation; rights generally. | 1 | 1994-09-30 |
 | 7 PNC § 544 | [s-0544.md](s-0544.md) | § 544. Same; loss of right. | 1 | 1994-09-30 |
-| 7 PNC § 561 | [s-0561.md](s-0561.md) | § 561. Offenses against the internal order of the vessel; acts of seaman punishable by master. | 1 | 1994-09-30 |
+| 7 PNC § 561 | [s-0561.md](s-0561.md) | § 561. Offenses against the internal order of the vessel; acts of seaman punishable by master. | 2 | 2022-06-02 |
 | 7 PNC § 562 | [s-0562.md](s-0562.md) | § 562. Corporal punishment prohibited. | 1 | 1994-09-30 |
-| 7 PNC § 563 | [s-0563.md](s-0563.md) | § 563. Drunkenness; wilful breach or neglect of duty. | 1 | 1994-09-30 |
+| 7 PNC § 563 | [s-0563.md](s-0563.md) | § 563. Drunkenness; wilful breach or neglect of duty. | 2 | 2022-06-02 |
 | 7 PNC § 564 | [s-0564.md](s-0564.md) | § 564. Desertion. | 1 | 1994-09-30 |
-| 7 PNC § 565 | [s-0565.md](s-0565.md) | § 565. Incitement of revolt, mutiny, riot, etc. | 1 | 1994-09-30 |
-| 7 PNC § 566 | [s-0566.md](s-0566.md) | § 566. Revolt or mutiny of seamen. | 1 | 1994-09-30 |
-| 7 PNC § 567 | [s-0567.md](s-0567.md) | § 567. Abandonment of seamen. | 1 | 1994-09-30 |
+| 7 PNC § 565 | [s-0565.md](s-0565.md) | § 565. Incitement of revolt, mutiny, riot, etc. | 2 | 2022-06-02 |
+| 7 PNC § 566 | [s-0566.md](s-0566.md) | § 566. Revolt or mutiny of seamen. | 2 | 2022-06-02 |
+| 7 PNC § 567 | [s-0567.md](s-0567.md) | § 567. Abandonment of seamen. | 2 | 2022-06-02 |
 | 7 PNC § 568 | [s-0568.md](s-0568.md) | § 568. Entry of offenses in logbook. | 1 | 1994-09-30 |
 | 7 PNC § 581 | [s-0581.md](s-0581.md) | § 581. Death on board; procedure generally. | 1 | 1994-09-30 |
 | 7 PNC § 582 | [s-0582.md](s-0582.md) | § 582. Same; issuance of death certificate. | 1 | 1994-09-30 |
@@ -70,9 +70,9 @@
 | 7 PNC § 584 | [s-0584.md](s-0584.md) | § 584. Wrongful death. | 1 | 1994-09-30 |
 | 7 PNC § 591 | [s-0591.md](s-0591.md) | § 591. Limitation of actions. | 1 | 1994-09-30 |
 | 7 PNC § 601 | [s-0601.md](s-0601.md) | § 601. Statement of policy; application; uniformity of application and construction. | 1 | 2021-05-14 |
-| 7 PNC § 602 | [s-0602.md](s-0602.md) | § 602. Definitions. | 1 | 2021-05-14 |
+| 7 PNC § 602 | [s-0602.md](s-0602.md) | § 602. Definitions. | 2 | 2022-06-02 |
 | 7 PNC § 603 | [s-0603.md](s-0603.md) | § 603. Creation of Registry; authority of Minister. | 1 | 2021-05-14 |
-| 7 PNC § 604 | [s-0604.md](s-0604.md) | § 604. Appointment of Ship Registry Administrator; duties of Administrator. | 1 | 2021-05-14 |
+| 7 PNC § 604 | [s-0604.md](s-0604.md) | § 604. Appointment of Ship Registry Administrator; duties of Administrator. | 2 | 2022-06-02 |
 | 7 PNC § 605 | [s-0605.md](s-0605.md) | § 605. Special agents. | 1 | 2021-05-14 |
 | 7 PNC § 606 | [s-0606.md](s-0606.md) | § 606. Records relating to vessels. | 1 | 2021-05-14 |
 | 7 PNC § 607 | [s-0607.md](s-0607.md) | § 607. Authority to issue licenses, certificates and other documents. | 1 | 2021-05-14 |
@@ -111,7 +111,7 @@
 | 7 PNC § 718 | [s-0718.md](s-0718.md) | § 718. Surrender and Cancellation of Registry. | 1 | 2021-05-14 |
 | 7 PNC § 719 | [s-0719.md](s-0719.md) | § 719. Surrender of document of vessel subject to Preferred Mortgage. | 1 | 2021-05-14 |
 | 7 PNC § 720 | [s-0720.md](s-0720.md) | § 720. New document. | 1 | 2021-05-14 |
-| 7 PNC § 721 | [s-0721.md](s-0721.md) | § 721. Builder's certificate. | 1 | 2021-05-14 |
+| 7 PNC § 721 | [s-0721.md](s-0721.md) | § 721. Builder's certificate. | 2 | 2022-06-02 |
 | 7 PNC § 722 | [s-0722.md](s-0722.md) | § 722. Names, numbers and marks on vessels. | 1 | 2021-05-14 |
 | 7 PNC § 723 | [s-0723.md](s-0723.md) | § 723. Numbering of vessels. | 1 | 2021-05-14 |
 | 7 PNC § 724 | [s-0724.md](s-0724.md) | § 724. Change in name of vessel. | 1 | 2021-05-14 |
@@ -197,7 +197,7 @@
 | 7 PNC § 906 | [s-0906.md](s-0906.md) | § 906. Bill of sale; recording. | 1 | 2021-05-14 |
 | 7 PNC § 907 | [s-0907.md](s-0907.md) | § 907. Mortgage; recording. | 1 | 2021-05-14 |
 | 7 PNC § 908 | [s-0908.md](s-0908.md) | § 908. Allocation of mortgage indebtedness. | 1 | 2021-05-14 |
-| 7 PNC § 909 | [s-0909.md](s-0909.md) | § 909. Advances and repayments. | 1 | 2021-05-14 |
+| 7 PNC § 909 | [s-0909.md](s-0909.md) | § 909. Advances and repayments. | 2 | 2022-06-02 |
 | 7 PNC § 910 | [s-0910.md](s-0910.md) | § 910. Units of account. | 1 | 2021-05-14 |
 | 7 PNC § 911 | [s-0911.md](s-0911.md) | § 911. Lien of Preferred Mortgage. | 1 | 2021-05-14 |
 | 7 PNC § 912 | [s-0912.md](s-0912.md) | § 912. Interest on Preferred Mortgage. | 1 | 2021-05-14 |
@@ -249,7 +249,7 @@
 | 7 PNC § 1103 | [s-1103.md](s-1103.md) | § 1103. Claims excepted from limitation. | 1 | 2021-05-14 |
 | 7 PNC § 1104 | [s-1104.md](s-1104.md) | § 1104. Conduct barring limitation. | 1 | 2021-05-14 |
 | 7 PNC § 1105 | [s-1105.md](s-1105.md) | § 1105. Counterclaims. | 1 | 2021-05-14 |
-| 7 PNC § 1106 | [s-1106.md](s-1106.md) | § 1106. The general limits. | 1 | 2021-05-14 |
+| 7 PNC § 1106 | [s-1106.md](s-1106.md) | § 1106. The general limits. | 2 | 2022-06-02 |
 | 7 PNC § 1107 | [s-1107.md](s-1107.md) | § 1107. The limit for passenger claims. | 1 | 2021-05-14 |
 | 7 PNC § 1108 | [s-1108.md](s-1108.md) | § 1108. Unit of account. | 1 | 2021-05-14 |
 | 7 PNC § 1109 | [s-1109.md](s-1109.md) | § 1109. Aggregation of claims. | 1 | 2021-05-14 |
