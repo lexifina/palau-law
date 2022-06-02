@@ -58,7 +58,7 @@
 | 23 PNC § 1408 | [s-1408.md](s-1408.md) | § 1408. Registration and re-registration; requirements; deadlines. | 2 | 2021-05-14 |
 | 23 PNC § 1501 | [s-1501.md](s-1501.md) | § 1501. Official ballots required; specimen ballots; imitating. | 1 | 1994-09-30 |
 | 23 PNC § 1502 | [s-1502.md](s-1502.md) | § 1502. Contents. | 1 | 1994-09-30 |
-| 23 PNC § 1503 | [s-1503.md](s-1503.md) | § 1503. Printing and distributing. | 1 | 1994-09-30 |
+| 23 PNC § 1503 | [s-1503.md](s-1503.md) | § 1503. Printing and distributing. | 2 | 2022-06-02 |
 | 23 PNC § 1504 | [s-1504.md](s-1504.md) | § 1504. Withdrawal of candidates. | 2 | 2021-05-14 |
 | 23 PNC § 1505 | [s-1505.md](s-1505.md) | § 1505. Substitute candidates. | 2 | 2021-05-14 |
 | 23 PNC § 1506 | [s-1506.md](s-1506.md) | § 1506. Packaging; sealing; record of distribution. | 2 | 2021-05-14 |
@@ -95,20 +95,20 @@
 | 23 PNC § 1603 | [s-1603.md](s-1603.md) | § 1603. Nominating petitions. | 2 | 2021-05-14 |
 | 23 PNC § 1604 | [s-1604.md](s-1604.md) | § 1604. Registration and eligibility of voters in special elections. | 2 | 2021-05-14 |
 | 23 PNC § 1605 | [s-1605.md](s-1605.md) | § 1605. Requesting, marking, and return of absentee ballots. | 2 | 2021-05-14 |
-| 23 PNC § 1606 | [s-1606.md](s-1606.md) | § 1606. Election results. | 2 | 2021-05-14 |
+| 23 PNC § 1606 | [s-1606.md](s-1606.md) | § 1606. Election results. | 3 | 2022-06-02 |
 | 23 PNC § 1607 | [s-1607.md](s-1607.md) | § 1607. Code provisions applicable. | 1 | 1994-09-30 |
-| 23 PNC § 1701 | [s-1701.md](s-1701.md) | § 1701. Primary election. | 1 | 1994-09-30 |
+| 23 PNC § 1701 | [s-1701.md](s-1701.md) | § 1701. Primary election. | 2 | 2022-06-02 |
 | 23 PNC § 1702 | [s-1702.md](s-1702.md) | § 1702. Certification of results. | 2 | 2021-05-14 |
 | 23 PNC § 1703 | [s-1703.md](s-1703.md) | § 1703. Withdrawal of candidates. | 1 | 1994-09-30 |
 | 23 PNC § 1704 | [s-1704.md](s-1704.md) | § 1704. Code provisions applicable. | 1 | 1994-09-30 |
 | 23 PNC § 1705 | [s-1705.md](s-1705.md) | § 1705. Rules and regulations. | 1 | 1994-09-30 |
-| 23 PNC § 1706 | [s-1706.md](s-1706.md) | § 1706. Actions for determination of constitutional questions. | 1 | 1994-09-30 |
+| 23 PNC § 1706 | [s-1706.md](s-1706.md) | § 1706. Actions for determination of constitutional questions. | 2 | 2022-06-02 |
 | 23 PNC § 1707 | [s-1707.md](s-1707.md) | § 1707. Absentee ballots. | 1 | 1994-09-30 |
-| 23 PNC § 2001 | [s-2001.md](s-2001.md) | § 2001. The format of the petition to place a proposed constitutional amendment on the ballot. | 1 | 2021-05-14 |
+| 23 PNC § 2001 | [s-2001.md](s-2001.md) | § 2001. The format of the petition to place a proposed constitutional amendment on the ballot. | 2 | 2022-06-02 |
 | 23 PNC § 2002 | [s-2002.md](s-2002.md) | § 2002. Signatories to petition. | 1 | 2021-05-14 |
 | 23 PNC § 2003 | [s-2003.md](s-2003.md) | § 2003. Circulator's affidavit. | 1 | 2021-05-14 |
-| 23 PNC § 2004 | [s-2004.md](s-2004.md) | § 2004. Petition proposing an amendment to the Constitution. | 1 | 2021-05-14 |
-| 23 PNC § 2005 | [s-2005.md](s-2005.md) | § 2005. Invalidation of signatures. | 1 | 2021-05-14 |
+| 23 PNC § 2004 | [s-2004.md](s-2004.md) | § 2004. Petition proposing an amendment to the Constitution. | 2 | 2022-06-02 |
+| 23 PNC § 2005 | [s-2005.md](s-2005.md) | § 2005. Invalidation of signatures. | 2 | 2022-06-02 |
 | 23 PNC § 2006 | [s-2006.md](s-2006.md) | § 2006. Political education as to effect of proposed amendments. | 1 | 2021-05-14 |
 | 23 PNC § 2007 | [s-2007.md](s-2007.md) | § 2007. Misdemeanor penalties for misconduct. | 1 | 2021-05-14 |
 | 23 PNC § 2008 | [s-2008.md](s-2008.md) | § 2008. Regulations. | 1 | 2021-05-14 |
