@@ -50,12 +50,12 @@
 | 3 PNC § 342 | [s-0342.md](s-0342.md) | § 342. Report and prosecution of contempt. | 1 | 1994-09-30 |
 | 3 PNC § 343 | [s-0343.md](s-0343.md) | § 343. Defense against contempt. | 1 | 1994-09-30 |
 | 3 PNC § 351 | [s-0351.md](s-0351.md) | § 351. Penalties. | 2 | 2021-05-14 |
-| 3 PNC § 352 | [s-0352.md](s-0352.md) | § 352. Witness privileges; penalties. | 1 | 1994-09-30 |
+| 3 PNC § 352 | [s-0352.md](s-0352.md) | § 352. Witness privileges; penalties. | 2 | 2022-06-02 |
 | 3 PNC § 401 | [s-0401.md](s-0401.md) | § 401. Short title. | 1 | 1994-09-30 |
 | 3 PNC § 402 | [s-0402.md](s-0402.md) | § 402. Purpose. | 1 | 1994-09-30 |
 | 3 PNC § 403 | [s-0403.md](s-0403.md) | § 403. Approval of bills after adjournment. | 1 | 1994-09-30 |
-| 3 PNC § 404 | [s-0404.md](s-0404.md) | § 404. Veto of bills after adjournment sine die. | 1 | 1994-09-30 |
-| 3 PNC § 405 | [s-0405.md](s-0405.md) | § 405. Referral of bills after adjournment. | 1 | 1994-09-30 |
+| 3 PNC § 404 | [s-0404.md](s-0404.md) | § 404. Veto of bills after adjournment sine die. | 2 | 2022-06-02 |
+| 3 PNC § 405 | [s-0405.md](s-0405.md) | § 405. Referral of bills after adjournment. | 2 | 2022-06-02 |
 | 3 PNC § 406 | [s-0406.md](s-0406.md) | § 406. Construction. | 1 | 1994-09-30 |
 | 3 PNC § 407 | [s-0407.md](s-0407.md) | § 407. Re-passage of referral bills. | 1 | 2021-05-14 |
 | 3 PNC § 501 | [s-0501.md](s-0501.md) | § 501. Library created. | 1 | 1994-09-30 |
