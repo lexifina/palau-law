@@ -14,10 +14,20 @@
 | 40 PNC § 8.132 | [s-0008-132.md](s-0008-132.md) | § 8.132. Transparency as a fundamental principle. | 1 | 2021-05-14 |
 | 40 PNC § 8.133 | [s-0008-133.md](s-0008-133.md) | § 8.133. Non-compliance with an obligation to publicize information. | 1 | 2021-05-14 |
 | 40 PNC § 8.134 | [s-0008-134.md](s-0008-134.md) | § 8.134. Penalties. | 1 | 2021-05-14 |
-| 40 PNC § 101 | [s-0101.md](s-0101.md) | § 101. National Treasury; established. | 1 | 1994-09-30 |
-| 40 PNC § 102 | [s-0102.md](s-0102.md) | § 102. Deposit and disbursement. | 1 | 1994-09-30 |
-| 40 PNC § 103 | [s-0103.md](s-0103.md) | § 103. Administration of National Treasury. | 1 | 1994-09-30 |
-| 40 PNC § 104 | [s-0104.md](s-0104.md) | § 104. Transition. | 1 | 1994-09-30 |
+| 40 PNC § 101 | [s-0101.md](s-0101.md) | § 101. Short title. | 2 | 2022-06-02 |
+| 40 PNC § 102 | [s-0102.md](s-0102.md) | § 102. National Treasury; established. | 2 | 2022-06-02 |
+| 40 PNC § 103 | [s-0103.md](s-0103.md) | § 103. Deposit and disbursement. | 2 | 2022-06-02 |
+| 40 PNC § 104 | [s-0104.md](s-0104.md) | § 104. Definitions. | 2 | 2022-06-02 |
+| 40 PNC § 105 | [s-0105.md](s-0105.md) | § 105. Principles of responsible fiscal management. | 1 | 2022-06-02 |
+| 40 PNC § 106 | [s-0106.md](s-0106.md) | § 106. Guiding Fiscal Strategy. | 1 | 2022-06-02 |
+| 40 PNC § 107 | [s-0107.md](s-0107.md) | § 107. Medium-Term Economic and Fiscal Model. | 1 | 2022-06-02 |
+| 40 PNC § 108 | [s-0108.md](s-0108.md) | § 108. Annual economic and fiscal update. | 1 | 2022-06-02 |
+| 40 PNC § 109 | [s-0109.md](s-0109.md) | § 109. Annual Budget Call. | 1 | 2022-06-02 |
+| 40 PNC § 110 | [s-0110.md](s-0110.md) | § 110. Annual Budget Statement. | 1 | 2022-06-02 |
+| 40 PNC § 111 | [s-0111.md](s-0111.md) | § 111. Half-Year Economic and Fiscal Update. | 1 | 2022-06-02 |
+| 40 PNC § 112 | [s-0112.md](s-0112.md) | § 112. Power of Minister to obtain information. | 1 | 2022-06-02 |
+| 40 PNC § 113 | [s-0113.md](s-0113.md) | § 113. Generally Accepted Accounting Principles (GAAP). | 1 | 2022-06-02 |
+| 40 PNC § 114 | [s-0114.md](s-0114.md) | § 114. Supplemental nature of requirements. | 1 | 2022-06-02 |
 | 40 PNC § 201 | [s-0201.md](s-0201.md) | § 201. Short title. | 1 | 1994-09-30 |
 | 40 PNC § 202 | [s-0202.md](s-0202.md) | § 202. Purpose. | 1 | 1994-09-30 |
 | 40 PNC § 203 | [s-0203.md](s-0203.md) | § 203. Definitions. | 1 | 1994-09-30 |
@@ -46,18 +56,18 @@
 | 40 PNC § 280 | [s-0280.md](s-0280.md) | § 280. Penalties; failure to make proper audit; making false audit; failure to produce documents or information. | 2 | 2021-05-14 |
 | 40 PNC § 301 | [s-0301.md](s-0301.md) | § 301. Short title. | 2 | 2021-05-14 |
 | 40 PNC § 302 | [s-0302.md](s-0302.md) | § 302. Purposes. | 2 | 2021-05-14 |
-| 40 PNC § 303 | [s-0303.md](s-0303.md) | § 303. Definitions. | 1 | 2021-05-14 |
+| 40 PNC § 303 | [s-0303.md](s-0303.md) | § 303. Definitions. | 2 | 2022-06-02 |
 | 40 PNC § 321 | [s-0321.md](s-0321.md) | § 321. Annual budget preparation. | 2 | 2021-05-14 |
-| 40 PNC § 322 | [s-0322.md](s-0322.md) | § 322. Budget call. | 2 | 2021-05-14 |
+| 40 PNC § 322 | [s-0322.md](s-0322.md) | § 322. Budget call. | 3 | 2022-06-02 |
 | 40 PNC § 323 | [s-0323.md](s-0323.md) | § 323. Annual budget requirements. | 2 | 2021-05-14 |
 | 40 PNC § 324 | [s-0324.md](s-0324.md) | § 324. Preparation and introduction of annual national budget. | 2 | 2021-05-14 |
 | 40 PNC § 325 | [s-0325.md](s-0325.md) | § 325. Item veto or reduction. | 2 | 2021-05-14 |
 | 40 PNC § 326 | [s-0326.md](s-0326.md) | § 326. Balanced annual national budget. | 2 | 2021-05-14 |
 | 40 PNC § 327 | [s-0327.md](s-0327.md) | § 327. Continuing budget authority. | 2 | 2021-05-14 |
-| 40 PNC § 328 | [s-0328.md](s-0328.md) | § 328. Lapsing of appropriated funds. | 2 | 2021-05-14 |
+| 40 PNC § 328 | [s-0328.md](s-0328.md) | § 328. Lapsing of appropriated funds. | 3 | 2022-06-02 |
 | 40 PNC § 329 | [s-0329.md](s-0329.md) | § 329. Funds availability analysis. | 2 | 2021-05-14 |
-| 40 PNC § 330 | [s-0330.md](s-0330.md) | § 330. General fund reserve. | 2 | 2021-05-14 |
-| 40 PNC § 331 | [s-0331.md](s-0331.md) | § 331. Foreign grants. | 1 | 2021-05-14 |
+| 40 PNC § 330 | [s-0330.md](s-0330.md) | § 330. Cyclical reserve fund. | 3 | 2022-06-02 |
+| 40 PNC § 331 | [s-0331.md](s-0331.md) | § 331. Climate resilience reserve fund. | 2 | 2022-06-02 |
 | 40 PNC § 351 | [s-0351.md](s-0351.md) | § 351. Reprogramming authority. | 2 | 2021-05-14 |
 | 40 PNC § 352 | [s-0352.md](s-0352.md) | § 352. Impounding funds. | 2 | 2021-05-14 |
 | 40 PNC § 371 | [s-0371.md](s-0371.md) | § 371. Performance reports. | 1 | 2021-05-14 |
@@ -65,12 +75,12 @@
 | 40 PNC § 373 | [s-0373.md](s-0373.md) | § 373. Performance review. | 1 | 2021-05-14 |
 | 40 PNC § 374 | [s-0374.md](s-0374.md) | § 374. Office of the Attorney General. | 1 | 2021-05-14 |
 | 40 PNC § 381 | [s-0381.md](s-0381.md) | § 381. Operations and maintenance impact statement. | 1 | 2021-05-14 |
-| 40 PNC § 382 | [s-0382.md](s-0382.md) | § 382. Administrative costs and project budget. | 1 | 2021-05-14 |
+| 40 PNC § 382 | [s-0382.md](s-0382.md) | § 382. Administrative costs and project budget. | 2 | 2022-06-02 |
 | 40 PNC § 383 | [s-0383.md](s-0383.md) | § 383. Change orders. | 1 | 2021-05-14 |
-| 40 PNC § 384 | [s-0384.md](s-0384.md) | § 384. Inspection. | 1 | 2021-05-14 |
-| 40 PNC § 385 | [s-0385.md](s-0385.md) | § 385. Contractor/company disqualification. | 1 | 2021-05-14 |
-| 40 PNC § 386 | [s-0386.md](s-0386.md) | § 386. Quarterly project report. | 1 | 2021-05-14 |
-| 40 PNC § 387 | [s-0387.md](s-0387.md) | § 387. Project completion report. | 1 | 2021-05-14 |
+| 40 PNC § 384 | [s-0384.md](s-0384.md) | § 384. Inspection. | 2 | 2022-06-02 |
+| 40 PNC § 385 | [s-0385.md](s-0385.md) | § 385. Contractor/company disqualification. | 2 | 2022-06-02 |
+| 40 PNC § 386 | [s-0386.md](s-0386.md) | § 386. Quarterly project report. | 2 | 2022-06-02 |
+| 40 PNC § 387 | [s-0387.md](s-0387.md) | § 387. Project completion report. | 2 | 2022-06-02 |
 | 40 PNC § 388 | [s-0388.md](s-0388.md) | § 388. Update of economic development plan. | 1 | 2021-05-14 |
 | 40 PNC § 401 | [s-0401.md](s-0401.md) | § 401. Projects, programs, and operations financed by the Olbiil Era Kelulau. | 1 | 1994-09-30 |
 | 40 PNC § 402 | [s-0402.md](s-0402.md) | § 402. [Repealed] | 2 | 2021-05-14 |
@@ -80,18 +90,22 @@
 | 40 PNC § 406 | [s-0406.md](s-0406.md) | § 406. Responsible administration of funds; civil and criminal penalties for expenditures in excess of appropriations; taxpayer standing; attorneys fees. | 1 | 2021-05-14 |
 | 40 PNC § 407 | [s-0407.md](s-0407.md) | § 407. Compact of Free Association Board of Trustees. | 1 | 2021-05-14 |
 | 40 PNC § 408 | [s-0408.md](s-0408.md) | § 408. Trust Fund Administration. | 1 | 2021-05-14 |
-| 40 PNC § 409 | [s-0409.md](s-0409.md) | § 409. Procedures for withdrawal of invested public funds; liability for improper withdrawal; taxpayer standing and attorney fees. | 1 | 2021-05-14 |
+| 40 PNC § 409 | [s-0409.md](s-0409.md) | § 409. Procedures for withdrawal of invested public funds; amendment; repealer; liability for improper withdrawal; taxpayer standing and attorney fees. | 2 | 2022-06-02 |
 | 40 PNC § 410 | [s-0410.md](s-0410.md) | § 410. Appropriations for the Legislature. | 1 | 2021-05-14 |
 | 40 PNC § 411 | [s-0411.md](s-0411.md) | § 411. Earmarking of funds. | 1 | 2021-05-14 |
 | 40 PNC § 412 | [s-0412.md](s-0412.md) | § 412. Water and wastewater charges. | 1 | 2021-05-14 |
 | 40 PNC § 413 | [s-0413.md](s-0413.md) | § 413. Our Ocean Conference 2020 Fund. | 1 | 2021-05-14 |
-| 40 PNC § 414 | [s-0414.md](s-0414.md) | § 414. Southwest Island Field Trips/Sonsorol & Hatohobei. | 1 | 2021-05-14 |
-| 40 PNC § 501 | [s-0501.md](s-0501.md) | § 501. Short title. | 1 | 1994-09-30 |
-| 40 PNC § 502 | [s-0502.md](s-0502.md) | § 502. Legislative findings and purposes. | 1 | 1994-09-30 |
-| 40 PNC § 503 | [s-0503.md](s-0503.md) | § 503. Definitions. | 1 | 1994-09-30 |
-| 40 PNC § 504 | [s-0504.md](s-0504.md) | § 504. Authority to borrow from private persons; conditions, procedures and guidelines. | 2 | 2021-05-14 |
-| 40 PNC § 505 | [s-0505.md](s-0505.md) | § 505. Inapplicability of chapter 4, Title 33 of the Trust Territory Code, interest and terms of borrowing permissible. | 1 | 1994-09-30 |
-| 40 PNC § 506 | [s-0506.md](s-0506.md) | § 506. Conflict of laws. | 1 | 1994-09-30 |
+| 40 PNC § 414 | [s-0414.md](s-0414.md) | § 414. Southwest Island field trips/Sonsorol & Hatohobei. | 2 | 2022-06-02 |
+| 40 PNC § 501 | [s-0501.md](s-0501.md) | § 501. Short title. | 2 | 2022-06-02 |
+| 40 PNC § 502 | [s-0502.md](s-0502.md) | § 502. Legislative findings. | 2 | 2022-06-02 |
+| 40 PNC § 503 | [s-0503.md](s-0503.md) | § 503. Definitions. | 2 | 2022-06-02 |
+| 40 PNC § 504 | [s-0504.md](s-0504.md) | § 504. Borrowing purposes and principles. | 3 | 2022-06-02 |
+| 40 PNC § 505 | [s-0505.md](s-0505.md) | § 505. Authority over sovereign debt; conditions, procedures and guidelines. | 2 | 2022-06-02 |
+| 40 PNC § 506 | [s-0506.md](s-0506.md) | § 506. Responsibilities of the Minister of Finance. | 2 | 2022-06-02 |
+| 40 PNC § 507 | [s-0507.md](s-0507.md) | § 507. Reporting. | 1 | 2022-06-02 |
+| 40 PNC § 508 | [s-0508.md](s-0508.md) | § 508. Audits. | 1 | 2022-06-02 |
+| 40 PNC § 509 | [s-0509.md](s-0509.md) | § 509. Interest and terms of borrowing permissible. | 1 | 2022-06-02 |
+| 40 PNC § 510 | [s-0510.md](s-0510.md) | § 510. Conflict of laws. | 1 | 2022-06-02 |
 | 40 PNC § 601 | [s-0601.md](s-0601.md) | § 601. Purpose; interpretations. | 2 | 2021-05-14 |
 | 40 PNC § 602 | [s-0602.md](s-0602.md) | § 602. Requirement of good faith. | 1 | 1994-09-30 |
 | 40 PNC § 603 | [s-0603.md](s-0603.md) | § 603. Application. | 2 | 2021-05-14 |
@@ -142,7 +156,7 @@
 | 40 PNC § 649 | [s-0649.md](s-0649.md) | § 649. Authority to resolve protested solicitations and award. | 2 | 2021-05-14 |
 | 40 PNC § 650 | [s-0650.md](s-0650.md) | § 650. Remedies. | 2 | 2021-05-14 |
 | 40 PNC § 651 | [s-0651.md](s-0651.md) | § 651. Authority to resolve contract dispute. | 2 | 2021-05-14 |
-| 40 PNC § 652 | [s-0652.md](s-0652.md) | § 652. Definition of terms. | 2 | 2021-05-14 |
+| 40 PNC § 652 | [s-0652.md](s-0652.md) | § 652. Definition of terms. | 3 | 2022-06-02 |
 | 40 PNC § 653 | [s-0653.md](s-0653.md) | § 653. General standards. | 1 | 1994-09-30 |
 | 40 PNC § 654 | [s-0654.md](s-0654.md) | § 654. Employee conflict of interest. | 2 | 2021-05-14 |
 | 40 PNC § 655 | [s-0655.md](s-0655.md) | § 655. Employee disclosure requirements. | 1 | 1994-09-30 |
@@ -155,7 +169,7 @@
 | 40 PNC § 662 | [s-0662.md](s-0662.md) | § 662. Recovery of value transferred or received in breach of ethical standards. | 1 | 1994-09-30 |
 | 40 PNC § 663 | [s-0663.md](s-0663.md) | § 663. Authority to debar or suspend. | 1 | 1994-09-30 |
 | 40 PNC § 664 | [s-0664.md](s-0664.md) | § 664. Regulations. | 1 | 2021-05-14 |
-| 40 PNC § 681 | [s-0681.md](s-0681.md) | § 681. CIP project inspection. | 1 | 2021-05-14 |
+| 40 PNC § 681 | [s-0681.md](s-0681.md) | § 681. CIP project inspection. | 2 | 2022-06-02 |
 | 40 PNC § 691 | [s-0691.md](s-0691.md) | § 691. Purpose. | 1 | 2021-05-14 |
 | 40 PNC § 692 | [s-0692.md](s-0692.md) | § 692. Grants. | 1 | 2021-05-14 |
 | 40 PNC § 693 | [s-0693.md](s-0693.md) | § 693. Regulations. | 1 | 2021-05-14 |
@@ -170,12 +184,12 @@
 | 40 PNC § 709 | [s-0709.md](s-0709.md) | § 709. Unofficial use of government boats prohibited. | 1 | 2021-05-14 |
 | 40 PNC § 801 | [s-0801.md](s-0801.md) | § 801. Name and Constitutional recognition. | 1 | 2021-05-14 |
 | 40 PNC § 802 | [s-0802.md](s-0802.md) | § 802. Application and paramountcy. | 1 | 2021-05-14 |
-| 40 PNC § 803 | [s-0803.md](s-0803.md) | § 803. Interpretation and definitions. | 1 | 2021-05-14 |
+| 40 PNC § 803 | [s-0803.md](s-0803.md) | § 803. Interpretation and definitions. | 2 | 2022-06-02 |
 | 40 PNC § 811 | [s-0811.md](s-0811.md) | § 811. Establishment of the Distribution Account. | 1 | 2021-05-14 |
 | 40 PNC § 812 | [s-0812.md](s-0812.md) | § 812. Deposits into the Distribution Account. | 1 | 2021-05-14 |
 | 40 PNC § 813 | [s-0813.md](s-0813.md) | § 813. Withdrawals from the Distribution Account. | 1 | 2021-05-14 |
 | 40 PNC § 814 | [s-0814.md](s-0814.md) | § 814. Fees and Charges. | 1 | 2021-05-14 |
-| 40 PNC § 821 | [s-0821.md](s-0821.md) | § 821. Special Rights of the States. | 1 | 2021-05-14 |
+| 40 PNC § 821 | [s-0821.md](s-0821.md) | § 821. Special Rights of the States. | 2 | 2022-06-02 |
 | 40 PNC § 822 | [s-0822.md](s-0822.md) | § 822. State Saving Fund. | 1 | 2021-05-14 |
 | 40 PNC § 831 | [s-0831.md](s-0831.md) | § 831. Determination of the Annual Planned Withdrawals. | 2 | 2021-05-26 |
 | 40 PNC § 832 | [s-0832.md](s-0832.md) | § 832. Transfers of the National Planned Withdrawals and State Planned Withdrawals to the Treasuries. | 1 | 2021-05-14 |
@@ -183,13 +197,13 @@
 | 40 PNC § 851 | [s-0851.md](s-0851.md) | § 851. Establishment of the Stabilization Fund. | 1 | 2021-05-14 |
 | 40 PNC § 852 | [s-0852.md](s-0852.md) | § 852. Deposits into the Stabilization Fund. | 1 | 2021-05-14 |
 | 40 PNC § 853 | [s-0853.md](s-0853.md) | § 853. Withdrawals from the Stabilization Fund. | 1 | 2021-05-14 |
-| 40 PNC § 854 | [s-0854.md](s-0854.md) | § 854. Exceptional withdrawals. | 1 | 2021-05-14 |
+| 40 PNC § 854 | [s-0854.md](s-0854.md) | § 854. Exceptional withdrawals. | 2 | 2022-06-02 |
 | 40 PNC § 855 | [s-0855.md](s-0855.md) | § 855. Gains, interests, losses, and charges. | 1 | 2021-05-14 |
 | 40 PNC § 861 | [s-0861.md](s-0861.md) | § 861. Establishment of the Heritage Fund. | 1 | 2021-05-14 |
 | 40 PNC § 862 | [s-0862.md](s-0862.md) | § 862. Deposits into the Heritage Fund. | 1 | 2021-05-14 |
 | 40 PNC § 863 | [s-0863.md](s-0863.md) | § 863. Withdrawals from the Heritage Fund. | 1 | 2021-05-14 |
 | 40 PNC § 864 | [s-0864.md](s-0864.md) | § 864. Gains, interests, losses, and charges. | 1 | 2021-05-14 |
-| 40 PNC § 871 | [s-0871.md](s-0871.md) | § 871. Calculation of estimated Petroleum Revenue. | 1 | 2021-05-14 |
+| 40 PNC § 871 | [s-0871.md](s-0871.md) | § 871. Calculation of estimated Petroleum Revenue. | 2 | 2022-06-02 |
 | 40 PNC § 881 | [s-0881.md](s-0881.md) | § 881. The Investment Management Board. | 1 | 2021-05-14 |
 | 40 PNC § 882 | [s-0882.md](s-0882.md) | § 882. Composition of Investment Management Board. | 1 | 2021-05-14 |
 | 40 PNC § 883 | [s-0883.md](s-0883.md) | § 883. Disclosure of interest. | 1 | 2021-05-14 |
@@ -224,13 +238,14 @@
 | 40 PNC § 1306 | [s-1306.md](s-1306.md) | § 1306. Exemptions. | 1 | 2021-05-14 |
 | 40 PNC § 1307 | [s-1307.md](s-1307.md) | § 1307. Allocation of alcoholic beverage tax revenues for healthcare-related costs. | 2 | 2021-05-26 |
 | 40 PNC § 1308 | [s-1308.md](s-1308.md) | § 1308. Non-Communicable Diseases Fund. | 2 | 2021-05-26 |
+| 40 PNC § 1309 | [s-1309.md](s-1309.md) | § 1309. Restrictions on import of certain vehicles. | 1 | 2022-06-02 |
 | 40 PNC § 1401 | [s-1401.md](s-1401.md) | § 1401. Hotel room and vessel cabin occupancy tax. | 2 | 2021-05-14 |
 | 40 PNC § 1402 | [s-1402.md](s-1402.md) | § 1402. Amusement device tax. | 2 | 2021-05-14 |
 | 40 PNC § 1403 | [s-1403.md](s-1403.md) | § 1403. Departure tax. | 2 | 2021-05-14 |
 | 40 PNC § 1404 | [s-1404.md](s-1404.md) | § 1404. Road use tax. | 2 | 2021-05-14 |
-| 40 PNC § 1405 | [s-1405.md](s-1405.md) | § 1405. Foreign water vessel tax. | 2 | 2021-05-14 |
-| 40 PNC § 1406 | [s-1406.md](s-1406.md) | § 1406. Fish export tax. | 2 | 2021-05-14 |
-| 40 PNC § 1407 | [s-1407.md](s-1407.md) | § 1407. Landing fee for transshipment at port of tuna or billfish. | 2 | 2021-05-14 |
+| 40 PNC § 1405 | [s-1405.md](s-1405.md) | § 1405. Foreign water vessel tax. | 3 | 2022-06-02 |
+| 40 PNC § 1406 | [s-1406.md](s-1406.md) | § 1406. Fish export tax. | 3 | 2022-06-02 |
+| 40 PNC § 1407 | [s-1407.md](s-1407.md) | § 1407. Landing fee for transshipment at port of tuna or billfish. | 3 | 2022-06-02 |
 | 40 PNC § 1408 | [s-1408.md](s-1408.md) | § 1408. Remittance tax. | 1 | 2021-05-14 |
 | 40 PNC § 1501 | [s-1501.md](s-1501.md) | § 1501. Licenses required; fees; Foreign Investment Act compliance. | 2 | 2021-05-14 |
 | 40 PNC § 1502 | [s-1502.md](s-1502.md) | § 1502. Transfer; term. | 1 | 1994-09-30 |
@@ -279,12 +294,12 @@
 | 40 PNC § 2303 | [s-2303.md](s-2303.md) | § 2303. Operation of fishing vessels excluded. | 1 | 2021-05-14 |
 | 40 PNC § 2304 | [s-2304.md](s-2304.md) | § 2304. Tax incentives. | 1 | 2021-05-14 |
 | 40 PNC § 2305 | [s-2305.md](s-2305.md) | § 2305. Determination of qualification for tax incentives. | 1 | 2021-05-14 |
-| 40 PNC § 2306 | [s-2306.md](s-2306.md) | § 2306. Regulations. | 1 | 2021-05-14 |
-| 40 PNC § 2307 | [s-2307.md](s-2307.md) | § 2307. Tax incentives; licensing and issuance. | 1 | 2021-05-14 |
+| 40 PNC § 2306 | [s-2306.md](s-2306.md) | § 2306. Regulations. | 2 | 2022-06-02 |
+| 40 PNC § 2307 | [s-2307.md](s-2307.md) | § 2307. Tax incentives; licensing and issuance. | 2 | 2022-06-02 |
 | 40 PNC § 2308 | [s-2308.md](s-2308.md) | § 2308. Same; not to be deemed right or privilege of the applicant. | 1 | 2021-05-14 |
 | 40 PNC § 2309 | [s-2309.md](s-2309.md) | § 2309. Same; limited purpose. | 1 | 2021-05-14 |
 | 40 PNC § 2310 | [s-2310.md](s-2310.md) | § 2310. Same; limitation on number issued. | 1 | 2021-05-14 |
-| 40 PNC § 2311 | [s-2311.md](s-2311.md) | § 2311. Sunset provision. | 1 | 2021-05-14 |
+| 40 PNC § 2311 | [s-2311.md](s-2311.md) | § 2311. Sunset provision. | 2 | 2022-06-02 |
 | 40 PNC § 2401 | [s-2401.md](s-2401.md) | § 2401. Short title. | 1 | 2021-05-14 |
 | 40 PNC § 2402 | [s-2402.md](s-2402.md) | § 2402. Definitions. | 1 | 2021-05-14 |
 | 40 PNC § 2403 | [s-2403.md](s-2403.md) | § 2403. Tax free zone created. | 1 | 2021-05-14 |
@@ -301,7 +316,7 @@
 | 40 PNC § 2604 | [s-2604.md](s-2604.md) | § 2604. Excise tax refund for exported products. | 1 | 2021-05-14 |
 | 40 PNC § 2605 | [s-2605.md](s-2605.md) | § 2605. Restriction on duty-free tobacco. | 1 | 2021-05-14 |
 | 40 PNC § 2606 | [s-2606.md](s-2606.md) | § 2606. Regulations. | 1 | 2021-05-14 |
-| 40 PNC § 2607 | [s-2607.md](s-2607.md) | § 2607. Allocation of tax revenues. | 2 | 2021-05-26 |
+| 40 PNC § 2607 | [s-2607.md](s-2607.md) | § 2607. Allocation of tax revenues. | 3 | 2022-06-02 |
 | 40 PNC § 2701 | [s-2701.md](s-2701.md) | § 2701. Purpose. | 1 | 2021-05-14 |
 | 40 PNC § 2702 | [s-2702.md](s-2702.md) | § 2702. Definitions. | 1 | 2021-05-14 |
 | 40 PNC § 2703 | [s-2703.md](s-2703.md) | § 2703. Imposition of Pristine Paradise Environmental Fee. | 1 | 2021-05-14 |
@@ -309,4 +324,4 @@
 | 40 PNC § 2705 | [s-2705.md](s-2705.md) | § 2705. Regulations. | 1 | 2021-05-14 |
 | 40 PNC § 2706 | [s-2706.md](s-2706.md) | § 2706. Allocation of Pristine Paradise Environmental Fee. | 1 | 2021-05-14 |
 | 40 PNC § 2707 | [s-2707.md](s-2707.md) | § 2707. Implementation. | 1 | 2021-05-14 |
-| 40 PNC § 2708 | [s-2708.md](s-2708.md) | § 2708. Transition. | 1 | 2021-05-14 |
+| 40 PNC § 2708 | [s-2708.md](s-2708.md) | § 2708. Transition. | 2 | 2022-06-02 |
