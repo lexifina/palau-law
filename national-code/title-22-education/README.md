@@ -87,7 +87,7 @@
 | 22 PNC § 352 | [s-0352.md](s-0352.md) | § 352. Reversion of endowment funds. | 1 | 2021-05-14 |
 | 22 PNC § 401 | [s-0401.md](s-0401.md) | § 401. Short title. | 1 | 1994-09-30 |
 | 22 PNC § 402 | [s-0402.md](s-0402.md) | § 402. Public policy and legislative findings and history. | 1 | 1994-09-30 |
-| 22 PNC § 403 | [s-0403.md](s-0403.md) | § 403. Definitions. | 2 | 2021-05-14 |
+| 22 PNC § 403 | [s-0403.md](s-0403.md) | § 403. Definitions. | 3 | 2022-06-02 |
 | 22 PNC § 404 | [s-0404.md](s-0404.md) | § 404. Finance. | 1 | 1994-09-30 |
 | 22 PNC § 405 | [s-0405.md](s-0405.md) | § 405. Child identification. | 1 | 1994-09-30 |
 | 22 PNC § 406 | [s-0406.md](s-0406.md) | § 406. Assessment by assessment committee. | 2 | 2021-05-14 |
@@ -101,7 +101,7 @@
 | 22 PNC § 414 | [s-0414.md](s-0414.md) | § 414. Consent. | 1 | 1994-09-30 |
 | 22 PNC § 415 | [s-0415.md](s-0415.md) | § 415. Mediation. | 2 | 2021-05-14 |
 | 22 PNC § 416 | [s-0416.md](s-0416.md) | § 416. Authorization. | 2 | 2021-05-14 |
-| 22 PNC § 501 | [s-0501.md](s-0501.md) | § 501. Summer tree planting program. | 2 | 2021-05-14 |
+| 22 PNC § 501 | [s-0501.md](s-0501.md) | § 501. Summer tree planting program. | 3 | 2022-06-02 |
 | 22 PNC § 601 | [s-0601.md](s-0601.md) | § 601. Legislative findings. | 2 | 2021-05-14 |
 | 22 PNC § 602 | [s-0602.md](s-0602.md) | § 602. Task force established. | 2 | 2021-05-14 |
 | 22 PNC § 603 | [s-0603.md](s-0603.md) | § 603. Duties. | 2 | 2021-05-14 |
@@ -112,8 +112,8 @@
 | 22 PNC § 801 | [s-0801.md](s-0801.md) | § 801. Palau Language Commission. | 1 | 2021-05-14 |
 | 22 PNC § 802 | [s-0802.md](s-0802.md) | § 802. Powers and duties. | 1 | 2021-05-14 |
 | 22 PNC § 803 | [s-0803.md](s-0803.md) | § 803. The Palau Language Commission Fund. | 1 | 2021-05-14 |
-| 22 PNC § 901 | [s-0901.md](s-0901.md) | § 901. School wellness and nutrition standards. | 1 | 2021-05-14 |
-| 22 PNC § 902 | [s-0902.md](s-0902.md) | § 902. Technical assistance and best practices. | 1 | 2021-05-14 |
-| 22 PNC § 903 | [s-0903.md](s-0903.md) | § 903. National school nutrition standards. | 1 | 2021-05-14 |
-| 22 PNC § 904 | [s-0904.md](s-0904.md) | § 904. Prohibition of sale of certain food items on school property. | 1 | 2021-05-14 |
+| 22 PNC § 901 | [s-0901.md](s-0901.md) | § 901. School wellness and nutrition standards. | 2 | 2022-06-02 |
+| 22 PNC § 902 | [s-0902.md](s-0902.md) | § 902. Technical assistance and best practices. | 2 | 2022-06-02 |
+| 22 PNC § 903 | [s-0903.md](s-0903.md) | § 903. National school nutrition standards. | 2 | 2022-06-02 |
+| 22 PNC § 904 | [s-0904.md](s-0904.md) | § 904. Prohibition of sale of certain food items on school property. | 2 | 2022-06-02 |
 | 22 PNC § 905 | [s-0905.md](s-0905.md) | § 905. Prohibition of use of public funds. | 1 | 2021-05-14 |
