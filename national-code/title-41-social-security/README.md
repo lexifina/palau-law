@@ -53,7 +53,7 @@
 | 41 PNC § 762 | [s-0762.md](s-0762.md) | § 762. Evidence of disability. | 1 | 1994-09-30 |
 | 41 PNC § 763 | [s-0763.md](s-0763.md) | § 763. Evidence of entitlement generally. | 2 | 2021-05-14 |
 | 41 PNC § 764 | [s-0764.md](s-0764.md) | § 764. Basic benefit shortfall. | 1 | 2021-05-14 |
-| 41 PNC § 765 | [s-0765.md](s-0765.md) | § 765. Supplemental benefit payment. | 1 | 2021-05-14 |
+| 41 PNC § 765 | [s-0765.md](s-0765.md) | § 765. Supplemental benefit payment. | 2 | 2022-06-02 |
 | 41 PNC § 771 | [s-0771.md](s-0771.md) | § 771. False statements and reports. | 2 | 2021-05-14 |
 | 41 PNC § 772 | [s-0772.md](s-0772.md) | § 772. Failure to report; violations, penalties, and interest attorney's fees and costs. | 2 | 2021-05-14 |
 | 41 PNC § 773 | [s-0773.md](s-0773.md) | § 773. Secrecy. | 2 | 2021-05-14 |
@@ -69,29 +69,29 @@
 | 41 PNC § 789 | [s-0789.md](s-0789.md) | § 789. Prior Service Trust Fund. | 1 | 2021-05-14 |
 | 41 PNC § 790 | [s-0790.md](s-0790.md) | § 790. Division of Revenue and Taxation. | 1 | 2021-05-14 |
 | 41 PNC § 791 | [s-0791.md](s-0791.md) | § 791. Severability. | 1 | 2021-05-14 |
-| 41 PNC § 901 | [s-0901.md](s-0901.md) | § 901. Definitions. | 1 | 2021-05-14 |
+| 41 PNC § 901 | [s-0901.md](s-0901.md) | § 901. Definitions. | 2 | 2022-06-02 |
 | 41 PNC § 902 | [s-0902.md](s-0902.md) | § 902. Scope of the Act. | 1 | 2021-05-14 |
 | 41 PNC § 907 | [s-0907.md](s-0907.md) | § 907. The Administration. | 1 | 2021-05-14 |
 | 41 PNC § 908 | [s-0908.md](s-0908.md) | § 908. Powers and duties of the Committee. | 1 | 2021-05-14 |
 | 41 PNC § 909 | [s-0909.md](s-0909.md) | § 909. Administrator. | 1 | 2021-05-14 |
 | 41 PNC § 910 | [s-0910.md](s-0910.md) | § 910. Cost of administration. | 1 | 2021-05-14 |
 | 41 PNC § 911 | [s-0911.md](s-0911.md) | § 911. Investment. | 1 | 2021-05-14 |
-| 41 PNC § 912 | [s-0912.md](s-0912.md) | § 912. Coordination of Functions. | 1 | 2021-05-14 |
+| 41 PNC § 912 | [s-0912.md](s-0912.md) | § 912. Coordination of Functions. | 2 | 2022-06-02 |
 | 41 PNC § 917 | [s-0917.md](s-0917.md) | § 917. The Medical Savings Fund. | 1 | 2021-05-14 |
 | 41 PNC § 918 | [s-0918.md](s-0918.md) | § 918. Organization of the Fund. | 1 | 2021-05-14 |
-| 41 PNC § 923 | [s-0923.md](s-0923.md) | § 923. Income. | 1 | 2021-05-14 |
+| 41 PNC § 923 | [s-0923.md](s-0923.md) | § 923. Income. | 2 | 2022-06-02 |
 | 41 PNC § 924 | [s-0924.md](s-0924.md) | § 924. Individual and employer contributions. | 1 | 2021-05-14 |
 | 41 PNC § 925 | [s-0925.md](s-0925.md) | § 925. Reports and payments of contributions. | 1 | 2021-05-14 |
 | 41 PNC § 939 | [s-0939.md](s-0939.md) | § 939. Payments. | 1 | 2021-05-14 |
 | 41 PNC § 940 | [s-0940.md](s-0940.md) | § 940. Designated Beneficiaries. | 1 | 2021-05-14 |
 | 41 PNC § 941 | [s-0941.md](s-0941.md) | § 941. Payments to Exiting Foreign Employees. | 1 | 2021-05-14 |
-| 41 PNC § 946 | [s-0946.md](s-0946.md) | § 946. Claims. | 1 | 2021-05-14 |
+| 41 PNC § 946 | [s-0946.md](s-0946.md) | § 946. Claims. | 2 | 2022-06-02 |
 | 41 PNC § 951 | [s-0951.md](s-0951.md) | § 951. Palau Health Insurance. | 1 | 2021-05-14 |
-| 41 PNC § 952 | [s-0952.md](s-0952.md) | § 952. Subscription fees. | 1 | 2021-05-14 |
+| 41 PNC § 952 | [s-0952.md](s-0952.md) | § 952. Subscription fees. | 2 | 2022-06-02 |
 | 41 PNC § 953 | [s-0953.md](s-0953.md) | § 953. Other payments. | 1 | 2021-05-14 |
 | 41 PNC § 954 | [s-0954.md](s-0954.md) | § 954. Reserves. | 1 | 2021-05-14 |
-| 41 PNC § 955 | [s-0955.md](s-0955.md) | § 955. Benefits provided under Palau Health Insurance. | 1 | 2021-05-14 |
-| 41 PNC § 956 | [s-0956.md](s-0956.md) | § 956. Exclusions. | 1 | 2021-05-14 |
+| 41 PNC § 955 | [s-0955.md](s-0955.md) | § 955. Benefits provided under Palau Health Insurance. | 2 | 2022-06-02 |
+| 41 PNC § 956 | [s-0956.md](s-0956.md) | § 956. Exclusions. | 2 | 2022-06-02 |
 | 41 PNC § 957 | [s-0957.md](s-0957.md) | § 957. Reimbursement to providers other than Belau National Hospital. | 1 | 2021-05-14 |
 | 41 PNC § 958 | [s-0958.md](s-0958.md) | § 958. Accounts and reports. | 1 | 2021-05-14 |
 | 41 PNC § 959 | [s-0959.md](s-0959.md) | § 959. Bank accounts. | 1 | 2021-05-14 |
