@@ -42,7 +42,7 @@
 | 35 PNC § 401 | [s-0401.md](s-0401.md) | § 401. Application of chapter. | 1 | 1994-09-30 |
 | 35 PNC § 402 | [s-0402.md](s-0402.md) | § 402. "Government" defined. | 1 | 1994-09-30 |
 | 35 PNC § 403 | [s-0403.md](s-0403.md) | § 403. Procedure generally; government conduct encouraged or required. | 1 | 1994-09-30 |
-| 35 PNC § 404 | [s-0404.md](s-0404.md) | § 404. Same; government conduct discouraged. | 1 | 1994-09-30 |
+| 35 PNC § 404 | [s-0404.md](s-0404.md) | § 404. Same; government conduct discouraged. | 2 | 2022-06-02 |
 | 35 PNC § 405 | [s-0405.md](s-0405.md) | § 405. Unauthorized or inverse condemnation; litigation expenses to owner. | 1 | 1994-09-30 |
 | 35 PNC § 406 | [s-0406.md](s-0406.md) | § 406. Donation by owner allowed. | 1 | 1994-09-30 |
 | 35 PNC § 407 | [s-0407.md](s-0407.md) | § 407. Interest in improvements. | 1 | 1994-09-30 |
@@ -66,7 +66,7 @@
 | 35 PNC § 601 | [s-0601.md](s-0601.md) | § 601. Public access prerequisite; generally. | 1 | 1994-09-30 |
 | 35 PNC § 602 | [s-0602.md](s-0602.md) | § 602. Public access prerequisite; lands abutting sea or tidal areas. | 1 | 1994-09-30 |
 | 35 PNC § 603 | [s-0603.md](s-0603.md) | § 603. Chief to promulgate rules and regulations. | 1 | 1994-09-30 |
-| 35 PNC § 701 | [s-0701.md](s-0701.md) | § 701. Authority to lease; maximum term. | 1 | 1994-09-30 |
+| 35 PNC § 701 | [s-0701.md](s-0701.md) | § 701. Authority to lease; maximum term. | 2 | 2022-06-02 |
 | 35 PNC § 702 | [s-0702.md](s-0702.md) | § 702. Lease forms; criteria. | 1 | 1994-09-30 |
 | 35 PNC § 801 | [s-0801.md](s-0801.md) | § 801. Designation of homestead areas. | 1 | 1994-09-30 |
 | 35 PNC § 802 | [s-0802.md](s-0802.md) | § 802. Establishment of area and requirements for use of homestead tracts. | 2 | 2021-05-14 |
@@ -83,7 +83,7 @@
 | 35 PNC § 813 | [s-0813.md](s-0813.md) | § 813. Board of Trustees of the Palau Public Land Authority's discretion to waive requirements. | 2 | 2021-05-14 |
 | 35 PNC § 1001 | [s-1001.md](s-1001.md) | § 1001. "Alien property" defined. | 1 | 1994-09-30 |
 | 35 PNC § 1002 | [s-1002.md](s-1002.md) | § 1002. Alien property custodian; powers and duties. | 3 | 2021-05-26 |
-| 35 PNC § 1003 | [s-1003.md](s-1003.md) | § 1003. Prohibited acts. | 1 | 1994-09-30 |
+| 35 PNC § 1003 | [s-1003.md](s-1003.md) | § 1003. Prohibited acts. | 2 | 2022-06-02 |
 | 35 PNC § 1004 | [s-1004.md](s-1004.md) | § 1004. Power of custodian to void transactions. | 1 | 1994-09-30 |
 | 35 PNC § 1101 | [s-1101.md](s-1101.md) | § 1101. [Repealed] | 2 | 2021-05-14 |
 | 35 PNC § 1102 | [s-1102.md](s-1102.md) | § 1102. [Repealed] | 2 | 2021-05-14 |
@@ -114,13 +114,13 @@
 | 35 PNC § 1127 | [s-1127.md](s-1127.md) | § 1127. [Repealed] | 2 | 2021-05-14 |
 | 35 PNC § 1128 | [s-1128.md](s-1128.md) | § 1128. [Repealed] | 2 | 2021-05-14 |
 | 35 PNC § 1129 | [s-1129.md](s-1129.md) | § 1129. [Repealed] | 2 | 2021-05-14 |
-| 35 PNC § 1201 | [s-1201.md](s-1201.md) | § 1201. Legislative findings and purposes. | 1 | 1994-09-30 |
+| 35 PNC § 1201 | [s-1201.md](s-1201.md) | § 1201. Legislative findings and purposes. | 2 | 2022-06-02 |
 | 35 PNC § 1202 | [s-1202.md](s-1202.md) | § 1202. Grant of authority. | 1 | 1994-09-30 |
 | 35 PNC § 1301 | [s-1301.md](s-1301.md) | § 1301. Title. | 1 | 2021-05-14 |
 | 35 PNC § 1302 | [s-1302.md](s-1302.md) | § 1302. Purpose. | 1 | 2021-05-14 |
-| 35 PNC § 1303 | [s-1303.md](s-1303.md) | § 1303. Definitions. | 1 | 2021-05-14 |
+| 35 PNC § 1303 | [s-1303.md](s-1303.md) | § 1303. Definitions. | 2 | 2022-06-02 |
 | 35 PNC § 1304 | [s-1304.md](s-1304.md) | § 1304. Land Court responsibilities; Supreme Court. | 1 | 2021-05-14 |
-| 35 PNC § 1305 | [s-1305.md](s-1305.md) | § 1305. Bureau of Lands and Surveys responsibilities; land registration employees. | 1 | 2021-05-14 |
+| 35 PNC § 1305 | [s-1305.md](s-1305.md) | § 1305. Bureau of Lands and Surveys responsibilities; land registration employees. | 2 | 2022-06-02 |
 | 35 PNC § 1306 | [s-1306.md](s-1306.md) | § 1306. Survey and establishment of boundaries in designated registration areas. | 1 | 2021-05-14 |
 | 35 PNC § 1307 | [s-1307.md](s-1307.md) | § 1307. Mandatory monumentation. | 1 | 2021-05-14 |
 | 35 PNC § 1308 | [s-1308.md](s-1308.md) | § 1308. Mandatory mediation sessions. | 1 | 2021-05-14 |
@@ -133,7 +133,7 @@
 | 35 PNC § 1315 | [s-1315.md](s-1315.md) | § 1315. Cadastral mapping. | 1 | 2021-05-14 |
 | 35 PNC § 1316 | [s-1316.md](s-1316.md) | § 1316. Register of title; determinations of ownership and judgments affecting land; mandatory recording of interests in land. | 1 | 2021-05-14 |
 | 35 PNC § 1317 | [s-1317.md](s-1317.md) | § 1317. Transfers and encumbrances of interests in lands registered; probate matters transferring or affecting land to be determined by Trial Division. | 1 | 2021-05-14 |
-| 35 PNC § 1318 | [s-1318.md](s-1318.md) | § 1318. Rules and regulations. | 1 | 2021-05-14 |
+| 35 PNC § 1318 | [s-1318.md](s-1318.md) | § 1318. Rules and regulations. | 2 | 2022-06-02 |
 | 35 PNC § 1319 | [s-1319.md](s-1319.md) | § 1319. Oath of office. | 1 | 2021-05-14 |
 | 35 PNC § 1320 | [s-1320.md](s-1320.md) | § 1320. Ethics. | 1 | 2021-05-14 |
 | 35 PNC § 1321 | [s-1321.md](s-1321.md) | § 1321. Compensation. | 1 | 2021-05-14 |
