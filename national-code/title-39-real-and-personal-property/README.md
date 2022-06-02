@@ -83,14 +83,14 @@
 | 39 PNC § 726 | [s-0726.md](s-0726.md) | § 726. Ownership. | 1 | 1994-09-30 |
 | 39 PNC § 727 | [s-0727.md](s-0727.md) | § 727. Conflict with other laws. | 1 | 1994-09-30 |
 | 39 PNC § 728 | [s-0728.md](s-0728.md) | § 728. Applicable laws. | 1 | 1994-09-30 |
-| 39 PNC § 729 | [s-0729.md](s-0729.md) | § 729. Compliance with building codes. | 2 | 2021-05-14 |
+| 39 PNC § 729 | [s-0729.md](s-0729.md) | § 729. Compliance with building codes. | 3 | 2022-06-02 |
 | 39 PNC § 751 | [s-0751.md](s-0751.md) | § 751. Short title. | 1 | 1994-09-30 |
 | 39 PNC § 752 | [s-0752.md](s-0752.md) | § 752. Purpose. | 1 | 1994-09-30 |
 | 39 PNC § 753 | [s-0753.md](s-0753.md) | § 753. Loan Guarantee Escrow Account. | 1 | 1994-09-30 |
-| 39 PNC § 801 | [s-0801.md](s-0801.md) | § 801. Definitions. | 1 | 2021-05-14 |
+| 39 PNC § 801 | [s-0801.md](s-0801.md) | § 801. Definitions. | 2 | 2022-06-02 |
 | 39 PNC § 811 | [s-0811.md](s-0811.md) | § 811. Subject matter of copyright. | 1 | 2021-05-14 |
 | 39 PNC § 812 | [s-0812.md](s-0812.md) | § 812. Compilations and derivative works. | 1 | 2021-05-14 |
-| 39 PNC § 813 | [s-0813.md](s-0813.md) | § 813. National origin. | 1 | 2021-05-14 |
+| 39 PNC § 813 | [s-0813.md](s-0813.md) | § 813. National origin. | 2 | 2022-06-02 |
 | 39 PNC § 814 | [s-0814.md](s-0814.md) | § 814. Exclusive rights in copyrighted works. | 1 | 2021-05-14 |
 | 39 PNC § 815 | [s-0815.md](s-0815.md) | § 815. Private reproduction for personal purposes. | 1 | 2021-05-14 |
 | 39 PNC § 816 | [s-0816.md](s-0816.md) | § 816. Quotation. | 1 | 2021-05-14 |
@@ -99,7 +99,7 @@
 | 39 PNC § 819 | [s-0819.md](s-0819.md) | § 819. Reproduction, broadcasting, and other communication to the public for information purposes. | 1 | 2021-05-14 |
 | 39 PNC § 820 | [s-0820.md](s-0820.md) | § 820. Reproduction and adaptation of computer programs. | 1 | 2021-05-14 |
 | 39 PNC § 821 | [s-0821.md](s-0821.md) | § 821. Display of works. | 1 | 2021-05-14 |
-| 39 PNC § 822 | [s-0822.md](s-0822.md) | § 822. Ownership of copyright. | 1 | 2021-05-14 |
+| 39 PNC § 822 | [s-0822.md](s-0822.md) | § 822. Ownership of copyright. | 2 | 2022-06-02 |
 | 39 PNC § 823 | [s-0823.md](s-0823.md) | § 823. Ownership of copyright as distinct from ownership of material object. | 1 | 2021-05-14 |
 | 39 PNC § 824 | [s-0824.md](s-0824.md) | § 824. Duration of copyright. | 1 | 2021-05-14 |
 | 39 PNC § 831 | [s-0831.md](s-0831.md) | § 831. Scope of application. | 1 | 2021-05-14 |
@@ -108,52 +108,74 @@
 | 39 PNC § 842 | [s-0842.md](s-0842.md) | § 842. Infringement; criminal offense; fraud. | 1 | 2021-05-14 |
 | 39 PNC § 843 | [s-0843.md](s-0843.md) | § 843. Infringement; provisional and preventative measures. | 1 | 2021-05-14 |
 | 39 PNC § 844 | [s-0844.md](s-0844.md) | § 844. Infringement; circumvention of copyright protection devices. | 1 | 2021-05-14 |
-| 39 PNC § 851 | [s-0851.md](s-0851.md) | § 851. Regulations. | 1 | 2021-05-14 |
-| 39 PNC § 852 | [s-0852.md](s-0852.md) | § 852. Public education and awareness. | 1 | 2021-05-14 |
-| 39 PNC § 853 | [s-0853.md](s-0853.md) | § 853. Registration of prior works and performances. | 1 | 2021-05-14 |
-| 39 PNC § 901 | [s-0901.md](s-0901.md) | § 901. Definitions. | 1 | 2021-05-14 |
+| 39 PNC § 851 | [s-0851.md](s-0851.md) | § 851. Regulations. | 2 | 2022-06-02 |
+| 39 PNC § 852 | [s-0852.md](s-0852.md) | § 852. Public education and awareness. | 2 | 2022-06-02 |
+| 39 PNC § 853 | [s-0853.md](s-0853.md) | § 853. Registration of prior works and performances. | 2 | 2022-06-02 |
+| 39 PNC § 861 | [s-0861.md](s-0861.md) | § 861. Definitions. | 1 | 2022-06-02 |
+| 39 PNC § 863 | [s-0863.md](s-0863.md) | § 863. Establishment, Director, and Attorney General. | 1 | 2022-06-02 |
+| 39 PNC § 864 | [s-0864.md](s-0864.md) | § 864. Proceedings in Intellectual Property Office and before the Attorney General. | 1 | 2022-06-02 |
+| 39 PNC § 865 | [s-0865.md](s-0865.md) | § 865. Patent fees, fee waiver, and patent search. | 1 | 2022-06-02 |
+| 39 PNC § 867 | [s-0867.md](s-0867.md) | § 867. Patentability of inventions. | 1 | 2022-06-02 |
+| 39 PNC § 868 | [s-0868.md](s-0868.md) | § 868. Effective filing date. | 1 | 2022-06-02 |
+| 39 PNC § 869 | [s-0869.md](s-0869.md) | § 869. Inventions not patentable. | 1 | 2022-06-02 |
+| 39 PNC § 870 | [s-0870.md](s-0870.md) | § 870. First inventor to file and merging of applications. | 1 | 2022-06-02 |
+| 39 PNC § 871 | [s-0871.md](s-0871.md) | § 871. Application for patent. | 1 | 2022-06-02 |
+| 39 PNC § 872 | [s-0872.md](s-0872.md) | § 872. Eligibility to obtain a patent. | 1 | 2022-06-02 |
+| 39 PNC § 873 | [s-0873.md](s-0873.md) | § 873. Inventor's Rights. | 1 | 2022-06-02 |
+| 39 PNC § 874 | [s-0874.md](s-0874.md) | § 874. Examination of application. | 1 | 2022-06-02 |
+| 39 PNC § 875 | [s-0875.md](s-0875.md) | § 875. Review of Intellectual Property Office decisions. | 1 | 2022-06-02 |
+| 39 PNC § 876 | [s-0876.md](s-0876.md) | § 876. Issue of patent. | 1 | 2022-06-02 |
+| 39 PNC § 881 | [s-0881.md](s-0881.md) | § 881. Reissue of patents upon correction. | 1 | 2022-06-02 |
+| 39 PNC § 882 | [s-0882.md](s-0882.md) | § 882. Revocation of patents. | 1 | 2022-06-02 |
+| 39 PNC § 883 | [s-0883.md](s-0883.md) | § 883. Surrender of Patents. | 1 | 2022-06-02 |
+| 39 PNC § 884 | [s-0884.md](s-0884.md) | § 884. Ownership and assignment. | 1 | 2022-06-02 |
+| 39 PNC § 885 | [s-0885.md](s-0885.md) | § 885. Licenses. | 1 | 2022-06-02 |
+| 39 PNC § 886 | [s-0886.md](s-0886.md) | § 886. Actions for infringement of patent. | 1 | 2022-06-02 |
+| 39 PNC § 887 | [s-0887.md](s-0887.md) | § 887. Falsification of Register. | 1 | 2022-06-02 |
+| 39 PNC § 888 | [s-0888.md](s-0888.md) | § 888. Unauthorized Claim of Patent Rights. | 1 | 2022-06-02 |
+| 39 PNC § 901 | [s-0901.md](s-0901.md) | § 901. Definitions. | 2 | 2022-06-02 |
 | 39 PNC § 902 | [s-0902.md](s-0902.md) | § 902. Power of attorney; compliance with chapter. | 1 | 2021-05-14 |
-| 39 PNC § 903 | [s-0903.md](s-0903.md) | § 903. Creation of condominiums; contents of declaration. | 1 | 2021-05-14 |
-| 39 PNC § 904 | [s-0904.md](s-0904.md) | § 904. Recording of declaration. | 1 | 2021-05-14 |
-| 39 PNC § 905 | [s-0905.md](s-0905.md) | § 905. Condominium parcels; appurtenances; possession and enjoyment. | 1 | 2021-05-14 |
+| 39 PNC § 903 | [s-0903.md](s-0903.md) | § 903. Creation of condominiums; contents of declaration. | 2 | 2022-06-02 |
+| 39 PNC § 904 | [s-0904.md](s-0904.md) | § 904. Recording of declaration. | 2 | 2022-06-02 |
+| 39 PNC § 905 | [s-0905.md](s-0905.md) | § 905. Condominium parcels; appurtenances; possession and enjoyment. | 2 | 2022-06-02 |
 | 39 PNC § 905A | [s-0905-a.md](s-0905-a.md) | § 905A. Restraint upon separation and partition of common elements. | 1 | 2021-05-14 |
 | 39 PNC § 906 | [s-0906.md](s-0906.md) | § 906. Common elements. | 1 | 2021-05-14 |
 | 39 PNC § 907 | [s-0907.md](s-0907.md) | § 907. Legal description of condominium parcels. | 1 | 2021-05-14 |
-| 39 PNC § 908 | [s-0908.md](s-0908.md) | § 908. Amendment of declaration; correction of error or omission in declaration by the court. | 1 | 2021-05-14 |
-| 39 PNC § 909 | [s-0909.md](s-0909.md) | § 909. The Association. | 1 | 2021-05-14 |
+| 39 PNC § 908 | [s-0908.md](s-0908.md) | § 908. Amendment of declaration; correction of error or omission in declaration by the court. | 2 | 2022-06-02 |
+| 39 PNC § 909 | [s-0909.md](s-0909.md) | § 909. The Association. | 2 | 2022-06-02 |
 | 39 PNC § 910 | [s-0910.md](s-0910.md) | § 910. Bylaws. | 1 | 2021-05-14 |
 | 39 PNC § 911 | [s-0911.md](s-0911.md) | § 911. Failure to fill vacancies on board of administration sufficient to constitute a quorum; appointment of receiver upon petition of unit owner. | 1 | 2021-05-14 |
-| 39 PNC § 912 | [s-0912.md](s-0912.md) | § 912. Maintenance; limitation upon. | 1 | 2021-05-14 |
+| 39 PNC § 912 | [s-0912.md](s-0912.md) | § 912. Maintenance; limitation upon. | 2 | 2022-06-02 |
 | 39 PNC § 913 | [s-0913.md](s-0913.md) | § 913. Association powers. | 1 | 2021-05-14 |
-| 39 PNC § 914 | [s-0914.md](s-0914.md) | § 914. Common expenses and common surplus. | 1 | 2021-05-14 |
-| 39 PNC § 915 | [s-0915.md](s-0915.md) | § 915. Assessments; liability; lien and priority; interest; collection. | 1 | 2021-05-14 |
+| 39 PNC § 914 | [s-0914.md](s-0914.md) | § 914. Common expenses and common surplus. | 2 | 2022-06-02 |
+| 39 PNC § 915 | [s-0915.md](s-0915.md) | § 915. Assessments; liability; lien and priority; interest; collection. | 2 | 2022-06-02 |
 | 39 PNC § 916 | [s-0916.md](s-0916.md) | § 916. Termination. | 1 | 2021-05-14 |
 | 39 PNC § 920 | [s-0920.md](s-0920.md) | § 920. Equitable relief. | 1 | 2021-05-14 |
 | 39 PNC § 921 | [s-0921.md](s-0921.md) | § 921. Limitation of liability. | 1 | 2021-05-14 |
 | 39 PNC § 922 | [s-0922.md](s-0922.md) | § 922. Liens. | 1 | 2021-05-14 |
 | 39 PNC § 923 | [s-0923.md](s-0923.md) | § 923. Right to rescind unconscionable lease; unconscionability of certain leases; rebuttable presumption. | 1 | 2021-05-14 |
-| 39 PNC § 924 | [s-0924.md](s-0924.md) | § 924. Right of owners to peaceably assemble. | 1 | 2021-05-14 |
+| 39 PNC § 924 | [s-0924.md](s-0924.md) | § 924. Right of owners to peaceably assemble. | 2 | 2022-06-02 |
 | 39 PNC § 925 | [s-0925.md](s-0925.md) | § 925. Cable television service; resident's right to access without extra charge. | 1 | 2021-05-14 |
 | 39 PNC § 926 | [s-0926.md](s-0926.md) | § 926. Limitation on actions by association. | 1 | 2021-05-14 |
 | 39 PNC § 927 | [s-0927.md](s-0927.md) | § 927. Attorney's fees. | 1 | 2021-05-14 |
 | 39 PNC § 928 | [s-0928.md](s-0928.md) | § 928. Condominiums as residential property. | 1 | 2021-05-14 |
 | 39 PNC § 930 | [s-0930.md](s-0930.md) | § 930. Sales or reservation deposits prior to closing. | 1 | 2021-05-14 |
 | 39 PNC § 931 | [s-0931.md](s-0931.md) | § 931. Warranties. | 1 | 2021-05-14 |
-| 39 PNC § 940 | [s-0940.md](s-0940.md) | § 940. Transfer of association control. | 1 | 2021-05-14 |
-| 39 PNC § 941 | [s-0941.md](s-0941.md) | § 941. Agreements entered into by the association. | 1 | 2021-05-14 |
+| 39 PNC § 940 | [s-0940.md](s-0940.md) | § 940. Transfer of association control. | 2 | 2022-06-02 |
+| 39 PNC § 941 | [s-0941.md](s-0941.md) | § 941. Agreements entered into by the association. | 2 | 2022-06-02 |
 | 39 PNC § 942 | [s-0942.md](s-0942.md) | § 942. Agreements for operation, maintenance, or management of condominiums; specific requirements. | 1 | 2021-05-14 |
-| 39 PNC § 943 | [s-0943.md](s-0943.md) | § 943. Contracts for products and services; in writing; bids; exceptions. | 1 | 2021-05-14 |
-| 39 PNC § 944 | [s-0944.md](s-0944.md) | § 944. Obligations of owners; waiver; levy of fine against unit by association. | 1 | 2021-05-14 |
+| 39 PNC § 943 | [s-0943.md](s-0943.md) | § 943. Contracts for products and services; in writing; bids; exceptions. | 2 | 2022-06-02 |
+| 39 PNC § 944 | [s-0944.md](s-0944.md) | § 944. Obligations of owners; waiver; levy of fine against unit by association. | 2 | 2022-06-02 |
 | 39 PNC § 950 | [s-0950.md](s-0950.md) | § 950. Leaseholds. | 1 | 2021-05-14 |
 | 39 PNC § 951 | [s-0951.md](s-0951.md) | § 951. Condominium leases; escalation clauses. | 1 | 2021-05-14 |
 | 39 PNC § 952 | [s-0952.md](s-0952.md) | § 952. Conversion of existing improvements to condominium. | 1 | 2021-05-14 |
 | 39 PNC § 953 | [s-0953.md](s-0953.md) | § 953. Phase condominiums. | 1 | 2021-05-14 |
-| 39 PNC § 954 | [s-0954.md](s-0954.md) | § 954. Mixed-use condominiums. | 1 | 2021-05-14 |
+| 39 PNC § 954 | [s-0954.md](s-0954.md) | § 954. Mixed-use condominiums. | 2 | 2022-06-02 |
 | 39 PNC § 955 | [s-0955.md](s-0955.md) | § 955. Multicondominiums; multicondominium associations. | 1 | 2021-05-14 |
 | 39 PNC § 960 | [s-0960.md](s-0960.md) | § 960. Powers and duties of Bureau of Commercial Development. | 1 | 2021-05-14 |
-| 39 PNC § 961 | [s-0961.md](s-0961.md) | § 961. Filing prior to sale or lease. | 1 | 2021-05-14 |
-| 39 PNC § 962 | [s-0962.md](s-0962.md) | § 962. Developer disclosure prior to sale; nondeveloper unit owner disclosure prior to sale; voidability. | 1 | 2021-05-14 |
-| 39 PNC § 963 | [s-0963.md](s-0963.md) | § 963. Prospectus or offering circular. | 1 | 2021-05-14 |
+| 39 PNC § 961 | [s-0961.md](s-0961.md) | § 961. Filing prior to sale or lease. | 2 | 2022-06-02 |
+| 39 PNC § 962 | [s-0962.md](s-0962.md) | § 962. Developer disclosure prior to sale; nondeveloper unit owner disclosure prior to sale; voidability. | 2 | 2022-06-02 |
+| 39 PNC § 963 | [s-0963.md](s-0963.md) | § 963. Prospectus or offering circular. | 2 | 2022-06-02 |
 | 39 PNC § 964 | [s-0964.md](s-0964.md) | § 964. Good faith effort to comply. | 1 | 2021-05-14 |
-| 39 PNC § 965 | [s-0965.md](s-0965.md) | § 965. Publication of false and misleading information. | 1 | 2021-05-14 |
+| 39 PNC § 965 | [s-0965.md](s-0965.md) | § 965. Publication of false and misleading information. | 2 | 2022-06-02 |
 | 39 PNC § 966 | [s-0966.md](s-0966.md) | § 966. Bureau of Commercial Development. | 1 | 2021-05-14 |
