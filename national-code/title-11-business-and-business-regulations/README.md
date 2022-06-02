@@ -6,7 +6,7 @@
 | --- | --- | --- | ---: | --- |
 | 11 PNC § 18.101 | [s-0018-101.md](s-0018-101.md) | § 18.101. Currency rights. | 1 | 2021-05-14 |
 | 11 PNC § 18.201 | [s-0018-201.md](s-0018-201.md) | § 18.201. Exercise of eminent domain power. | 1 | 2021-05-14 |
-| 11 PNC § 18.301 | [s-0018-301.md](s-0018-301.md) | § 18.301. Transparency is a requirement for all transactions. | 1 | 2021-05-14 |
+| 11 PNC § 18.301 | [s-0018-301.md](s-0018-301.md) | § 18.301. Transparency is a requirement for all transactions. | 2 | 2022-06-02 |
 | 11 PNC § 18.401 | [s-0018-401.md](s-0018-401.md) | § 18.401. Severability. | 1 | 2021-05-14 |
 | 11 PNC § 101 | [s-0101.md](s-0101.md) | § 101. Definitions. | 1 | 1994-09-30 |
 | 11 PNC § 102 | [s-0102.md](s-0102.md) | § 102. Prohibited activities. | 1 | 1994-09-30 |
@@ -32,21 +32,21 @@
 | 11 PNC § 302 | [s-0302.md](s-0302.md) | § 302. Legislative findings and purposes. | 1 | 1994-09-30 |
 | 11 PNC § 303 | [s-0303.md](s-0303.md) | § 303. Definitions. | 1 | 1994-09-30 |
 | 11 PNC § 304 | [s-0304.md](s-0304.md) | § 304. Applicability of the chapter. | 1 | 1994-09-30 |
-| 11 PNC § 305 | [s-0305.md](s-0305.md) | § 305. Maximum rate of interest. | 1 | 1994-09-30 |
+| 11 PNC § 305 | [s-0305.md](s-0305.md) | § 305. Maximum rate of interest. | 2 | 2022-06-02 |
 | 11 PNC § 306 | [s-0306.md](s-0306.md) | § 306. Usurious interest; penalty for taking; statute of limitations. | 1 | 1994-09-30 |
 | 11 PNC § 401 | [s-0401.md](s-0401.md) | § 401. Application of chapter. | 1 | 1994-09-30 |
 | 11 PNC § 402 | [s-0402.md](s-0402.md) | § 402. Definitions. | 1 | 1994-09-30 |
 | 11 PNC § 403 | [s-0403.md](s-0403.md) | § 403. Obligations of creditor and debtor in exercise of rights. | 1 | 1994-09-30 |
-| 11 PNC § 404 | [s-0404.md](s-0404.md) | § 404. Unauthorized destruction, removal or use of property. | 1 | 1994-09-30 |
+| 11 PNC § 404 | [s-0404.md](s-0404.md) | § 404. Unauthorized destruction, removal or use of property. | 2 | 2022-06-02 |
 | 11 PNC § 405 | [s-0405.md](s-0405.md) | § 405. Procedure if creditor fails to comply with chapter. | 1 | 1994-09-30 |
-| 11 PNC § 406 | [s-0406.md](s-0406.md) | § 406. Waiver of provisions of chapter. | 1 | 1994-09-30 |
+| 11 PNC § 406 | [s-0406.md](s-0406.md) | § 406. Waiver of provisions of chapter. | 2 | 2022-06-02 |
 | 11 PNC § 407 | [s-0407.md](s-0407.md) | § 407. Rights of creditor subject to foreclosure only by procedures of chapter. | 1 | 1994-09-30 |
-| 11 PNC § 421 | [s-0421.md](s-0421.md) | § 421. Property in possession of debtor. | 1 | 1994-09-30 |
-| 11 PNC § 422 | [s-0422.md](s-0422.md) | § 422. Property in possession of creditor. | 1 | 1994-09-30 |
-| 11 PNC § 423 | [s-0423.md](s-0423.md) | § 423. Procedures. | 1 | 1994-09-30 |
+| 11 PNC § 421 | [s-0421.md](s-0421.md) | § 421. Property in possession of debtor. | 2 | 2022-06-02 |
+| 11 PNC § 422 | [s-0422.md](s-0422.md) | § 422. Property in possession of creditor. | 2 | 2022-06-02 |
+| 11 PNC § 423 | [s-0423.md](s-0423.md) | § 423. Procedures. | 2 | 2022-06-02 |
 | 11 PNC § 431 | [s-0431.md](s-0431.md) | § 431. Civil action for foreclosure authorized. | 1 | 1994-09-30 |
 | 11 PNC § 501 | [s-0501.md](s-0501.md) | § 501. License required. | 1 | 1994-09-30 |
-| 11 PNC § 502 | [s-0502.md](s-0502.md) | § 502. Sale permitted under license and register requirement. | 2 | 2021-05-14 |
+| 11 PNC § 502 | [s-0502.md](s-0502.md) | § 502. Sale permitted under license and register requirement. | 3 | 2022-06-02 |
 | 11 PNC § 503 | [s-0503.md](s-0503.md) | § 503. License fee. | 2 | 2021-05-14 |
 | 11 PNC § 504 | [s-0504.md](s-0504.md) | § 504. Issuance of license. | 2 | 2021-05-14 |
 | 11 PNC § 505 | [s-0505.md](s-0505.md) | § 505. Penalties. | 2 | 2021-05-14 |
@@ -68,8 +68,8 @@
 | 11 PNC § 605 | [s-0605.md](s-0605.md) | § 605. Duties of Minister of State. | 2 | 2021-05-14 |
 | 11 PNC § 606 | [s-0606.md](s-0606.md) | § 606. Disposition of fees. | 1 | 1994-09-30 |
 | 11 PNC § 607 | [s-0607.md](s-0607.md) | § 607. Trainees or apprentices. | 1 | 1994-09-30 |
-| 11 PNC § 608 | [s-0608.md](s-0608.md) | § 608. Prohibited practices; penalties. | 1 | 1994-09-30 |
-| 11 PNC § 621 | [s-0621.md](s-0621.md) | § 621. Creation; composition; qualifications of members. | 2 | 2021-05-14 |
+| 11 PNC § 608 | [s-0608.md](s-0608.md) | § 608. Prohibited practices; penalties. | 2 | 2022-06-02 |
+| 11 PNC § 621 | [s-0621.md](s-0621.md) | § 621. Creation; composition; qualifications of members. | 3 | 2022-06-02 |
 | 11 PNC § 622 | [s-0622.md](s-0622.md) | § 622. Removal of members; vacancies. | 1 | 1994-09-30 |
 | 11 PNC § 623 | [s-0623.md](s-0623.md) | § 623. Compensation of members. | 1 | 1994-09-30 |
 | 11 PNC § 624 | [s-0624.md](s-0624.md) | § 624. Clerical and logistic support by Division of Lands and Surveys. | 1 | 1994-09-30 |
@@ -83,60 +83,56 @@
 | 11 PNC § 643 | [s-0643.md](s-0643.md) | § 643. Qualifications; character; knowledge. | 2 | 2021-05-14 |
 | 11 PNC § 644 | [s-0644.md](s-0644.md) | § 644. Same; training; experience. | 2 | 2021-05-14 |
 | 11 PNC § 645 | [s-0645.md](s-0645.md) | § 645. Same; credits for experience. | 1 | 1994-09-30 |
-| 11 PNC § 646 | [s-0646.md](s-0646.md) | § 646. Reciprocity. | 2 | 2021-05-14 |
-| 11 PNC § 647 | [s-0647.md](s-0647.md) | § 647. Applications. | 1 | 1994-09-30 |
-| 11 PNC § 648 | [s-0648.md](s-0648.md) | § 648. Examinations. | 2 | 2021-05-14 |
+| 11 PNC § 646 | [s-0646.md](s-0646.md) | § 646. Reciprocity. | 3 | 2022-06-02 |
+| 11 PNC § 647 | [s-0647.md](s-0647.md) | § 647. Applications. | 2 | 2022-06-02 |
+| 11 PNC § 648 | [s-0648.md](s-0648.md) | § 648. Examinations. | 3 | 2022-06-02 |
 | 11 PNC § 649 | [s-0649.md](s-0649.md) | § 649. Certificate of registration; issuance; effect of issuance. | 1 | 1994-09-30 |
-| 11 PNC § 650 | [s-0650.md](s-0650.md) | § 650. Same; expiration and renewal. | 1 | 1994-09-30 |
-| 11 PNC § 651 | [s-0651.md](s-0651.md) | § 651. Same; failure to renew on time. | 1 | 1994-09-30 |
+| 11 PNC § 650 | [s-0650.md](s-0650.md) | § 650. Same; expiration and renewal. | 2 | 2022-06-02 |
+| 11 PNC § 651 | [s-0651.md](s-0651.md) | § 651. Same; failure to renew on time. | 2 | 2022-06-02 |
 | 11 PNC § 652 | [s-0652.md](s-0652.md) | § 652. Registered land surveyor's seal. | 1 | 1994-09-30 |
-| 11 PNC § 653 | [s-0653.md](s-0653.md) | § 653. Suspension or revocation. | 1 | 1994-09-30 |
-| 11 PNC § 654 | [s-0654.md](s-0654.md) | § 654. Reissuance of certificates of registration. | 1 | 1994-09-30 |
+| 11 PNC § 653 | [s-0653.md](s-0653.md) | § 653. Suspension or revocation. | 2 | 2022-06-02 |
+| 11 PNC § 654 | [s-0654.md](s-0654.md) | § 654. Reissuance of certificates of registration. | 2 | 2022-06-02 |
 | 11 PNC § 655 | [s-0655.md](s-0655.md) | § 655. Application of chapter to proprietorships, partnerships, and corporations. | 1 | 1994-09-30 |
-| 11 PNC § 656 | [s-0656.md](s-0656.md) | § 656. Exemptions. | 1 | 1994-09-30 |
-| 11 PNC § 671 | [s-0671.md](s-0671.md) | § 671. Register required; contents; prima facie evidence of status. | 2 | 2021-05-14 |
-| 11 PNC § 672 | [s-0672.md](s-0672.md) | § 672. Public inspection. | 1 | 1994-09-30 |
+| 11 PNC § 656 | [s-0656.md](s-0656.md) | § 656. Exemptions. | 2 | 2022-06-02 |
+| 11 PNC § 671 | [s-0671.md](s-0671.md) | § 671. Register required; contents; prima facie evidence of status. | 3 | 2022-06-02 |
+| 11 PNC § 672 | [s-0672.md](s-0672.md) | § 672. Public inspection. | 2 | 2022-06-02 |
 | 11 PNC § 673 | [s-0673.md](s-0673.md) | § 673. Alteration and amendment. | 2 | 2021-05-14 |
 | 11 PNC § 701 | [s-0701.md](s-0701.md) | § 701. Appointment. | 1 | 1994-09-30 |
 | 11 PNC § 702 | [s-0702.md](s-0702.md) | § 702. Term and removal. | 1 | 1994-09-30 |
 | 11 PNC § 703 | [s-0703.md](s-0703.md) | § 703. Reporting change of status. | 1 | 1994-09-30 |
 | 11 PNC § 704 | [s-0704.md](s-0704.md) | § 704. Rules and regulations. | 1 | 1994-09-30 |
-| 11 PNC § 705 | [s-0705.md](s-0705.md) | § 705. Application and qualification for commission as notary public. | 1 | 1994-09-30 |
+| 11 PNC § 705 | [s-0705.md](s-0705.md) | § 705. Application and qualification for commission as notary public. | 2 | 2022-06-02 |
 | 11 PNC § 706 | [s-0706.md](s-0706.md) | § 706. Oath required. | 1 | 1994-09-30 |
-| 11 PNC § 707 | [s-0707.md](s-0707.md) | § 707. Filing and certification of commission, seal and signature. | 1 | 1994-09-30 |
-| 11 PNC § 708 | [s-0708.md](s-0708.md) | § 708. Official bond. | 1 | 1994-09-30 |
+| 11 PNC § 707 | [s-0707.md](s-0707.md) | § 707. Filing and certification of commission, seal and signature. | 2 | 2022-06-02 |
+| 11 PNC § 708 | [s-0708.md](s-0708.md) | § 708. Official bond. | 2 | 2022-06-02 |
 | 11 PNC § 709 | [s-0709.md](s-0709.md) | § 709. Agreement to accept service of process. | 1 | 1994-09-30 |
 | 11 PNC § 710 | [s-0710.md](s-0710.md) | § 710. Liabilities of notary and surety on bond. | 1 | 1994-09-30 |
-| 11 PNC § 711 | [s-0711.md](s-0711.md) | § 711. Compliance with chapter required; penalties. | 1 | 1994-09-30 |
+| 11 PNC § 711 | [s-0711.md](s-0711.md) | § 711. Compliance with chapter required; penalties. | 2 | 2022-06-02 |
 | 11 PNC § 751 | [s-0751.md](s-0751.md) | § 751. Generally. | 1 | 1994-09-30 |
-| 11 PNC § 752 | [s-0752.md](s-0752.md) | § 752. Required seal. | 1 | 1994-09-30 |
+| 11 PNC § 752 | [s-0752.md](s-0752.md) | § 752. Required seal. | 2 | 2022-06-02 |
 | 11 PNC § 753 | [s-0753.md](s-0753.md) | § 753. Required records; form and effect of granted copies or certificates. | 1 | 1994-09-30 |
-| 11 PNC § 754 | [s-0754.md](s-0754.md) | § 754. Disposition of records. | 1 | 1994-09-30 |
-| 11 PNC § 761 | [s-0761.md](s-0761.md) | § 761. Fees; schedule. | 1 | 1994-09-30 |
+| 11 PNC § 754 | [s-0754.md](s-0754.md) | § 754. Disposition of records. | 2 | 2022-06-02 |
+| 11 PNC § 761 | [s-0761.md](s-0761.md) | § 761. Fees; schedule. | 2 | 2022-06-02 |
 | 11 PNC § 762 | [s-0762.md](s-0762.md) | § 762. Same; notaries not entitled to fees. | 1 | 1994-09-30 |
 | 11 PNC § 801 | [s-0801.md](s-0801.md) | § 801. Definitions. | 1 | 1994-09-30 |
-| 11 PNC § 802 | [s-0802.md](s-0802.md) | § 802. Requirements for taxi drivers. | 1 | 1994-09-30 |
-| 11 PNC § 803 | [s-0803.md](s-0803.md) | § 803. Taxi driver identification card; display. | 1 | 1994-09-30 |
+| 11 PNC § 802 | [s-0802.md](s-0802.md) | § 802. Requirements for taxi drivers. | 2 | 2022-06-02 |
+| 11 PNC § 803 | [s-0803.md](s-0803.md) | § 803. Taxi driver identification card; display. | 2 | 2022-06-02 |
 | 11 PNC § 804 | [s-0804.md](s-0804.md) | § 804. Signs. | 1 | 1994-09-30 |
 | 11 PNC § 805 | [s-0805.md](s-0805.md) | § 805. Notice of fares. | 1 | 1994-09-30 |
 | 11 PNC § 806 | [s-0806.md](s-0806.md) | § 806. Maps. | 1 | 1994-09-30 |
 | 11 PNC § 807 | [s-0807.md](s-0807.md) | § 807. Conduct of business. | 1 | 1994-09-30 |
 | 11 PNC § 808 | [s-0808.md](s-0808.md) | § 808. Health certificate. | 1 | 1994-09-30 |
 | 11 PNC § 809 | [s-0809.md](s-0809.md) | § 809. Driving record. | 1 | 1994-09-30 |
-| 11 PNC § 810 | [s-0810.md](s-0810.md) | § 810. Penalty. | 1 | 1994-09-30 |
+| 11 PNC § 810 | [s-0810.md](s-0810.md) | § 810. Penalty. | 2 | 2022-06-02 |
 | 11 PNC § 901 | [s-0901.md](s-0901.md) | § 901. Regulation of tour operators. | 1 | 1994-09-30 |
-| 11 PNC § 902 | [s-0902.md](s-0902.md) | § 902. License fee. | 1 | 1994-09-30 |
+| 11 PNC § 902 | [s-0902.md](s-0902.md) | § 902. License fee. | 2 | 2022-06-02 |
 | 11 PNC § 903 | [s-0903.md](s-0903.md) | § 903. Application; procedure. | 1 | 1994-09-30 |
 | 11 PNC § 904 | [s-0904.md](s-0904.md) | § 904. Same; examination; revocation or suspension. | 1 | 1994-09-30 |
 | 11 PNC § 1001 | [s-1001.md](s-1001.md) | § 1001. Short title. | 2 | 2021-05-14 |
-| 11 PNC § 1002 | [s-1002.md](s-1002.md) | § 1002. Definitions. | 2 | 2021-05-14 |
+| 11 PNC § 1002 | [s-1002.md](s-1002.md) | § 1002. Definitions. | 3 | 2022-06-02 |
 | 11 PNC § 1003 | [s-1003.md](s-1003.md) | § 1003. Religious exemption. | 1 | 1994-09-30 |
 | 11 PNC § 1004 | [s-1004.md](s-1004.md) | § 1004. State option. | 1 | 1994-09-30 |
 | 11 PNC § 1005 | [s-1005.md](s-1005.md) | § 1005. State law. | 1 | 1994-09-30 |
-| 11 PNC § 1011 | [s-1011.md](s-1011.md) | § 1011. [Repealed] | 2 | 2021-05-14 |
-| 11 PNC § 1012 | [s-1012.md](s-1012.md) | § 1012. [Repealed] | 2 | 2021-05-14 |
-| 11 PNC § 1013 | [s-1013.md](s-1013.md) | § 1013. [Repealed] | 2 | 2021-05-14 |
-| 11 PNC § 1014 | [s-1014.md](s-1014.md) | § 1014. [Repealed] | 2 | 2021-05-14 |
 | 11 PNC § 1015 | [s-1015.md](s-1015.md) | § 1015. Powers and duties of Bureau of Commercial Development regarding alcoholic beverage. | 2 | 2021-05-14 |
 | 11 PNC § 1016 | [s-1016.md](s-1016.md) | § 1016. Appointment of inspectors. | 2 | 2021-05-14 |
 | 11 PNC § 1017 | [s-1017.md](s-1017.md) | § 1017. [Repealed] | 2 | 2021-05-14 |
@@ -159,7 +155,7 @@
 | 11 PNC § 1061 | [s-1061.md](s-1061.md) | § 1061. Sale by wholesaler. | 2 | 2021-05-14 |
 | 11 PNC § 1062 | [s-1062.md](s-1062.md) | § 1062. Records from importers. | 2 | 2021-05-14 |
 | 11 PNC § 1063 | [s-1063.md](s-1063.md) | § 1063. Safe premises. | 2 | 2021-05-14 |
-| 11 PNC § 1064 | [s-1064.md](s-1064.md) | § 1064. Employment of minors. | 1 | 1994-09-30 |
+| 11 PNC § 1064 | [s-1064.md](s-1064.md) | § 1064. Employment of minors. | 2 | 2022-06-02 |
 | 11 PNC § 1065 | [s-1065.md](s-1065.md) | § 1065. Keeping unauthorized beverages. | 1 | 1994-09-30 |
 | 11 PNC § 1066 | [s-1066.md](s-1066.md) | § 1066. Bringing unauthorized beverages in premises. | 1 | 1994-09-30 |
 | 11 PNC § 1067 | [s-1067.md](s-1067.md) | § 1067. Intoxicated persons. | 1 | 1994-09-30 |
@@ -174,11 +170,9 @@
 | 11 PNC § 1082 | [s-1082.md](s-1082.md) | § 1082. Inspection by the Bureau of Commercial Development and the Bureau of Public Safety. | 2 | 2021-05-14 |
 | 11 PNC § 1083 | [s-1083.md](s-1083.md) | § 1083. Grounds for revocation and suspension of licenses. | 2 | 2021-05-14 |
 | 11 PNC § 1084 | [s-1084.md](s-1084.md) | § 1084. Procedure for the revocation or suspension of licenses; public hearing. | 2 | 2021-05-14 |
-| 11 PNC § 1085 | [s-1085.md](s-1085.md) | § 1085. Criminal and civil penalties. | 2 | 2021-05-14 |
+| 11 PNC § 1085 | [s-1085.md](s-1085.md) | § 1085. Criminal and civil penalties. | 3 | 2022-06-02 |
 | 11 PNC § 1086 | [s-1086.md](s-1086.md) | § 1086. Miscellaneous prohibited acts involving alcoholic beverages. | 2 | 2021-05-14 |
-| 11 PNC § 1087 | [s-1087.md](s-1087.md) | § 1087. Disposition of revenues collected from fines imposed for distribution and consumption of intoxicating beverages in public places. | 1 | 1994-09-30 |
-| 11 PNC § 1088 | [s-1088.md](s-1088.md) | § 1088. [Repealed] | 2 | 2021-05-14 |
-| 11 PNC § 1089 | [s-1089.md](s-1089.md) | § 1089. [Repealed] | 2 | 2021-05-14 |
+| 11 PNC § 1087 | [s-1087.md](s-1087.md) | § 1087. Disposition of revenues collected from fines imposed for distribution and consumption of intoxicating beverages in public places. | 2 | 2022-06-02 |
 | 11 PNC § 1091 | [s-1091.md](s-1091.md) | § 1091. Restrictions on sale. | 1 | 1994-09-30 |
 | 11 PNC § 1092 | [s-1092.md](s-1092.md) | § 1092. Restrictions on manufacturing. | 2 | 2021-05-14 |
 | 11 PNC § 1093 | [s-1093.md](s-1093.md) | § 1093. Applicable sales tax. | 1 | 1994-09-30 |
@@ -208,17 +202,17 @@
 | 11 PNC § 1503 | [s-1503.md](s-1503.md) | § 1503. Determination of excessive price. | 1 | 2021-05-14 |
 | 11 PNC § 1504 | [s-1504.md](s-1504.md) | § 1504. Penalties. | 1 | 2021-05-14 |
 | 11 PNC § 1505 | [s-1505.md](s-1505.md) | § 1505. Civil action. | 1 | 2021-05-14 |
-| 11 PNC § 1601 | [s-1601.md](s-1601.md) | § 1601. Definitions. | 1 | 2021-05-14 |
+| 11 PNC § 1601 | [s-1601.md](s-1601.md) | § 1601. Definitions. | 2 | 2022-06-02 |
 | 11 PNC § 1602 | [s-1602.md](s-1602.md) | § 1602. Recycling Program. | 1 | 2021-05-14 |
-| 11 PNC § 1603 | [s-1603.md](s-1603.md) | § 1603. Declaration of authority. | 1 | 2021-05-14 |
+| 11 PNC § 1603 | [s-1603.md](s-1603.md) | § 1603. Declaration of authority. | 2 | 2022-06-02 |
 | 11 PNC § 1604 | [s-1604.md](s-1604.md) | § 1604. Recycling Fund. | 1 | 2021-05-14 |
 | 11 PNC § 1605 | [s-1605.md](s-1605.md) | § 1605. Deposit fee. | 1 | 2021-05-14 |
-| 11 PNC § 1606 | [s-1606.md](s-1606.md) | § 1606. Deposit beverage refund. | 1 | 2021-05-14 |
-| 11 PNC § 1607 | [s-1607.md](s-1607.md) | § 1607. Redemption centers. | 1 | 2021-05-14 |
+| 11 PNC § 1606 | [s-1606.md](s-1606.md) | § 1606. Deposit beverage refund. | 2 | 2022-06-02 |
+| 11 PNC § 1607 | [s-1607.md](s-1607.md) | § 1607. Redemption centers. | 2 | 2022-06-02 |
 | 11 PNC § 1608 | [s-1608.md](s-1608.md) | § 1608. Deposit beverage distributors, registration and record keeping requirements. | 1 | 2021-05-14 |
-| 11 PNC § 1609 | [s-1609.md](s-1609.md) | § 1609. Rules and regulations. | 1 | 2021-05-14 |
+| 11 PNC § 1609 | [s-1609.md](s-1609.md) | § 1609. Rules and regulations. | 2 | 2022-06-02 |
 | 11 PNC § 1610 | [s-1610.md](s-1610.md) | § 1610. Appropriation. | 1 | 2021-05-14 |
-| 11 PNC § 1611 | [s-1611.md](s-1611.md) | § 1611. Payment. | 1 | 2021-05-14 |
+| 11 PNC § 1611 | [s-1611.md](s-1611.md) | § 1611. Payment. | 2 | 2022-06-02 |
 | 11 PNC § 1612 | [s-1612.md](s-1612.md) | § 1612. Procedure. | 1 | 2021-05-14 |
 | 11 PNC § 1613 | [s-1613.md](s-1613.md) | § 1613. Presumption. | 1 | 2021-05-14 |
 | 11 PNC § 1614 | [s-1614.md](s-1614.md) | § 1614. Prepayment. | 1 | 2021-05-14 |
@@ -226,32 +220,32 @@
 | 11 PNC § 1616 | [s-1616.md](s-1616.md) | § 1616. Reusable meal containers; tour operators. | 1 | 2021-05-14 |
 | 11 PNC § 1617 | [s-1617.md](s-1617.md) | § 1617. Lien on property. | 1 | 2021-05-14 |
 | 11 PNC § 1618 | [s-1618.md](s-1618.md) | § 1618. Civil penalty. | 1 | 2021-05-14 |
-| 11 PNC § 1619 | [s-1619.md](s-1619.md) | § 1619. Criminal penalty. | 1 | 2021-05-14 |
+| 11 PNC § 1619 | [s-1619.md](s-1619.md) | § 1619. Criminal penalty. | 2 | 2022-06-02 |
 | 11 PNC § 1701 | [s-1701.md](s-1701.md) | § 1701. Short title. | 1 | 2021-05-14 |
-| 11 PNC § 1702 | [s-1702.md](s-1702.md) | § 1702. Definitions. | 1 | 2021-05-14 |
+| 11 PNC § 1702 | [s-1702.md](s-1702.md) | § 1702. Definitions. | 2 | 2022-06-02 |
 | 11 PNC § 1703 | [s-1703.md](s-1703.md) | § 1703. License required; period of effectiveness. | 1 | 2021-05-14 |
 | 11 PNC § 1704 | [s-1704.md](s-1704.md) | § 1704. Classes of tobacco licenses. | 1 | 2021-05-14 |
-| 11 PNC § 1705 | [s-1705.md](s-1705.md) | § 1705. License fees. | 1 | 2021-05-14 |
-| 11 PNC § 1706 | [s-1706.md](s-1706.md) | § 1706. Licenses for multiple activities; separate places of business. | 1 | 2021-05-14 |
+| 11 PNC § 1705 | [s-1705.md](s-1705.md) | § 1705. License fees. | 2 | 2022-06-02 |
+| 11 PNC § 1706 | [s-1706.md](s-1706.md) | § 1706. Licenses for multiple activities; separate places of business. | 2 | 2022-06-02 |
 | 11 PNC § 1707 | [s-1707.md](s-1707.md) | § 1707. Licensing limitations. | 1 | 2021-05-14 |
 | 11 PNC § 1708 | [s-1708.md](s-1708.md) | § 1708. License application, review, denial and appeal. | 1 | 2021-05-14 |
-| 11 PNC § 1709 | [s-1709.md](s-1709.md) | § 1709. Regulations. | 1 | 2021-05-14 |
-| 11 PNC § 1710 | [s-1710.md](s-1710.md) | § 1710. Posting licenses and signs. | 1 | 2021-05-14 |
+| 11 PNC § 1709 | [s-1709.md](s-1709.md) | § 1709. Regulations. | 2 | 2022-06-02 |
+| 11 PNC § 1710 | [s-1710.md](s-1710.md) | § 1710. Posting licenses and signs. | 2 | 2022-06-02 |
 | 11 PNC § 1711 | [s-1711.md](s-1711.md) | § 1711. Tobacco advertising, promotion and sponsorship prohibited. | 1 | 2021-05-14 |
 | 11 PNC § 1712 | [s-1712.md](s-1712.md) | § 1712. Prohibition on vending machine sales. | 1 | 2021-05-14 |
-| 11 PNC § 1713 | [s-1713.md](s-1713.md) | § 1713. Restrictions on smoking tobacco in public places. | 1 | 2021-05-14 |
+| 11 PNC § 1713 | [s-1713.md](s-1713.md) | § 1713. Restrictions on smoking tobacco in public places. | 2 | 2022-06-02 |
 | 11 PNC § 1714 | [s-1714.md](s-1714.md) | § 1714. Prohibition of smoking on airline flights between points in Palau. | 1 | 2021-05-14 |
 | 11 PNC § 1715 | [s-1715.md](s-1715.md) | § 1715. Illicit trade in tobacco products. | 1 | 2021-05-14 |
-| 11 PNC § 1716 | [s-1716.md](s-1716.md) | § 1716. Enforcement. | 1 | 2021-05-14 |
+| 11 PNC § 1716 | [s-1716.md](s-1716.md) | § 1716. Enforcement. | 2 | 2022-06-02 |
 | 11 PNC § 1717 | [s-1717.md](s-1717.md) | § 1717. Law enforcement exemption. | 1 | 2021-05-14 |
-| 11 PNC § 1718 | [s-1718.md](s-1718.md) | § 1718. Penalties. | 1 | 2021-05-14 |
+| 11 PNC § 1718 | [s-1718.md](s-1718.md) | § 1718. Penalties. | 2 | 2022-06-02 |
 | 11 PNC § 1719 | [s-1719.md](s-1719.md) | § 1719. License revocation. | 1 | 2021-05-14 |
 | 11 PNC § 1720 | [s-1720.md](s-1720.md) | § 1720. Disposition of collected fines and fees. | 1 | 2021-05-14 |
-| 11 PNC § 1721 | [s-1721.md](s-1721.md) | § 1721. Prohibitions on distribution, purchasing, importing, exporting, and manufacturing: | 1 | 2021-05-14 |
+| 11 PNC § 1721 | [s-1721.md](s-1721.md) | § 1721. Prohibitions on distribution, purchasing, importing, exporting, and manufacturing: | 2 | 2022-06-02 |
 | 11 PNC § 1801 | [s-1801.md](s-1801.md) | § 1801. Short title. | 1 | 2021-05-14 |
 | 11 PNC § 1802 | [s-1802.md](s-1802.md) | § 1802. Application. | 1 | 2021-05-14 |
 | 11 PNC § 1803 | [s-1803.md](s-1803.md) | § 1803. Interpretation. | 1 | 2021-05-14 |
-| 11 PNC § 1804 | [s-1804.md](s-1804.md) | § 1804. Definitions. | 1 | 2021-05-14 |
+| 11 PNC § 1804 | [s-1804.md](s-1804.md) | § 1804. Definitions. | 2 | 2022-06-02 |
 | 11 PNC § 1811 | [s-1811.md](s-1811.md) | § 1811. National government rights. | 1 | 2021-05-14 |
 | 11 PNC § 1812 | [s-1812.md](s-1812.md) | § 1812. State government rights. | 1 | 2021-05-14 |
 | 11 PNC § 1813 | [s-1813.md](s-1813.md) | § 1813. Prohibitions. | 1 | 2021-05-14 |
@@ -260,7 +254,7 @@
 | 11 PNC § 1821 | [s-1821.md](s-1821.md) | § 1821. National government. | 1 | 2021-05-14 |
 | 11 PNC § 1822 | [s-1822.md](s-1822.md) | § 1822. State governments. | 1 | 2021-05-14 |
 | 11 PNC § 1823 | [s-1823.md](s-1823.md) | § 1823. The Ministry: functions, duties, powers and responsibilities. | 1 | 2021-05-14 |
-| 11 PNC § 1824 | [s-1824.md](s-1824.md) | § 1824. The Inter-Governmental Committee: duties, powers and membership. | 1 | 2021-05-14 |
+| 11 PNC § 1824 | [s-1824.md](s-1824.md) | § 1824. The Inter-Governmental Committee: duties, powers and membership. | 2 | 2022-06-02 |
 | 11 PNC § 1825 | [s-1825.md](s-1825.md) | § 1825. The petroleum register. | 1 | 2021-05-14 |
 | 11 PNC § 1826 | [s-1826.md](s-1826.md) | § 1826. The petroleum data base. | 1 | 2021-05-14 |
 | 11 PNC § 1831 | [s-1831.md](s-1831.md) | § 1831. General provisions. | 1 | 2021-05-14 |
@@ -278,13 +272,13 @@
 | 11 PNC § 1846 | [s-1846.md](s-1846.md) | § 1846. Stabilization. | 1 | 2021-05-14 |
 | 11 PNC § 1847 | [s-1847.md](s-1847.md) | § 1847. Dispute resolution. | 1 | 2021-05-14 |
 | 11 PNC § 1848 | [s-1848.md](s-1848.md) | § 1848. Amendments and waivers. | 1 | 2021-05-14 |
-| 11 PNC § 1849 | [s-1849.md](s-1849.md) | § 1849. Transfers, assignments, change of control, surrender and termination. | 1 | 2021-05-14 |
+| 11 PNC § 1849 | [s-1849.md](s-1849.md) | § 1849. Transfers, assignments, change of control, surrender and termination. | 2 | 2022-06-02 |
 | 11 PNC § 1850 | [s-1850.md](s-1850.md) | § 1850. Ownership and confidentiality of data. | 1 | 2021-05-14 |
 | 11 PNC § 1851 | [s-1851.md](s-1851.md) | § 1851. General provisions. | 1 | 2021-05-14 |
 | 11 PNC § 1852 | [s-1852.md](s-1852.md) | § 1852. Third party access. | 1 | 2021-05-14 |
 | 11 PNC § 1853 | [s-1853.md](s-1853.md) | § 1853. Promulgation of additional regulations. | 1 | 2021-05-14 |
 | 11 PNC § 1861 | [s-1861.md](s-1861.md) | § 1861. Closed areas. | 1 | 2021-05-14 |
-| 11 PNC § 1862 | [s-1862.md](s-1862.md) | § 1862. Restricted areas. | 1 | 2021-05-14 |
+| 11 PNC § 1862 | [s-1862.md](s-1862.md) | § 1862. Restricted areas. | 2 | 2022-06-02 |
 | 11 PNC § 1863 | [s-1863.md](s-1863.md) | § 1863. Land use and occupation. | 1 | 2021-05-14 |
 | 11 PNC § 1864 | [s-1864.md](s-1864.md) | § 1864. Other minerals or substances. | 1 | 2021-05-14 |
 | 11 PNC § 1871 | [s-1871.md](s-1871.md) | § 1871. Administration. | 1 | 2021-05-14 |
@@ -383,5 +377,5 @@
 | 11 PNC § 2101 | [s-2101.md](s-2101.md) | § 2101. Definitions. | 1 | 2021-05-14 |
 | 11 PNC § 2102 | [s-2102.md](s-2102.md) | § 2102. Prohibition on plastic bag distribution by retail establishments. | 1 | 2021-05-14 |
 | 11 PNC § 2103 | [s-2103.md](s-2103.md) | § 2103. Ban on importation of Plastic products. | 1 | 2021-05-14 |
-| 11 PNC § 2104 | [s-2104.md](s-2104.md) | § 2104. Educational program. | 1 | 2021-05-14 |
+| 11 PNC § 2104 | [s-2104.md](s-2104.md) | § 2104. Educational program. | 2 | 2022-06-02 |
 | 11 PNC § 2105 | [s-2105.md](s-2105.md) | § 2105. Penalties. | 1 | 2021-05-14 |
