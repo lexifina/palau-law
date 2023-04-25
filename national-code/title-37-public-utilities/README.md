@@ -15,7 +15,7 @@
 | 37 PNC § 302 | [s-0302.md](s-0302.md) | § 302. P.U.C. charges. | 1 | 2021-05-14 |
 | 37 PNC § 401 | [s-0401.md](s-0401.md) | § 401. Short title. | 2 | 2021-05-14 |
 | 37 PNC § 402 | [s-0402.md](s-0402.md) | § 402. Definitions. | 3 | 2022-06-02 |
-| 37 PNC § 403 | [s-0403.md](s-0403.md) | § 403. Creation of corporation; general provisions. | 3 | 2022-06-02 |
+| 37 PNC § 403 | [s-0403.md](s-0403.md) | § 403. Creation of corporation; general provisions. | 4 | 2023-04-25 |
 | 37 PNC § 404 | [s-0404.md](s-0404.md) | § 404. The PPUC Board of Directors; terms, vacancies, quorum and compensation. | 3 | 2022-06-02 |
 | 37 PNC § 405 | [s-0405.md](s-0405.md) | § 405. Public meetings and official documents. | 2 | 2021-05-14 |
 | 37 PNC § 406 | [s-0406.md](s-0406.md) | § 406. Chief Executive Officer. | 2 | 2021-05-14 |
