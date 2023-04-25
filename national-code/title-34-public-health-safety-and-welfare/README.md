@@ -226,7 +226,7 @@
 | 34 PNC § 3206 | [s-3206.md](s-3206.md) | § 3206. Same; records. | 1 | 1994-09-30 |
 | 34 PNC § 3207 | [s-3207.md](s-3207.md) | § 3207. Order forms for substances on Schedules I or II. | 1 | 1994-09-30 |
 | 34 PNC § 3208 | [s-3208.md](s-3208.md) | § 3208. Prescriptions. | 2 | 2021-05-14 |
-| 34 PNC § 3301 | [s-3301.md](s-3301.md) | § 3301. Trafficking. | 2 | 2022-06-02 |
+| 34 PNC § 3301 | [s-3301.md](s-3301.md) | § 3301. Trafficking. | 3 | 2023-04-25 |
 | 34 PNC § 3302 | [s-3302.md](s-3302.md) | § 3302. Possession. | 2 | 2021-05-14 |
 | 34 PNC § 3303 | [s-3303.md](s-3303.md) | § 3303. Commercial offenses. | 2 | 2021-05-14 |
 | 34 PNC § 3304 | [s-3304.md](s-3304.md) | § 3304. Fraudulent practices. | 2 | 2021-05-14 |
