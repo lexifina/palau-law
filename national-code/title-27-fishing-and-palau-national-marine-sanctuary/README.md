@@ -13,13 +13,13 @@
 | 27 PNC § 124 | [s-0124.md](s-0124.md) | § 124. Minister's report. | 2 | 2021-05-14 |
 | 27 PNC § 141 | [s-0141.md](s-0141.md) | § 141. Baselines. | 1 | 1994-09-30 |
 | 27 PNC § 142 | [s-0142.md](s-0142.md) | § 142. Territorial sea; internal waters. | 2 | 2021-05-14 |
-| 27 PNC § 143 | [s-0143.md](s-0143.md) | § 143. Contiguous zone. | 2 | 2021-05-14 |
-| 27 PNC § 144 | [s-0144.md](s-0144.md) | § 144. Exclusive economic zone. | 2 | 2021-05-14 |
+| 27 PNC § 143 | [s-0143.md](s-0143.md) | § 143. Contiguous zone. | 3 | 2023-04-25 |
+| 27 PNC § 144 | [s-0144.md](s-0144.md) | § 144. Exclusive economic zone. | 3 | 2023-04-25 |
 | 27 PNC § 145 | [s-0145.md](s-0145.md) | § 145. Merged zone. | 1 | 1994-09-30 |
 | 27 PNC § 146 | [s-0146.md](s-0146.md) | § 146. Submerged reefs. | 2 | 2021-05-14 |
 | 27 PNC § 147 | [s-0147.md](s-0147.md) | § 147. Palau National Marine Sanctuary established. | 2 | 2021-05-14 |
 | 27 PNC § 148 | [s-0148.md](s-0148.md) | § 148. Domestic Fishing Zone. | 2 | 2021-05-26 |
-| 27 PNC § 149 | [s-0149.md](s-0149.md) | § 149. Palau National Marine Sanctuary; fishing prohibited. | 1 | 2021-05-14 |
+| 27 PNC § 149 | [s-0149.md](s-0149.md) | § 149. Palau National Marine Sanctuary; fishing prohibited. | 2 | 2023-04-25 |
 | 27 PNC § 161 | [s-0161.md](s-0161.md) | § 161. Transition. | 3 | 2021-05-26 |
 | 27 PNC § 162 | [s-0162.md](s-0162.md) | § 162. Longline Fishing Agreements. | 2 | 2021-05-14 |
 | 27 PNC § 163 | [s-0163.md](s-0163.md) | § 163. Purse-Seining. | 2 | 2021-05-14 |
