@@ -21,7 +21,7 @@
 | 40 PNC § 105 | [s-0105.md](s-0105.md) | § 105. Principles of responsible fiscal management. | 1 | 2022-06-02 |
 | 40 PNC § 106 | [s-0106.md](s-0106.md) | § 106. Guiding Fiscal Strategy. | 1 | 2022-06-02 |
 | 40 PNC § 107 | [s-0107.md](s-0107.md) | § 107. Medium-Term Economic and Fiscal Model. | 1 | 2022-06-02 |
-| 40 PNC § 108 | [s-0108.md](s-0108.md) | § 108. Annual economic and fiscal update. | 1 | 2022-06-02 |
+| 40 PNC § 108 | [s-0108.md](s-0108.md) | § 108. Annual economic and fiscal update. | 2 | 2023-04-25 |
 | 40 PNC § 109 | [s-0109.md](s-0109.md) | § 109. Annual Budget Call. | 1 | 2022-06-02 |
 | 40 PNC § 110 | [s-0110.md](s-0110.md) | § 110. Annual Budget Statement. | 1 | 2022-06-02 |
 | 40 PNC § 111 | [s-0111.md](s-0111.md) | § 111. Half-Year Economic and Fiscal Update. | 1 | 2022-06-02 |
@@ -216,62 +216,158 @@
 | 40 PNC § 893 | [s-0893.md](s-0893.md) | § 893. Content of the Management Agreement. | 1 | 2021-05-14 |
 | 40 PNC § 894 | [s-0894.md](s-0894.md) | § 894. Appointment of the Fund Managers. | 1 | 2021-05-14 |
 | 40 PNC § 1001 | [s-1001.md](s-1001.md) | § 1001. Short title. | 1 | 1994-09-30 |
-| 40 PNC § 1002 | [s-1002.md](s-1002.md) | § 1002. Definitions. | 2 | 2021-05-14 |
-| 40 PNC § 1101 | [s-1101.md](s-1101.md) | § 1101. Tax on wages and salary. | 2 | 2021-05-14 |
+| 40 PNC § 1002 | [s-1002.md](s-1002.md) | § 1002. Definitions. | 3 | 2023-04-25 |
+| 40 PNC § 1003 | [s-1003.md](s-1003.md) | § 1003. Other definitions. | 1 | 2023-04-25 |
+| 40 PNC § 1004 | [s-1004.md](s-1004.md) | § 1004. Associates. | 1 | 2023-04-25 |
+| 40 PNC § 1005 | [s-1005.md](s-1005.md) | § 1005. Fair market value. | 1 | 2023-04-25 |
+| 40 PNC § 1101 | [s-1101.md](s-1101.md) | § 1101. Tax on wages and salary. | 3 | 2023-04-25 |
 | 40 PNC § 1102 | [s-1102.md](s-1102.md) | § 1102. Withholding by employer; pay over. | 2 | 2021-05-14 |
 | 40 PNC § 1103 | [s-1103.md](s-1103.md) | § 1103. Taxes withheld by employer held in trust. | 1 | 1994-09-30 |
-| 40 PNC § 1104 | [s-1104.md](s-1104.md) | § 1104. Refunds; contributions to the nonprofit corporations. | 2 | 2021-05-14 |
+| 40 PNC § 1104 | [s-1104.md](s-1104.md) | § 1104. Refunds; contributions to nonprofit corporations. | 3 | 2023-04-25 |
 | 40 PNC § 1105 | [s-1105.md](s-1105.md) | § 1105. Retired traditional chiefs and state legislators. | 1 | 2021-05-14 |
-| 40 PNC § 1201 | [s-1201.md](s-1201.md) | § 1201. Imposition of tax on retail and wholesale businesses. | 2 | 2021-05-14 |
-| 40 PNC § 1202 | [s-1202.md](s-1202.md) | § 1202. Imposition of tax on professions. | 2 | 2021-05-14 |
-| 40 PNC § 1203 | [s-1203.md](s-1203.md) | § 1203. Imposition of tax on financial institutions. | 2 | 2021-05-14 |
-| 40 PNC § 1204 | [s-1204.md](s-1204.md) | § 1204. Imposition of tax on other businesses. | 2 | 2021-05-14 |
-| 40 PNC § 1205 | [s-1205.md](s-1205.md) | § 1205. Quarterly returns. | 2 | 2021-05-14 |
-| 40 PNC § 1206 | [s-1206.md](s-1206.md) | § 1206. Business tax refund. | 2 | 2021-05-14 |
-| 40 PNC § 1207 | [s-1207.md](s-1207.md) | § 1207. Skilled labor gross revenue tax relief. | 1 | 2021-05-14 |
-| 40 PNC § 1208 | [s-1208.md](s-1208.md) | § 1208. Non-citizen resident worker deduction. | 1 | 2021-05-14 |
-| 40 PNC § 1301 | [s-1301.md](s-1301.md) | § 1301. Imposition of import tax. | 2 | 2021-05-14 |
+| 40 PNC § 1106 | [s-1106.md](s-1106.md) | § 1106. Social assistance payment for citizens engaged in informal makit sector. | 1 | 2023-04-25 |
+| 40 PNC § 1107 | [s-1107.md](s-1107.md) | § 1107. Social assistance payment for citizens on fixed incomes. | 1 | 2023-04-25 |
+| 40 PNC § 1201 | [s-1201.md](s-1201.md) | § 1201. Short title. | 3 | 2023-04-25 |
+| 40 PNC § 1202 | [s-1202.md](s-1202.md) | § 1202. Definitions. | 3 | 2023-04-25 |
+| 40 PNC § 1203 | [s-1203.md](s-1203.md) | § 1203. Business. | 3 | 2023-04-25 |
+| 40 PNC § 1204 | [s-1204.md](s-1204.md) | § 1204. Price. | 3 | 2023-04-25 |
+| 40 PNC § 1205 | [s-1205.md](s-1205.md) | § 1205. Supply of imported services. | 3 | 2023-04-25 |
+| 40 PNC § 1211 | [s-1211.md](s-1211.md) | § 1211. Imposition of PGST on supplies made by or to registered persons. | 1 | 2023-04-25 |
+| 40 PNC § 1212 | [s-1212.md](s-1212.md) | § 1212. Zero-rated supplies. | 1 | 2023-04-25 |
+| 40 PNC § 1213 | [s-1213.md](s-1213.md) | § 1213. Exempt supplies. | 1 | 2023-04-25 |
+| 40 PNC § 1214 | [s-1214.md](s-1214.md) | § 1214. Imposition of PGST on taxable imports. | 1 | 2023-04-25 |
+| 40 PNC § 1215 | [s-1215.md](s-1215.md) | § 1215. Exempt imports. | 1 | 2023-04-25 |
+| 40 PNC § 1221 | [s-1221.md](s-1221.md) | § 1221. Compulsory application for PGST registration. | 1 | 2023-04-25 |
+| 40 PNC § 1222 | [s-1222.md](s-1222.md) | § 1222. Voluntary application for PGST registration. | 1 | 2023-04-25 |
+| 40 PNC § 1223 | [s-1223.md](s-1223.md) | § 1223. PGST registration. | 1 | 2023-04-25 |
+| 40 PNC § 1224 | [s-1224.md](s-1224.md) | § 1224. Obligations of a registered person. | 1 | 2023-04-25 |
+| 40 PNC § 1225 | [s-1225.md](s-1225.md) | § 1225. Cancellation of PGST registration. | 1 | 2023-04-25 |
+| 40 PNC § 1226 | [s-1226.md](s-1226.md) | § 1226. Deemed taxable supply on cancellation of PGST registration. | 1 | 2023-04-25 |
+| 40 PNC § 1231 | [s-1231.md](s-1231.md) | § 1231. Mixed supplies. | 1 | 2023-04-25 |
+| 40 PNC § 1232 | [s-1232.md](s-1232.md) | § 1232. Time of supply. | 1 | 2023-04-25 |
+| 40 PNC § 1233 | [s-1233.md](s-1233.md) | § 1233. Supply of goods in the Republic. | 1 | 2023-04-25 |
+| 40 PNC § 1234 | [s-1234.md](s-1234.md) | § 1234. Supply of services in the Republic. | 1 | 2023-04-25 |
+| 40 PNC § 1235 | [s-1235.md](s-1235.md) | § 1235. Value of a supply. | 1 | 2023-04-25 |
+| 40 PNC § 1236 | [s-1236.md](s-1236.md) | § 1236. Deemed taxable supply on application of goods to private or exempt use. | 1 | 2023-04-25 |
+| 40 PNC § 1237 | [s-1237.md](s-1237.md) | § 1237. Value of a supply of imported services. | 1 | 2023-04-25 |
+| 40 PNC § 1238 | [s-1238.md](s-1238.md) | § 1238. Time of import. | 1 | 2023-04-25 |
+| 40 PNC § 1239 | [s-1239.md](s-1239.md) | § 1239. Value of import. | 1 | 2023-04-25 |
+| 40 PNC § 1241 | [s-1241.md](s-1241.md) | § 1241. Allowance of an input tax credit. | 1 | 2023-04-25 |
+| 40 PNC § 1242 | [s-1242.md](s-1242.md) | § 1242. Denial of input tax credit. | 1 | 2023-04-25 |
+| 40 PNC § 1243 | [s-1243.md](s-1243.md) | § 1243. Input tax credit for newly registered person. | 1 | 2023-04-25 |
+| 40 PNC § 1251 | [s-1251.md](s-1251.md) | § 1251. Post-supply adjustments. | 1 | 2023-04-25 |
+| 40 PNC § 1261 | [s-1261.md](s-1261.md) | § 1261. Net PGST payable for a PGST period. | 1 | 2023-04-25 |
+| 40 PNC § 1262 | [s-1262.md](s-1262.md) | § 1262. Refunds. | 1 | 2023-04-25 |
+| 40 PNC § 1263 | [s-1263.md](s-1263.md) | § 1263. Diplomatic missions and international agreements. | 1 | 2023-04-25 |
+| 40 PNC § 1271 | [s-1271.md](s-1271.md) | § 1271. PGST invoices. | 1 | 2023-04-25 |
+| 40 PNC § 1272 | [s-1272.md](s-1272.md) | § 1272. Credit and debit notes. | 1 | 2023-04-25 |
+| 40 PNC § 1273 | [s-1273.md](s-1273.md) | § 1273. PGST documentation issued by or to agents. | 1 | 2023-04-25 |
+| 40 PNC § 1274 | [s-1274.md](s-1274.md) | § 1274. Requests for PGST documentation. | 1 | 2023-04-25 |
+| 40 PNC § 1275 | [s-1275.md](s-1275.md) | § 1275. Maintenance of PGST documentation. | 1 | 2023-04-25 |
+| 40 PNC § 1276 | [s-1276.md](s-1276.md) | § 1276. PGST-inclusive pricing of taxable supplies to non-registered persons. | 1 | 2023-04-25 |
+| 40 PNC § 1281 | [s-1281.md](s-1281.md) | § 1281. PGST returns. | 1 | 2023-04-25 |
+| 40 PNC § 1282 | [s-1282.md](s-1282.md) | § 1282. Due date for payment of PGST. | 1 | 2023-04-25 |
+| 40 PNC § 1283 | [s-1283.md](s-1283.md) | § 1283. Collection of PGST on imports. | 1 | 2023-04-25 |
+| 40 PNC § 1284 | [s-1284.md](s-1284.md) | § 1284. PGST representatives. | 1 | 2023-04-25 |
+| 40 PNC § 1285 | [s-1285.md](s-1285.md) | § 1285. Assessment of recipient of a supply. | 1 | 2023-04-25 |
+| 40 PNC § 1286 | [s-1286.md](s-1286.md) | § 1286. Penalty for failure to apply for registration or properly provide PGST invoice, credit note, or debit note. | 1 | 2023-04-25 |
+| 40 PNC § 1287 | [s-1287.md](s-1287.md) | § 1287. Offenses. | 1 | 2023-04-25 |
+| 40 PNC § 1291 | [s-1291.md](s-1291.md) | § 1291. Branches and divisions. | 1 | 2023-04-25 |
+| 40 PNC § 1292 | [s-1292.md](s-1292.md) | § 1292. Tax avoidance schemes. | 1 | 2023-04-25 |
+| 40 PNC § 1293 | [s-1293.md](s-1293.md) | § 1293. Currency translation. | 1 | 2023-04-25 |
+| 40 PNC § 1294 | [s-1294.md](s-1294.md) | § 1294. Prevention of price exploitation on introduction of PGST. | 1 | 2023-04-25 |
+| 40 PNC § 1295 | [s-1295.md](s-1295.md) | § 1295. Interim change in PGST rate. | 1 | 2023-04-25 |
+| 40 PNC § 1296 | [s-1296.md](s-1296.md) | § 1296. Regulations. | 1 | 2023-04-25 |
+| 40 PNC § 1297 | [s-1297.md](s-1297.md) | § 1297. Transitional input tax credit. | 1 | 2023-04-25 |
+| 40 PNC § 1298 | [s-1298.md](s-1298.md) | § 1298. Gross Revenue Tax on certain non-registered persons. | 1 | 2023-04-25 |
+| 40 PNC § 1299 | [s-1299.md](s-1299.md) | § 1299. Skilled labor gross revenue tax relief; Business tax refund. | 1 | 2023-04-25 |
+| 40 PNC § 1301 | [s-1301.md](s-1301.md) | § 1301. Imposition of import tax. | 3 | 2023-04-25 |
 | 40 PNC § 1302 | [s-1302.md](s-1302.md) | § 1302. Refund. | 1 | 1994-09-30 |
-| 40 PNC § 1303 | [s-1303.md](s-1303.md) | § 1303. Entry of imports. | 1 | 1994-09-30 |
-| 40 PNC § 1304 | [s-1304.md](s-1304.md) | § 1304. Entry documents. | 1 | 1994-09-30 |
+| 40 PNC § 1303 | [s-1303.md](s-1303.md) | § 1303. Entry of imports. | 2 | 2023-04-25 |
+| 40 PNC § 1304 | [s-1304.md](s-1304.md) | § 1304. Entry documents. | 2 | 2023-04-25 |
 | 40 PNC § 1305 | [s-1305.md](s-1305.md) | § 1305. Import tax; general application; interpretation. | 1 | 2021-05-14 |
-| 40 PNC § 1306 | [s-1306.md](s-1306.md) | § 1306. Exemptions. | 1 | 2021-05-14 |
-| 40 PNC § 1307 | [s-1307.md](s-1307.md) | § 1307. Allocation of alcoholic beverage tax revenues for healthcare-related costs. | 2 | 2021-05-26 |
-| 40 PNC § 1308 | [s-1308.md](s-1308.md) | § 1308. Non-Communicable Diseases Fund. | 2 | 2021-05-26 |
+| 40 PNC § 1306 | [s-1306.md](s-1306.md) | § 1306. Exemptions. | 2 | 2023-04-25 |
+| 40 PNC § 1307 | [s-1307.md](s-1307.md) | § 1307. Allocation of alcoholic beverage tax revenues for healthcare-related costs. | 3 | 2023-04-25 |
+| 40 PNC § 1308 | [s-1308.md](s-1308.md) | § 1308. Non-Communicable Diseases Fund. | 3 | 2023-04-25 |
 | 40 PNC § 1309 | [s-1309.md](s-1309.md) | § 1309. Restrictions on import of certain vehicles. | 1 | 2022-06-02 |
-| 40 PNC § 1401 | [s-1401.md](s-1401.md) | § 1401. Hotel room and vessel cabin occupancy tax. | 2 | 2021-05-14 |
+| 40 PNC § 1401 | [s-1401.md](s-1401.md) | § 1401. Hotel room and vessel cabin occupancy tax. | 3 | 2023-04-25 |
 | 40 PNC § 1402 | [s-1402.md](s-1402.md) | § 1402. Amusement device tax. | 2 | 2021-05-14 |
 | 40 PNC § 1403 | [s-1403.md](s-1403.md) | § 1403. Departure tax. | 2 | 2021-05-14 |
 | 40 PNC § 1404 | [s-1404.md](s-1404.md) | § 1404. Road use tax. | 2 | 2021-05-14 |
 | 40 PNC § 1405 | [s-1405.md](s-1405.md) | § 1405. Foreign water vessel tax. | 3 | 2022-06-02 |
-| 40 PNC § 1406 | [s-1406.md](s-1406.md) | § 1406. Fish export tax. | 3 | 2022-06-02 |
-| 40 PNC § 1407 | [s-1407.md](s-1407.md) | § 1407. Landing fee for transshipment at port of tuna or billfish. | 3 | 2022-06-02 |
+| 40 PNC § 1406 | [s-1406.md](s-1406.md) | § 1406. Fish export tax. | 4 | 2023-04-25 |
+| 40 PNC § 1407 | [s-1407.md](s-1407.md) | § 1407. Landing fee for transshipment at port of tuna or billfish. | 4 | 2023-04-25 |
 | 40 PNC § 1408 | [s-1408.md](s-1408.md) | § 1408. Remittance tax. | 1 | 2021-05-14 |
-| 40 PNC § 1501 | [s-1501.md](s-1501.md) | § 1501. Licenses required; fees; Foreign Investment Act compliance. | 2 | 2021-05-14 |
+| 40 PNC § 1409 | [s-1409.md](s-1409.md) | § 1409. Land transaction proceeds fee. | 1 | 2023-04-25 |
+| 40 PNC § 1411 | [s-1411.md](s-1411.md) | § 1411. Short title. | 1 | 2023-04-25 |
+| 40 PNC § 1412 | [s-1412.md](s-1412.md) | § 1412. Definitions. | 1 | 2023-04-25 |
+| 40 PNC § 1413 | [s-1413.md](s-1413.md) | § 1413. Permanent establishment. | 1 | 2023-04-25 |
+| 40 PNC § 1414 | [s-1414.md](s-1414.md) | § 1414. Sources in the Republic. | 1 | 2023-04-25 |
+| 40 PNC § 1421 | [s-1421.md](s-1421.md) | § 1421. Imposition of business profits tax on PGST-registered persons. | 1 | 2023-04-25 |
+| 40 PNC § 1422 | [s-1422.md](s-1422.md) | § 1422. Imposition of non-resident tax. | 1 | 2023-04-25 |
+| 40 PNC § 1423 | [s-1423.md](s-1423.md) | § 1423. Imposition of international transportation tax. | 1 | 2023-04-25 |
+| 40 PNC § 1431 | [s-1431.md](s-1431.md) | § 1431. Gross revenue and net income. | 1 | 2023-04-25 |
+| 40 PNC § 1432 | [s-1432.md](s-1432.md) | § 1432. Gross revenue. | 1 | 2023-04-25 |
+| 40 PNC § 1433 | [s-1433.md](s-1433.md) | § 1433. Exempt income. | 1 | 2023-04-25 |
+| 40 PNC § 1434 | [s-1434.md](s-1434.md) | § 1434. Deductions. | 1 | 2023-04-25 |
+| 40 PNC § 1435 | [s-1435.md](s-1435.md) | § 1435. Non-deductible expenditure. | 1 | 2023-04-25 |
+| 40 PNC § 1436 | [s-1436.md](s-1436.md) | § 1436. Bad debts. | 1 | 2023-04-25 |
+| 40 PNC § 1437 | [s-1437.md](s-1437.md) | § 1437. Net loss carry forward. | 1 | 2023-04-25 |
+| 40 PNC § 1438 | [s-1438.md](s-1438.md) | § 1438. Method of tax accounting. | 1 | 2023-04-25 |
+| 40 PNC § 1439 | [s-1439.md](s-1439.md) | § 1439. Skilled labor business profits tax relief. | 1 | 2023-04-25 |
+| 40 PNC § 1441 | [s-1441.md](s-1441.md) | § 1441. Cost. | 1 | 2023-04-25 |
+| 40 PNC § 1442 | [s-1442.md](s-1442.md) | § 1442. Net book value. | 1 | 2023-04-25 |
+| 40 PNC § 1443 | [s-1443.md](s-1443.md) | § 1443. Consideration. | 1 | 2023-04-25 |
+| 40 PNC § 1444 | [s-1444.md](s-1444.md) | § 1444. Disposal of an asset. | 1 | 2023-04-25 |
+| 40 PNC § 1445 | [s-1445.md](s-1445.md) | § 1445. Additional rules relating to assets. | 1 | 2023-04-25 |
+| 40 PNC § 1451 | [s-1451.md](s-1451.md) | § 1451. Tax avoidance schemes. | 1 | 2023-04-25 |
+| 40 PNC § 1452 | [s-1452.md](s-1452.md) | § 1452. International tax avoidance. | 1 | 2023-04-25 |
+| 40 PNC § 1461 | [s-1461.md](s-1461.md) | § 1461. Records. | 1 | 2023-04-25 |
+| 40 PNC § 1462 | [s-1462.md](s-1462.md) | § 1462. Filing of tax returns. | 1 | 2023-04-25 |
+| 40 PNC § 1463 | [s-1463.md](s-1463.md) | § 1463. Due date for payment of tax. | 1 | 2023-04-25 |
+| 40 PNC § 1464 | [s-1464.md](s-1464.md) | § 1464. Installments of business profits tax. | 1 | 2023-04-25 |
+| 40 PNC § 1465 | [s-1465.md](s-1465.md) | § 1465. Withholding tax. | 1 | 2023-04-25 |
+| 40 PNC § 1471 | [s-1471.md](s-1471.md) | § 1471. Currency translation. | 1 | 2023-04-25 |
+| 40 PNC § 1472 | [s-1472.md](s-1472.md) | § 1472. Regulations. | 1 | 2023-04-25 |
+| 40 PNC § 1501 | [s-1501.md](s-1501.md) | § 1501. Licenses required; fees; Foreign Investment Act compliance. | 3 | 2023-04-25 |
 | 40 PNC § 1502 | [s-1502.md](s-1502.md) | § 1502. Transfer; term. | 1 | 1994-09-30 |
 | 40 PNC § 1503 | [s-1503.md](s-1503.md) | § 1503. Multiple locations; display. | 1 | 1994-09-30 |
 | 40 PNC § 1504 | [s-1504.md](s-1504.md) | § 1504. Identification of business. | 1 | 1994-09-30 |
 | 40 PNC § 1505 | [s-1505.md](s-1505.md) | § 1505. Revocation or suspension. | 2 | 2021-05-14 |
+| 40 PNC § 1506 | [s-1506.md](s-1506.md) | § 1506. Imposition of additional business license fee on non-PGST-registered persons. | 1 | 2023-04-25 |
 | 40 PNC § 1601 | [s-1601.md](s-1601.md) | § 1601. Records of transactions. | 1 | 1994-09-30 |
-| 40 PNC § 1602 | [s-1602.md](s-1602.md) | § 1602. Assessment by director. | 2 | 2021-05-14 |
+| 40 PNC § 1602 | [s-1602.md](s-1602.md) | § 1602. Assessments. | 3 | 2023-04-25 |
 | 40 PNC § 1603 | [s-1603.md](s-1603.md) | § 1603. Informal hearing. | 2 | 2021-05-14 |
 | 40 PNC § 1604 | [s-1604.md](s-1604.md) | § 1604. Adjustment. | 1 | 1994-09-30 |
 | 40 PNC § 1605 | [s-1605.md](s-1605.md) | § 1605. Review. | 1 | 1994-09-30 |
 | 40 PNC § 1606 | [s-1606.md](s-1606.md) | § 1606. Collection; suit; injunction. | 2 | 2021-05-14 |
 | 40 PNC § 1607 | [s-1607.md](s-1607.md) | § 1607. Tax liens. | 1 | 1994-09-30 |
 | 40 PNC § 1608 | [s-1608.md](s-1608.md) | § 1608. Suit for refund. | 1 | 1994-09-30 |
-| 40 PNC § 1701 | [s-1701.md](s-1701.md) | § 1701. Penalties. | 2 | 2021-05-14 |
-| 40 PNC § 1702 | [s-1702.md](s-1702.md) | § 1702. Interest. | 2 | 2021-05-14 |
-| 40 PNC § 1703 | [s-1703.md](s-1703.md) | § 1703. Business license revocation. | 1 | 1994-09-30 |
-| 40 PNC § 1704 | [s-1704.md](s-1704.md) | § 1704. General penalty. | 2 | 2021-05-14 |
-| 40 PNC § 1801 | [s-1801.md](s-1801.md) | § 1801. Powers and duties of the Director. | 2 | 2021-05-14 |
+| 40 PNC § 1609 | [s-1609.md](s-1609.md) | § 1609. Liabilities and obligations of taxpayer's representative. | 1 | 2023-04-25 |
+| 40 PNC § 1610 | [s-1610.md](s-1610.md) | § 1610. Seizure of goods. | 1 | 2023-04-25 |
+| 40 PNC § 1611 | [s-1611.md](s-1611.md) | § 1611. Collection of unpaid tax from third party. | 1 | 2023-04-25 |
+| 40 PNC § 1612 | [s-1612.md](s-1612.md) | § 1612. Duties of appointed persons. | 1 | 2023-04-25 |
+| 40 PNC § 1613 | [s-1613.md](s-1613.md) | § 1613. Security. | 1 | 2023-04-25 |
+| 40 PNC § 1614 | [s-1614.md](s-1614.md) | § 1614. Taxpayer unable to meet its tax liability. | 1 | 2023-04-25 |
+| 40 PNC § 1615 | [s-1615.md](s-1615.md) | § 1615. Implementation of treaties providing for mutual administrative assistance. | 1 | 2023-04-25 |
+| 40 PNC § 1701 | [s-1701.md](s-1701.md) | § 1701. Penalties. | 3 | 2023-04-25 |
+| 40 PNC § 1702 | [s-1702.md](s-1702.md) | § 1702. Interest. | 3 | 2023-04-25 |
+| 40 PNC § 1703 | [s-1703.md](s-1703.md) | § 1703. Business license revocation. | 2 | 2023-04-25 |
+| 40 PNC § 1704 | [s-1704.md](s-1704.md) | § 1704. General penalty. | 3 | 2023-04-25 |
+| 40 PNC § 1705 | [s-1705.md](s-1705.md) | § 1705. Tax shortfall penalty. | 1 | 2023-04-25 |
+| 40 PNC § 1706 | [s-1706.md](s-1706.md) | § 1706. False or misleading statement penalty. | 1 | 2023-04-25 |
+| 40 PNC § 1707 | [s-1707.md](s-1707.md) | § 1707. Assessment of penalty. | 1 | 2023-04-25 |
+| 40 PNC § 1801 | [s-1801.md](s-1801.md) | § 1801. Powers and duties of the Director. | 3 | 2023-04-25 |
 | 40 PNC § 1802 | [s-1802.md](s-1802.md) | § 1802. Exchange of tax information. | 1 | 1994-09-30 |
-| 40 PNC § 1803 | [s-1803.md](s-1803.md) | § 1803. Inspection of returns. | 1 | 1994-09-30 |
+| 40 PNC § 1803 | [s-1803.md](s-1803.md) | § 1803. Confidentiality of tax information. | 2 | 2023-04-25 |
 | 40 PNC § 1804 | [s-1804.md](s-1804.md) | § 1804. Prohibited employment. | 2 | 2021-05-14 |
 | 40 PNC § 1805 | [s-1805.md](s-1805.md) | § 1805. Legislative appropriations allotment. | 1 | 2021-05-14 |
+| 40 PNC § 1806 | [s-1806.md](s-1806.md) | § 1806. Manner of lodging or serving documents. | 1 | 2023-04-25 |
+| 40 PNC § 1807 | [s-1807.md](s-1807.md) | § 1807. Electronic notices and payments. | 1 | 2023-04-25 |
+| 40 PNC § 1808 | [s-1808.md](s-1808.md) | § 1808. Rectification of mistakes. | 1 | 2023-04-25 |
 | 40 PNC § 1901 | [s-1901.md](s-1901.md) | § 1901. Transition. | 1 | 1994-09-30 |
 | 40 PNC § 2001 | [s-2001.md](s-2001.md) | § 2001. Exemption; accountability. | 1 | 1994-09-30 |
-| 40 PNC § 2002 | [s-2002.md](s-2002.md) | § 2002. Tax exemption for Virtual Pachinko Business and Internet Digits Lottery Game Business. | 1 | 2021-05-14 |
+| 40 PNC § 2002 | [s-2002.md](s-2002.md) | § 2002. Tax exemption for Virtual Pachinko Business and Internet Digits Lottery Game Business. | 2 | 2023-04-25 |
 | 40 PNC § 2101 | [s-2101.md](s-2101.md) | § 2101. Findings. | 1 | 1994-09-30 |
 | 40 PNC § 2102 | [s-2102.md](s-2102.md) | § 2102. Power to levy taxes. | 1 | 1994-09-30 |
 | 40 PNC § 2103 | [s-2103.md](s-2103.md) | § 2103. Submission to Minister of Justice. | 2 | 2021-05-14 |
@@ -301,8 +397,8 @@
 | 40 PNC § 2310 | [s-2310.md](s-2310.md) | § 2310. Same; limitation on number issued. | 1 | 2021-05-14 |
 | 40 PNC § 2311 | [s-2311.md](s-2311.md) | § 2311. Sunset provision. | 2 | 2022-06-02 |
 | 40 PNC § 2401 | [s-2401.md](s-2401.md) | § 2401. Short title. | 1 | 2021-05-14 |
-| 40 PNC § 2402 | [s-2402.md](s-2402.md) | § 2402. Definitions. | 1 | 2021-05-14 |
-| 40 PNC § 2403 | [s-2403.md](s-2403.md) | § 2403. Tax free zone created. | 1 | 2021-05-14 |
+| 40 PNC § 2402 | [s-2402.md](s-2402.md) | § 2402. Definitions. | 2 | 2023-04-25 |
+| 40 PNC § 2403 | [s-2403.md](s-2403.md) | § 2403. Tax free zone created. | 2 | 2023-04-25 |
 | 40 PNC § 2404 | [s-2404.md](s-2404.md) | § 2404. Incentives to persons owning existing business or establishing new businesses within the Capitol TFZ. | 1 | 2021-05-14 |
 | 40 PNC § 2405 | [s-2405.md](s-2405.md) | § 2405. Certificate of Qualification; application fee, criteria for issuance. | 1 | 2021-05-14 |
 | 40 PNC § 2406 | [s-2406.md](s-2406.md) | § 2406. Criteria for the issuance of a Certificate of Qualification. | 1 | 2021-05-14 |
@@ -311,12 +407,33 @@
 | 40 PNC § 2409 | [s-2409.md](s-2409.md) | § 2409. Business licenses; delegation of authority to state of Melekeok. | 1 | 2021-05-14 |
 | 40 PNC § 2410 | [s-2410.md](s-2410.md) | § 2410. Regulations. | 1 | 2021-05-14 |
 | 40 PNC § 2411 | [s-2411.md](s-2411.md) | § 2411. Termination of Certificate of Qualification; recapture of taxes. | 1 | 2021-05-14 |
-| 40 PNC § 2601 | [s-2601.md](s-2601.md) | § 2601. Tobacco excise tax. | 1 | 2021-05-14 |
-| 40 PNC § 2603 | [s-2603.md](s-2603.md) | § 2603. Penalties. | 1 | 2021-05-14 |
-| 40 PNC § 2604 | [s-2604.md](s-2604.md) | § 2604. Excise tax refund for exported products. | 1 | 2021-05-14 |
-| 40 PNC § 2605 | [s-2605.md](s-2605.md) | § 2605. Restriction on duty-free tobacco. | 1 | 2021-05-14 |
-| 40 PNC § 2606 | [s-2606.md](s-2606.md) | § 2606. Regulations. | 1 | 2021-05-14 |
-| 40 PNC § 2607 | [s-2607.md](s-2607.md) | § 2607. Allocation of tax revenues. | 3 | 2022-06-02 |
+| 40 PNC § 2601 | [s-2601.md](s-2601.md) | § 2601. Short title. | 2 | 2023-04-25 |
+| 40 PNC § 2602 | [s-2602.md](s-2602.md) | § 2602. Definitions. | 1 | 2023-04-25 |
+| 40 PNC § 2611 | [s-2611.md](s-2611.md) | § 2611. Imposition of excise tax on the removal of goods by registered manufacturer. | 1 | 2023-04-25 |
+| 40 PNC § 2612 | [s-2612.md](s-2612.md) | § 2612. Imposition of excise tax on imports of excisable goods. | 1 | 2023-04-25 |
+| 40 PNC § 2613 | [s-2613.md](s-2613.md) | § 2613. Exempt goods. | 1 | 2023-04-25 |
+| 40 PNC § 2614 | [s-2614.md](s-2614.md) | § 2614. Excisable goods and rates. | 1 | 2023-04-25 |
+| 40 PNC § 2615 | [s-2615.md](s-2615.md) | § 2615. Excisable value. | 1 | 2023-04-25 |
+| 40 PNC § 2616 | [s-2616.md](s-2616.md) | § 2616. Quantity of excisable goods. | 1 | 2023-04-25 |
+| 40 PNC § 2617 | [s-2617.md](s-2617.md) | § 2617. Deemed removal of excisable goods. | 1 | 2023-04-25 |
+| 40 PNC § 2618 | [s-2618.md](s-2618.md) | § 2618. Relief for raw materials. | 1 | 2023-04-25 |
+| 40 PNC § 2619 | [s-2619.md](s-2619.md) | § 2619. Relief for damaged or destroyed excisable goods. | 1 | 2023-04-25 |
+| 40 PNC § 2621 | [s-2621.md](s-2621.md) | § 2621. Prohibition on manufacture of excisable goods. | 1 | 2023-04-25 |
+| 40 PNC § 2622 | [s-2622.md](s-2622.md) | § 2622. Registration. | 1 | 2023-04-25 |
+| 40 PNC § 2623 | [s-2623.md](s-2623.md) | § 2623. Cancellation of registration. | 1 | 2023-04-25 |
+| 40 PNC § 2624 | [s-2624.md](s-2624.md) | § 2624. Approval of licensed premises. | 1 | 2023-04-25 |
+| 40 PNC § 2631 | [s-2631.md](s-2631.md) | § 2631. Use of excise stamps. | 1 | 2023-04-25 |
+| 40 PNC § 2641 | [s-2641.md](s-2641.md) | § 2641. Records. | 1 | 2023-04-25 |
+| 40 PNC § 2642 | [s-2642.md](s-2642.md) | § 2642. Excise tax returns. | 1 | 2023-04-25 |
+| 40 PNC § 2643 | [s-2643.md](s-2643.md) | § 2643. Due date for payment of excise tax. | 1 | 2023-04-25 |
+| 40 PNC § 2644 | [s-2644.md](s-2644.md) | § 2644. Offenses. | 1 | 2023-04-25 |
+| 40 PNC § 2651 | [s-2651.md](s-2651.md) | § 2651. Tax avoidance schemes. | 1 | 2023-04-25 |
+| 40 PNC § 2652 | [s-2652.md](s-2652.md) | § 2652. Currency translation. | 1 | 2023-04-25 |
+| 40 PNC § 2653 | [s-2653.md](s-2653.md) | § 2653. Interim change in excise tax rate. | 1 | 2023-04-25 |
+| 40 PNC § 2654 | [s-2654.md](s-2654.md) | § 2654. Regulations. | 1 | 2023-04-25 |
+| 40 PNC § 2655 | [s-2655.md](s-2655.md) | § 2655. Allocation of tax revenues for healthcare-related and other costs. | 1 | 2023-04-25 |
+| 40 PNC § 2661 | [s-2661.md](s-2661.md) | § 2661. Imposition of carbon tax. | 1 | 2023-04-25 |
+| 40 PNC § 2662 | [s-2662.md](s-2662.md) | § 2662. Interim change in carbon tax rate. | 1 | 2023-04-25 |
 | 40 PNC § 2701 | [s-2701.md](s-2701.md) | § 2701. Purpose. | 1 | 2021-05-14 |
 | 40 PNC § 2702 | [s-2702.md](s-2702.md) | § 2702. Definitions. | 1 | 2021-05-14 |
 | 40 PNC § 2703 | [s-2703.md](s-2703.md) | § 2703. Imposition of Pristine Paradise Environmental Fee. | 1 | 2021-05-14 |
@@ -324,4 +441,4 @@
 | 40 PNC § 2705 | [s-2705.md](s-2705.md) | § 2705. Regulations. | 1 | 2021-05-14 |
 | 40 PNC § 2706 | [s-2706.md](s-2706.md) | § 2706. Allocation of Pristine Paradise Environmental Fee. | 1 | 2021-05-14 |
 | 40 PNC § 2707 | [s-2707.md](s-2707.md) | § 2707. Implementation. | 1 | 2021-05-14 |
-| 40 PNC § 2708 | [s-2708.md](s-2708.md) | § 2708. Transition. | 2 | 2022-06-02 |
+| 40 PNC § 2708 | [s-2708.md](s-2708.md) | § 2708. Transition. | 3 | 2023-04-25 |
