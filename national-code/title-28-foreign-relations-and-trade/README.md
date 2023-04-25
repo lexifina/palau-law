@@ -9,7 +9,7 @@
 | 28 PNC § 103 | [s-0103.md](s-0103.md) | § 103. Requirement of foreign investment approval certificate. | 3 | 2022-06-02 |
 | 28 PNC § 104 | [s-0104.md](s-0104.md) | § 104. Foreign Investment Board. | 2 | 2021-05-14 |
 | 28 PNC § 105 | [s-0105.md](s-0105.md) | § 105. Local ownership requirement. | 2 | 2021-05-14 |
-| 28 PNC § 106 | [s-0106.md](s-0106.md) | § 106. Requirements for grantee. | 2 | 2021-05-14 |
+| 28 PNC § 106 | [s-0106.md](s-0106.md) | § 106. Requirements for grantee. | 3 | 2023-04-25 |
 | 28 PNC § 107 | [s-0107.md](s-0107.md) | § 107. Criteria for evaluation of applications; special considerations for new hotels or other short-term lodging facilities. | 2 | 2021-05-14 |
 | 28 PNC § 108 | [s-0108.md](s-0108.md) | § 108. Application and procedures. | 2 | 2021-05-14 |
 | 28 PNC § 109 | [s-0109.md](s-0109.md) | § 109. Request for review. | 1 | 1994-09-30 |
