@@ -14,9 +14,9 @@
 | 4 PNC § 108 | [s-0108.md](s-0108.md) | § 108. Disposition of fines and fees. | 1 | 1994-09-30 |
 | 4 PNC § 109 | [s-0109.md](s-0109.md) | § 109. Authority to administer oaths and take acknowledgments. | 1 | 1994-09-30 |
 | 4 PNC § 201 | [s-0201.md](s-0201.md) | § 201. Supreme Court; composition. | 2 | 2021-05-26 |
-| 4 PNC § 202 | [s-0202.md](s-0202.md) | § 202. National Court; composition. | 1 | 1994-09-30 |
+| 4 PNC § 202 | [s-0202.md](s-0202.md) | § 202. National Court; composition. | 2 | 2023-04-25 |
 | 4 PNC § 203 | [s-0203.md](s-0203.md) | § 203. Court of Common Pleas and Land Court; composition. | 2 | 2021-05-14 |
-| 4 PNC § 204 | [s-0204.md](s-0204.md) | § 204. Same; judges' qualifications; appointment of Land Court Judges. | 2 | 2021-05-14 |
+| 4 PNC § 204 | [s-0204.md](s-0204.md) | § 204. Court of Common Pleas Judges' qualifications; Land Court Judges' qualifications. | 3 | 2023-04-25 |
 | 4 PNC § 205 | [s-0205.md](s-0205.md) | § 205. Same; tenure of judges and hearing officers. | 3 | 2021-05-26 |
 | 4 PNC § 206 | [s-0206.md](s-0206.md) | § 206. Same; civil jurisdiction. | 3 | 2021-05-26 |
 | 4 PNC § 207 | [s-0207.md](s-0207.md) | § 207. Court of Common Pleas; criminal jurisdiction. | 3 | 2021-05-26 |
@@ -30,7 +30,7 @@
 | 4 PNC § 306 | [s-0306.md](s-0306.md) | § 306. Practice of law prohibited; exception. | 2 | 2021-05-14 |
 | 4 PNC § 307 | [s-0307.md](s-0307.md) | § 307. Compensation. | 1 | 1994-09-30 |
 | 4 PNC § 308 | [s-0308.md](s-0308.md) | § 308. Assessors. | 1 | 1994-09-30 |
-| 4 PNC § 309 | [s-0309.md](s-0309.md) | § 309. Special judges for murder cases. | 1 | 1994-09-30 |
+| 4 PNC § 309 | [s-0309.md](s-0309.md) | § 309. Special judges for murder cases. [Repealed] | 2 | 2023-04-25 |
 | 4 PNC § 401 | [s-0401.md](s-0401.md) | § 401. Short title. | 1 | 1994-09-30 |
 | 4 PNC § 402 | [s-0402.md](s-0402.md) | § 402. Legislative findings and purposes. | 1 | 1994-09-30 |
 | 4 PNC § 403 | [s-0403.md](s-0403.md) | § 403. Salary of Chief Justice. [Repealed] | 2 | 2021-05-14 |
