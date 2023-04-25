@@ -8,10 +8,10 @@
 | 20 PNC § 102 | [s-0102.md](s-0102.md) | § 102. Definitions. | 2 | 2021-05-26 |
 | 20 PNC § 106 | [s-0106.md](s-0106.md) | § 106. Biosecurity points of entry and departure. | 1 | 2021-05-14 |
 | 20 PNC § 107 | [s-0107.md](s-0107.md) | § 107. Designation of biosecurity holding areas. | 1 | 2021-05-14 |
-| 20 PNC § 108 | [s-0108.md](s-0108.md) | § 108. Management of biosecurity holding areas. | 2 | 2021-05-26 |
+| 20 PNC § 108 | [s-0108.md](s-0108.md) | § 108. Management of biosecurity holding areas. | 3 | 2023-04-25 |
 | 20 PNC § 109 | [s-0109.md](s-0109.md) | § 109. Biosecurity clearance agents. | 1 | 2021-05-14 |
 | 20 PNC § 111 | [s-0111.md](s-0111.md) | § 111. Biosecurity arrival declaration. | 1 | 2021-05-14 |
-| 20 PNC § 112 | [s-0112.md](s-0112.md) | § 112. Biosecurity landing clearance. | 1 | 2021-05-14 |
+| 20 PNC § 112 | [s-0112.md](s-0112.md) | § 112. Biosecurity landing clearance. | 2 | 2023-04-25 |
 | 20 PNC § 113 | [s-0113.md](s-0113.md) | § 113. Biosecurity port quarantine of vessels and aircraft. | 1 | 2021-05-14 |
 | 20 PNC § 114 | [s-0114.md](s-0114.md) | § 114. Management of biosecurity port quarantine areas. | 1 | 2021-05-14 |
 | 20 PNC § 115 | [s-0115.md](s-0115.md) | § 115. Conduct of vessels and aircraft in biosecurity port quarantine. | 1 | 2021-05-14 |
