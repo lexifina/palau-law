@@ -6,8 +6,8 @@
 | --- | --- | --- | ---: | --- |
 | 2 PNC § 101 | [s-0101.md](s-0101.md) | § 101. Short title. | 1 | 1994-09-30 |
 | 2 PNC § 102 | [s-0102.md](s-0102.md) | § 102. Ministries. | 3 | 2021-05-26 |
-| 2 PNC § 103 | [s-0103.md](s-0103.md) | § 103. Appointment of ministers. | 2 | 2021-05-14 |
-| 2 PNC § 104 | [s-0104.md](s-0104.md) | § 104. Functions of Ministry of State. | 2 | 2021-05-14 |
+| 2 PNC § 103 | [s-0103.md](s-0103.md) | § 103. Appointment of ministers; reappointment and reconfirmation of ministers for new Olbiil Era Kelulau. | 3 | 2023-04-25 |
+| 2 PNC § 104 | [s-0104.md](s-0104.md) | § 104. Functions of Ministry of State. | 3 | 2023-04-25 |
 | 2 PNC § 105 | [s-0105.md](s-0105.md) | § 105. Functions of Ministry of Justice. | 3 | 2021-05-26 |
 | 2 PNC § 106 | [s-0106.md](s-0106.md) | § 106. Functions of Ministry of Public Infrastructure and Industries. | 2 | 2021-05-14 |
 | 2 PNC § 107 | [s-0107.md](s-0107.md) | § 107. Functions of Ministry of Health and Human Services. | 2 | 2021-05-14 |
