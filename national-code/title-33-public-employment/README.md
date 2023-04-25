@@ -60,7 +60,7 @@
 | 33 PNC § 613 | [s-0613.md](s-0613.md) | § 613. Public records. | 1 | 2021-05-14 |
 | 33 PNC § 614 | [s-0614.md](s-0614.md) | § 614. Transition. | 1 | 2021-05-14 |
 | 33 PNC § 701 | [s-0701.md](s-0701.md) | § 701. Purpose. | 1 | 1994-09-30 |
-| 33 PNC § 702 | [s-0702.md](s-0702.md) | § 702. Base salary schedule. | 3 | 2021-05-26 |
+| 33 PNC § 702 | [s-0702.md](s-0702.md) | § 702. Base salary schedule. | 4 | 2023-04-25 |
 | 33 PNC § 703 | [s-0703.md](s-0703.md) | § 703. Reclassification; existing net salaries protected. | 3 | 2021-05-26 |
 | 33 PNC § 704 | [s-0704.md](s-0704.md) | § 704. Further review and action regarding government wages and salaries. | 2 | 2021-05-14 |
 | 33 PNC § 1001 | [s-1001.md](s-1001.md) | § 1001. Basic workweek. | 1 | 1994-09-30 |
