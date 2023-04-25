@@ -30,7 +30,7 @@
 | 13 PNC § 203 | [s-0203.md](s-0203.md) | § 203. Same; cancellation. | 2 | 2021-05-14 |
 | 13 PNC § 204 | [s-0204.md](s-0204.md) | § 204. Emigration. | 1 | 1994-09-30 |
 | 13 PNC § 1001 | [s-1001.md](s-1001.md) | § 1001. Administration of Immigration. | 3 | 2021-05-26 |
-| 13 PNC § 1002 | [s-1002.md](s-1002.md) | § 1002. Entry permits; required; issuance. | 2 | 2021-05-14 |
+| 13 PNC § 1002 | [s-1002.md](s-1002.md) | § 1002. Entry permits; required; issuance; exemption. | 3 | 2023-04-25 |
 | 13 PNC § 1003 | [s-1003.md](s-1003.md) | § 1003. Same; authority of Ministry of Finance to issue. | 3 | 2021-05-26 |
 | 13 PNC § 1004 | [s-1004.md](s-1004.md) | § 1004. Same; applications. | 1 | 1994-09-30 |
 | 13 PNC § 1005 | [s-1005.md](s-1005.md) | § 1005. Same; standards for exclusion. | 3 | 2021-05-26 |
@@ -101,7 +101,7 @@
 | 13 PNC § 1323 | [s-1323.md](s-1323.md) | § 1323. Director of the Bureau of Labor; functions and duties. | 1 | 2021-05-26 |
 | 13 PNC § 1324 | [s-1324.md](s-1324.md) | § 1324. Director to promulgate rules and regulations. | 1 | 2021-05-26 |
 | 13 PNC § 1325 | [s-1325.md](s-1325.md) | § 1325. Employer's records. | 1 | 2021-05-26 |
-| 13 PNC § 1326 | [s-1326.md](s-1326.md) | § 1326. Fees for Ministry of Human Resources, Culture, Tourism, and Development. | 1 | 2021-05-26 |
+| 13 PNC § 1326 | [s-1326.md](s-1326.md) | § 1326. Fees for the Ministry of Human Resources, Culture, Tourism, and Development. | 2 | 2023-04-25 |
 | 13 PNC § 1331 | [s-1331.md](s-1331.md) | § 1331. Application required. | 1 | 2021-05-26 |
 | 13 PNC § 1332 | [s-1332.md](s-1332.md) | § 1332. Referral of resident workers. | 1 | 2021-05-26 |
 | 13 PNC § 1333 | [s-1333.md](s-1333.md) | § 1333. Publication of vacancy; notification of Director. | 1 | 2021-05-26 |
@@ -113,9 +113,11 @@
 | 13 PNC § 1339 | [s-1339.md](s-1339.md) | § 1339. Outside employment by nonresident worker prohibited; deportation. | 1 | 2021-05-26 |
 | 13 PNC § 1340 | [s-1340.md](s-1340.md) | § 1340. [Repealed] | 1 | 2021-05-26 |
 | 13 PNC § 1341 | [s-1341.md](s-1341.md) | § 1341. Mandatory deportation upon conviction of felony. | 1 | 2021-05-26 |
-| 13 PNC § 1342 | [s-1342.md](s-1342.md) | § 1342. Fees for employment of nonresident workers. | 1 | 2021-05-26 |
+| 13 PNC § 1342 | [s-1342.md](s-1342.md) | § 1342. Fees for employment of nonresident workers. | 2 | 2023-04-25 |
 | 13 PNC § 1343 | [s-1343.md](s-1343.md) | § 1343. Dependents of nonresident workers. | 1 | 2021-05-26 |
 | 13 PNC § 1344 | [s-1344.md](s-1344.md) | § 1344. Recovery of costs from nonresident workers. | 1 | 2021-05-26 |
+| 13 PNC § 1345 | [s-1345.md](s-1345.md) | § 1345. Exemption. | 1 | 2023-04-25 |
+| 13 PNC § 1346 | [s-1346.md](s-1346.md) | § 1346. Victims of human trafficking. | 1 | 2023-04-25 |
 | 13 PNC § 1351 | [s-1351.md](s-1351.md) | § 1351. Authorization to conduct hearings and investigations. | 1 | 2021-05-26 |
 | 13 PNC § 1352 | [s-1352.md](s-1352.md) | § 1352. Procedure for hearings and investigations. | 1 | 2021-05-26 |
 | 13 PNC § 1353 | [s-1353.md](s-1353.md) | § 1353. Petition to court for enforcement of Director's order. | 1 | 2021-05-26 |
