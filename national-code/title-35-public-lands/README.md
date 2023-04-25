@@ -118,11 +118,11 @@
 | 35 PNC § 1202 | [s-1202.md](s-1202.md) | § 1202. Grant of authority. | 1 | 1994-09-30 |
 | 35 PNC § 1301 | [s-1301.md](s-1301.md) | § 1301. Title. | 1 | 2021-05-14 |
 | 35 PNC § 1302 | [s-1302.md](s-1302.md) | § 1302. Purpose. | 1 | 2021-05-14 |
-| 35 PNC § 1303 | [s-1303.md](s-1303.md) | § 1303. Definitions. | 2 | 2022-06-02 |
-| 35 PNC § 1304 | [s-1304.md](s-1304.md) | § 1304. Land Court responsibilities; Supreme Court. | 1 | 2021-05-14 |
-| 35 PNC § 1305 | [s-1305.md](s-1305.md) | § 1305. Bureau of Lands and Surveys responsibilities; land registration employees. | 2 | 2022-06-02 |
+| 35 PNC § 1303 | [s-1303.md](s-1303.md) | § 1303. Definitions. | 3 | 2023-04-25 |
+| 35 PNC § 1304 | [s-1304.md](s-1304.md) | § 1304. Land Court responsibilities; Supreme Court. | 2 | 2023-04-25 |
+| 35 PNC § 1305 | [s-1305.md](s-1305.md) | § 1305. Bureau of Lands and Surveys responsibilities; land registration employees. | 3 | 2023-04-25 |
 | 35 PNC § 1306 | [s-1306.md](s-1306.md) | § 1306. Survey and establishment of boundaries in designated registration areas. | 1 | 2021-05-14 |
-| 35 PNC § 1307 | [s-1307.md](s-1307.md) | § 1307. Mandatory monumentation. | 1 | 2021-05-14 |
+| 35 PNC § 1307 | [s-1307.md](s-1307.md) | § 1307. Mandatory monumentation. | 2 | 2023-04-25 |
 | 35 PNC § 1308 | [s-1308.md](s-1308.md) | § 1308. Mandatory mediation sessions. | 1 | 2021-05-14 |
 | 35 PNC § 1309 | [s-1309.md](s-1309.md) | § 1309. Notice of hearing and mandatory monumentation and mediation sessions; filing of claims. | 1 | 2021-05-14 |
 | 35 PNC § 1310 | [s-1310.md](s-1310.md) | § 1310. Conduct of Land Court hearings. | 1 | 2021-05-14 |
