@@ -222,7 +222,7 @@
 | 11 PNC § 1618 | [s-1618.md](s-1618.md) | § 1618. Civil penalty. | 1 | 2021-05-14 |
 | 11 PNC § 1619 | [s-1619.md](s-1619.md) | § 1619. Criminal penalty. | 2 | 2022-06-02 |
 | 11 PNC § 1701 | [s-1701.md](s-1701.md) | § 1701. Short title. | 1 | 2021-05-14 |
-| 11 PNC § 1702 | [s-1702.md](s-1702.md) | § 1702. Definitions. | 2 | 2022-06-02 |
+| 11 PNC § 1702 | [s-1702.md](s-1702.md) | § 1702. Definitions. | 3 | 2023-04-25 |
 | 11 PNC § 1703 | [s-1703.md](s-1703.md) | § 1703. License required; period of effectiveness. | 1 | 2021-05-14 |
 | 11 PNC § 1704 | [s-1704.md](s-1704.md) | § 1704. Classes of tobacco licenses. | 1 | 2021-05-14 |
 | 11 PNC § 1705 | [s-1705.md](s-1705.md) | § 1705. License fees. | 2 | 2022-06-02 |
@@ -231,7 +231,7 @@
 | 11 PNC § 1708 | [s-1708.md](s-1708.md) | § 1708. License application, review, denial and appeal. | 1 | 2021-05-14 |
 | 11 PNC § 1709 | [s-1709.md](s-1709.md) | § 1709. Regulations. | 2 | 2022-06-02 |
 | 11 PNC § 1710 | [s-1710.md](s-1710.md) | § 1710. Posting licenses and signs. | 2 | 2022-06-02 |
-| 11 PNC § 1711 | [s-1711.md](s-1711.md) | § 1711. Tobacco advertising, promotion and sponsorship prohibited. | 1 | 2021-05-14 |
+| 11 PNC § 1711 | [s-1711.md](s-1711.md) | § 1711. Tobacco or e-cigarette advertising, promotion and sponsorship prohibited. | 2 | 2023-04-25 |
 | 11 PNC § 1712 | [s-1712.md](s-1712.md) | § 1712. Prohibition on vending machine sales. | 1 | 2021-05-14 |
 | 11 PNC § 1713 | [s-1713.md](s-1713.md) | § 1713. Restrictions on smoking tobacco in public places. | 2 | 2022-06-02 |
 | 11 PNC § 1714 | [s-1714.md](s-1714.md) | § 1714. Prohibition of smoking on airline flights between points in Palau. | 1 | 2021-05-14 |
@@ -242,6 +242,8 @@
 | 11 PNC § 1719 | [s-1719.md](s-1719.md) | § 1719. License revocation. | 1 | 2021-05-14 |
 | 11 PNC § 1720 | [s-1720.md](s-1720.md) | § 1720. Disposition of collected fines and fees. | 1 | 2021-05-14 |
 | 11 PNC § 1721 | [s-1721.md](s-1721.md) | § 1721. Prohibitions on distribution, purchasing, importing, exporting, and manufacturing: | 2 | 2022-06-02 |
+| 11 PNC § 1722 | [s-1722.md](s-1722.md) | § 1722. Prohibition on sale, distribution, importing, and manufacturing of e-cigarettes for commercial purposes. | 1 | 2023-04-25 |
+| 11 PNC § 1723 | [s-1723.md](s-1723.md) | § 1723. Purchase, possession or consumption of electronic cigarettes. | 1 | 2023-04-25 |
 | 11 PNC § 1801 | [s-1801.md](s-1801.md) | § 1801. Short title. | 1 | 2021-05-14 |
 | 11 PNC § 1802 | [s-1802.md](s-1802.md) | § 1802. Application. | 1 | 2021-05-14 |
 | 11 PNC § 1803 | [s-1803.md](s-1803.md) | § 1803. Interpretation. | 1 | 2021-05-14 |
