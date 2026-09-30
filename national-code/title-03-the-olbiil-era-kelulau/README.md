@@ -22,13 +22,13 @@
 | 3 PNC § 116 | [s-0116.md](s-0116.md) | § 116. Holding of multiple public offices. | 1 | 1994-09-30 |
 | 3 PNC § 117 | [s-0117.md](s-0117.md) | § 117. Staff offices of the Olbiil Era Kelulau. | 2 | 2021-05-14 |
 | 3 PNC § 118 | [s-0118.md](s-0118.md) | § 118. English translation of "Olbiil Era Kelulau". | 1 | 1994-09-30 |
-| 3 PNC § 119 | [s-0119.md](s-0119.md) | § 119. Restrictions on use of "Olbiil Era Kelulau." | 1 | 1994-09-30 |
+| 3 PNC § 119 | [s-0119.md](s-0119.md) | § 119. Restrictions on use of "Olbiil Era Kelulau". | 2 | 2026-09-30 |
 | 3 PNC § 120 | [s-0120.md](s-0120.md) | § 120. Designation of Olbiil Era Kelulau Building. | 1 | 1994-09-30 |
 | 3 PNC § 121 | [s-0121.md](s-0121.md) | § 121. Regulation. | 2 | 2021-05-14 |
-| 3 PNC § 201 | [s-0201.md](s-0201.md) | § 201. Annual salary established. | 2 | 2021-05-14 |
+| 3 PNC § 201 | [s-0201.md](s-0201.md) | § 201. Annual salary established. | 3 | 2026-09-30 |
 | 3 PNC § 202 | [s-0202.md](s-0202.md) | § 202. Official expenses. | 2 | 2021-05-14 |
 | 3 PNC § 301 | [s-0301.md](s-0301.md) | § 301. Purpose. | 1 | 1994-09-30 |
-| 3 PNC § 302 | [s-0302.md](s-0302.md) | § 302. Definitions. | 1 | 1994-09-30 |
+| 3 PNC § 302 | [s-0302.md](s-0302.md) | § 302. Definitions. | 2 | 2026-09-30 |
 | 3 PNC § 303 | [s-0303.md](s-0303.md) | § 303. Establishment of investigating committees. | 1 | 1994-09-30 |
 | 3 PNC § 304 | [s-0304.md](s-0304.md) | § 304. Adoption of rules. | 1 | 1994-09-30 |
 | 3 PNC § 305 | [s-0305.md](s-0305.md) | § 305. Finances and staff. | 1 | 1994-09-30 |
@@ -46,11 +46,11 @@
 | 3 PNC § 335 | [s-0335.md](s-0335.md) | § 335. Record of testimony. | 1 | 1994-09-30 |
 | 3 PNC § 336 | [s-0336.md](s-0336.md) | § 336. Testimony. | 1 | 1994-09-30 |
 | 3 PNC § 337 | [s-0337.md](s-0337.md) | § 337. Interested persons. | 1 | 1994-09-30 |
-| 3 PNC § 341 | [s-0341.md](s-0341.md) | § 341. Contempt. | 1 | 1994-09-30 |
+| 3 PNC § 341 | [s-0341.md](s-0341.md) | § 341. Contempt. | 2 | 2026-09-30 |
 | 3 PNC § 342 | [s-0342.md](s-0342.md) | § 342. Report and prosecution of contempt. | 1 | 1994-09-30 |
 | 3 PNC § 343 | [s-0343.md](s-0343.md) | § 343. Defense against contempt. | 1 | 1994-09-30 |
 | 3 PNC § 351 | [s-0351.md](s-0351.md) | § 351. Penalties. | 2 | 2021-05-14 |
-| 3 PNC § 352 | [s-0352.md](s-0352.md) | § 352. Witness privileges; penalties. | 2 | 2022-06-02 |
+| 3 PNC § 352 | [s-0352.md](s-0352.md) | § 352. Witness privileges; penalties. | 3 | 2026-09-30 |
 | 3 PNC § 401 | [s-0401.md](s-0401.md) | § 401. Short title. | 1 | 1994-09-30 |
 | 3 PNC § 402 | [s-0402.md](s-0402.md) | § 402. Purpose. | 1 | 1994-09-30 |
 | 3 PNC § 403 | [s-0403.md](s-0403.md) | § 403. Approval of bills after adjournment. | 1 | 1994-09-30 |
