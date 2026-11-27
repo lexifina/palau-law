@@ -9,9 +9,9 @@ The law of Palau as a git history: one file per section or article, one commit p
 
 Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is Palau's national law, which global-law reads at `palau/national/acts/`.
 
-**What is in it now:** the Constitution of the Republic of Palau with its 28 amendments, in 5 versions from 1981 to 2020; and two titles of the Palau National Code, Title 1 (General Provisions, 64 sections) and Title 17 (the Penal Code, 627 sections), each in 6 editions from 1994 to 2026. Their changes are credited to the amendments and to 19 Republic of Palau Public Laws (RPPL). [`REPRODUCE.md`](REPRODUCE.md) lists each act with its versions; [`data/laws.csv`](data/laws.csv) lists every law the record names.
+**What is in it now:** the Constitution of the Republic of Palau with its 28 amendments, in 5 versions from 1981 to 2020; and 38 titles of the Palau National Code (every title that is not reserved, about 5,417 sections now), each in up to 6 editions from 1994 to 2026, their changes credited to the Republic of Palau Public Laws (RPPL) the Code Commission's notes name. [`STRUCTURE.md`](STRUCTURE.md) gives the layout.
 
-Each act has its own folder, one file per section, and a `README.md` listing its provisions and their changes (`title-17-penal-code/s-0107.md` is 17 PNC § 107, time limitations). The Code Commission prints the Constitution as adopted, with its amendments after it, and so does this record: each amendment is a file of its own in `constitution/` (`amend-01.md` to `amend-28.md`), and the Article files keep their 1981 wording.
+Each Code title has its own folder in `national-code/`, one file per section, and a `README.md` listing its provisions and their changes (`national-code/title-17-penal-code/s-0107.md` is 17 PNC § 107, time limitations). The Code Commission prints the Constitution as adopted, with its amendments after it, and so does this record: each amendment is a file of its own in `constitution/` (`amend-01.md` to `amend-28.md`), and the Article files keep their 1981 wording.
 
 The text is in English, as the Code Commission prints it in its PDFs. The Constitution's Palauan text is not part of this record.
 
@@ -19,10 +19,10 @@ The text is in English, as the Code Commission prints it in its PDFs. The Consti
 
 | Question | Command |
 | --- | --- |
-| Every change to section 107 of the Penal Code | `git log -p --word-diff -- title-17-penal-code/s-0107.md` |
-| Which law wrote each line of section 107? | `git blame title-17-penal-code/s-0107.md` |
-| Every version of section 107, with its day and the law credited | `git log --format="%h %(trailers:key=In-force,valueonly,separator=) %an" -- title-17-penal-code/s-0107.md` |
-| Section 107 as it stood on 1 January 2022 | `python tools/on.py 2022-01-01 title-17-penal-code s-0107` |
+| Every change to section 107 of the Penal Code | `git log -p --word-diff -- national-code/title-17-penal-code/s-0107.md` |
+| Which law wrote each line of section 107? | `git blame national-code/title-17-penal-code/s-0107.md` |
+| Every version of section 107, with its day and the law credited | `git log --format="%h %(trailers:key=In-force,valueonly,separator=) %an" -- national-code/title-17-penal-code/s-0107.md` |
+| Section 107 as it stood on 1 January 2022 | `python tools/on.py 2022-01-01 national-code/title-17-penal-code s-0107` |
 
 **Outside git**, we also host this record publicly, for free:
 
@@ -38,7 +38,7 @@ Both assistants read the record through the free Global law connector (MCP, `htt
 ```sh
 git clone --depth 1 https://github.com/lexifina/global-law && cd global-law
 python3 tools/countries.py add palau/national/acts
-python3 tools/law.py show 2026-01-01 palau/national/acts/title-17-penal-code/s-0107.md
+python3 tools/law.py show 2026-01-01 palau/national/acts/national-code/title-17-penal-code/s-0107.md
 ```
 
 Opened in Claude Code, Cursor, VS Code or Codex, the clone also starts a local MCP server with the same tools ([MCP.md](https://github.com/lexifina/global-law/blob/main/MCP.md)).
@@ -62,7 +62,7 @@ The Constitution's first commit is credited to the Constitution and each amendme
 
 ## What it does not show
 
-- **Most Palau law.** Only the Constitution and two of the Code's 42 titles: no other title, no regulations, no session laws as enacted and no case law.
+- **Regulations, session laws as enacted (RPPL) and case law.** Only the Constitution and the Palau National Code are here.
 - **The 3rd to 14th Supplements** (1998 to 2020), which are not in the Code Commission's archive: every change between the 1994 First Edition and 2021, including the replacement of the whole Penal Code by RPPL 9-21, falls on the 2021 commits.
 - **The true in-force day of a Code change** (see Dates).
 - **The Code Commission's annotations** (Sources, Notes, Cross-references, Commission Comments, Supreme Court Cases), tables of contents and Division, Chapter and Subchapter headings; each section file starts with its own heading.
