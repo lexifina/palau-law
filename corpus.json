@@ -1,0 +1,26 @@
+{
+  "corpus": "pw/national/acts",
+  "name": "Palau law: the Constitution of the Republic of Palau and the Palau National Code, as the Palau Code Commission publishes them",
+  "label": "Palau",
+  "language": "en",
+  "dates": {
+    "commit": "in-force",
+    "other_trailers": [
+      "In-force-basis",
+      "Consolidated",
+      "Kind"
+    ],
+    "time": "12:00 Pacific/Palau (UTC+9)"
+  },
+  "in_force_trailer": "In-force",
+  "has_future_branch": false,
+  "author": "the RPPL the Code Commission's Sources note newly names for the change; else the Palau Code Commission (Publication And Law Access Unit)",
+  "citation": {
+    "file": "((?:national-code/title-[0-9]{2}-[^/]+)|constitution)/s-0*([0-9]+[a-z-]*)\\.md",
+    "cites": "(^|[^0-9])(Â§|section|s\\.?) ?{n}\\b"
+  },
+  "sources": [
+    "https://palaulaw.gov.pw/",
+    "https://drive.google.com/drive/folders/1o9b7uIAaNl7qj_yfILpbgstBp6nW90Ox"
+  ]
+}
